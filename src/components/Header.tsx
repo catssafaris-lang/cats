@@ -4,6 +4,7 @@ import { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { navigationData, NavSection, NavDropdownItem } from '@/data/navigation';
+import LanguageSwitcher from './LanguageSwitcher';
 
 /* ── CATS Palette — matching original design ── */
 const C = {
@@ -400,6 +401,7 @@ export default function Header() {
             >
               Book Safari
             </Link>
+            <div className="ml-2"><LanguageSwitcher variant="dark" /></div>
             <span className="ml-2 text-[11px] flex items-center gap-1" style={{ color: '#ffffffAA' }}>
               <svg className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -519,8 +521,9 @@ export default function Header() {
           </nav>
 
           {/* Mobile hamburger — dark on white */}
+          <div className="md:hidden ml-auto"><LanguageSwitcher variant="light" /></div>
           <button
-            className="xl:hidden p-2 ml-auto"
+            className="xl:hidden p-2 ml-1 md:ml-auto"
             onClick={() => setMobileOpen(true)}
             aria-label="Open menu"
           >

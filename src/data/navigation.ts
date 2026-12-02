@@ -38,6 +38,7 @@ export const navigationData: NavSection[] = [
       { name: 'Group Joining Tours', href: '/group-tours' },
       { name: 'Christmas & New Year Safaris', href: '/festive-season-safaris' },
       { name: 'Group Tours from Nairobi', href: '/kenya-safaris/group-tours-nairobi' },
+      { name: 'Corporate & Group Travel', href: '/corporate-group-travel' },
       { name: 'Group Tours from Kenya Beach', href: '/kenya-safaris/group-tours-beach' },
       { name: 'Nairobi to Diani Beach Tours', href: '/kenya-safaris/nairobi-to-diani' },
       { name: 'Diani One Day Excursions & Safaris', href: '/kenya-safaris/diani-excursions' },

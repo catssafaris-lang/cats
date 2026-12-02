@@ -70,3 +70,9 @@ html { scroll-behavior: smooth; }
 .blog-md th { background: var(--logo-sage); color: #fff; text-align: left; padding: .65rem .85rem; font-weight: 600; }
 .blog-md td { padding: .6rem .85rem; border-top: 1px solid #e7e5e4; vertical-align: top; }
 .blog-md tr:nth-child(even) td { background: #faf8f5; }
+
+/* Google website translator: hide its banner/tooltip so the C.A.T.S header stays in place */
+.goog-te-banner-frame, iframe.skiptranslate, #goog-gt-tt, .goog-te-balloon-frame,
+.VIpgJd-ZVi9od-ORHb-OEVmcd, .VIpgJd-ZVi9od-aZ2wEe-wOHMyf, .VIpgJd-yAWNEb-L7lbkb { display: none !important; }
+body { top: 0 !important; position: static !important; }
+font[style] { background: transparent !important; box-shadow: none !important; }
