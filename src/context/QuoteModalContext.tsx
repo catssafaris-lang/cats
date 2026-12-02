@@ -552,7 +552,7 @@ export function QuoteModalProvider({ children }: { children: ReactNode }) {
                 </button>
 
                 <p className="text-center text-xs text-stone-400">
-                  Reply within 24 hours · No commitment · Secure 40% deposit only when you confirm · WhatsApp +254 723 951 388 for instant help
+                  Reply within 24 hours · No commitment · Deposit from 20% only when you confirm · WhatsApp +254 723 951 388 for instant help
                 </p>
               </form>
             )}

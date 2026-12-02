@@ -26,7 +26,7 @@ const faqs = [
   { q: 'What is included in a group joining safari?', a: 'Inclusions vary by package and are listed on each tour page. They typically cover transport in a safari vehicle, a driver-guide, game drives, and the park fees and meals stated in the itinerary.' },
   { q: 'Can I upgrade a group tour to a private tour?', a: 'Yes. Most routes can be run privately for your party. Ask us for a private quote and we will compare the two options for you.' },
   { q: 'What accommodation is used on multi-day group safaris?', a: 'Multi-day packages list their accommodation categories — Economy, Comfort, Luxury or Superior Luxury — on each package page.' },
-  { q: 'How do I pay for a group tour?', a: 'A 40% deposit confirms your seat, with the balance due 60 days before departure. Bookings within 60 days of travel are paid in full. See our booking terms.' },
+  { q: 'How do I pay for a group tour?', a: 'A deposit confirms your booking: 20% for day trips, 30% for 2–3 day safaris, 40% for 4–12 day safaris and 50% for Kenya–Tanzania safaris, with the balance due 60 days before departure. Bookings within 60 days are paid in full. See our booking terms.' },
   { q: 'Are prices per person?', a: 'Group joining prices are shown per person as a starting rate. The exact price depends on season and accommodation and is listed on each package page.' },
   { q: 'How fast will you respond to a group tour inquiry?', a: 'We reply within 24 hours; public holidays may take a little longer. For Nairobi National Park and day trips, WhatsApp +254 723 951 388 for immediate help.' },
 ];
@@ -41,7 +41,7 @@ export default function Page() {
       h1="Group Joining Safaris & Budget Group Tours in Kenya"
       heroImage={hero} heroAlt="Group joining safari vehicle on a Kenya game drive"
       lead="Share the vehicle, share the cost, share the adventure. Affordable group safaris from Nairobi and the Kenya coast, ideal for solo travellers, couples and friends."
-      trust={['Shared Vehicle · Lower Cost', 'Window Seat for Every Guest', '24-Hour Reply · WhatsApp Instant', '40% Deposit Confirms']}
+      trust={['Shared Vehicle · Lower Cost', 'Window Seat for Every Guest', '24-Hour Reply · WhatsApp Instant', 'Deposit from 20% Confirms']}
       intro={[
         'Group joining safaris are the most budget-friendly way to experience Kenya\'s wildlife. You travel with other guests in a shared safari vehicle, following a set itinerary with an experienced driver-guide, and the cost of the vehicle and guide is shared across the group.',
         'Below you will find every C.A.T.S group tour, grouped by where it starts: Nairobi or the Kenya coast (Diani and Mombasa). Prefer your own vehicle and flexible timings? See our private tours.',

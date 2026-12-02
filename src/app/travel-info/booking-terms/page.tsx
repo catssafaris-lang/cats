@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: 'Safari Booking Terms & Conditions',
-  description: 'C.A.T.S Safaris booking terms: 40% deposit payment schedule, how to pay, refund and cancellation table, inclusions, insurance and festive supplements.',
+  description: 'C.A.T.S Safaris booking terms: deposits from 20% (day trips) to 50% (Kenya–Tanzania), payment schedule, how to pay, refund and cancellation table, inclusions, insurance and festive supplements.',
   alternates: { canonical: '/travel-info/booking-terms' },
 }
 
@@ -21,12 +21,15 @@ export default function BookingTermsPage() {
         <p className="mt-3">Your booking is confirmed once we issue written confirmation and receive the payment below. Quoted prices are in USD and valid for 30 days unless stated otherwise.</p>
         <div className="mt-6 overflow-x-auto rounded-xl border border-[var(--golden-savannah)]/40">
           <table className="w-full text-left text-base">
-            <thead className="bg-[var(--forest-canopy)] text-white"><tr><th className="px-5 py-4 font-semibold">When you book</th><th className="px-5 py-4 font-semibold">Payment required</th><th className="px-5 py-4 font-semibold">Balance due</th></tr></thead>
+            <thead className="bg-[var(--forest-canopy)] text-white"><tr><th className="px-5 py-4 font-semibold">Type of safari / booking</th><th className="px-5 py-4 font-semibold">Deposit required</th><th className="px-5 py-4 font-semibold">Balance due</th></tr></thead>
             <tbody>
-              <tr className="bg-white border-t border-black/5"><td className="px-5 py-4">More than 60 days before departure</td><td className="px-5 py-4 font-semibold">40% deposit per person</td><td className="px-5 py-4">Remaining 60%, 60 days before departure</td></tr>
-              <tr className="bg-[var(--savannah-dust)] border-t border-black/5"><td className="px-5 py-4">Within 60 days of departure</td><td className="px-5 py-4 font-semibold">Full payment (100%)</td><td className="px-5 py-4">At confirmation</td></tr>
-              <tr className="bg-white border-t border-black/5"><td className="px-5 py-4">Christmas, New Year (16 Dec – 2 Jan) &amp; Easter</td><td className="px-5 py-4 font-semibold">As above</td><td className="px-5 py-4">Supplements / extra costs confirmed with you upon booking, before payment</td></tr>
-              <tr className="bg-[var(--savannah-dust)] border-t border-black/5"><td className="px-5 py-4">Group bookings</td><td className="px-5 py-4 font-semibold">As per your group proposal</td><td className="px-5 py-4">As per your group proposal</td></tr>
+              <tr className="bg-white border-t border-black/5"><td className="px-5 py-4">1-day safaris & Nairobi day trips</td><td className="px-5 py-4 font-semibold">20% deposit</td><td className="px-5 py-4">Balance due 60 days before departure (or in full at confirmation if booking within 60 days)</td></tr>
+              <tr className="bg-[var(--savannah-dust)] border-t border-black/5"><td className="px-5 py-4">2–3 day safaris</td><td className="px-5 py-4 font-semibold">30% deposit</td><td className="px-5 py-4">Balance due 60 days before departure (or in full at confirmation if booking within 60 days)</td></tr>
+              <tr className="bg-white border-t border-black/5"><td className="px-5 py-4">4–12 day safaris</td><td className="px-5 py-4 font-semibold">40% deposit</td><td className="px-5 py-4">Balance due 60 days before departure (or in full at confirmation if booking within 60 days)</td></tr>
+              <tr className="bg-[var(--savannah-dust)] border-t border-black/5"><td className="px-5 py-4">Combined Kenya–Tanzania safaris</td><td className="px-5 py-4 font-semibold">50% deposit</td><td className="px-5 py-4">Balance due 60 days before departure (or in full at confirmation if booking within 60 days)</td></tr>
+              <tr className="bg-white border-t border-black/5"><td className="px-5 py-4">Last-minute bookings (1–5 days before start)</td><td className="px-5 py-4 font-semibold">100% full payment</td><td className="px-5 py-4">At confirmation</td></tr>
+              <tr className="bg-[var(--savannah-dust)] border-t border-black/5"><td className="px-5 py-4">Christmas, New Year (16 Dec – 2 Jan) &amp; Easter</td><td className="px-5 py-4 font-semibold">As above</td><td className="px-5 py-4">Supplements / extra costs confirmed with you upon booking, before payment</td></tr>
+              <tr className="bg-white border-t border-black/5"><td className="px-5 py-4">Group bookings</td><td className="px-5 py-4 font-semibold">As per your group proposal</td><td className="px-5 py-4">As per your group proposal</td></tr>
             </tbody>
           </table>
         </div>

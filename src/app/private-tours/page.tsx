@@ -27,7 +27,7 @@ const faqs = [
   { q: 'How are private tour prices shown?', a: 'Each card shows the starting price in US dollars. The full price depends on season, number of travellers and accommodation level, and is listed in the pricing table on every package page.' },
   { q: 'Are park entrance fees included?', a: 'Park entrance fees for the parks in your itinerary are included in our package prices unless the package says otherwise. The full inclusions and exclusions are listed on each tour page.' },
   { q: 'How far ahead should I book a private safari?', a: 'For peak months (July to October and the Christmas–New Year period) we recommend booking as early as possible, as preferred lodges fill first. Nairobi excursions can often be arranged at shorter notice — WhatsApp us to check.' },
-  { q: 'How do I pay for a private tour?', a: 'A 40% deposit confirms your booking, with the balance due 60 days before departure. Bookings made within 60 days of travel are paid in full. See our booking terms for details.' },
+  { q: 'How do I pay for a private tour?', a: 'A deposit confirms your booking: 20% for day trips, 30% for 2–3 day safaris, 40% for 4–12 day safaris and 50% for Kenya–Tanzania safaris, with the balance due 60 days before departure. Bookings within 60 days are paid in full. See our booking terms for details.' },
   { q: 'How quickly will you reply to my private tour inquiry?', a: 'We reply within 24 hours; public holidays may take a little longer. For Nairobi National Park and day trips, message us on WhatsApp on +254 723 951 388 for immediate assistance.' },
   { q: 'Are your driver-guides experienced?', a: 'Our team leader brings more than 15 years of experience across safari, tourism, transport and travel operations, and we work with experienced, English-speaking driver-guides.' },
 ];
@@ -43,7 +43,7 @@ export default function Page() {
       heroImage={all.find((t) => t.slug === '3-day-mara-encounter-masai-mara')?.image || all[0].image}
       heroAlt="Private Kenya safari game drive from Nairobi"
       lead="Your own 4x4 safari vehicle, your own driver-guide, your timetable. Private Nairobi National Park tours, private day trips and private Kenya safaris with hotel or JKIA pickup."
-      trust={['Your Own Vehicle & Guide', 'Hotel & JKIA Pickup', '24-Hour Reply · WhatsApp Instant', '40% Deposit Confirms']}
+      trust={['Your Own Vehicle & Guide', 'Hotel & JKIA Pickup', '24-Hour Reply · WhatsApp Instant', 'Deposit from 20% Confirms']}
       intro={[
         'A private safari is the most flexible way to experience Kenya. Instead of sharing a vehicle on fixed departure dates, your party travels with a dedicated driver-guide in a 4x4 safari vehicle with a pop-up roof. You decide when to start, how long to stay with a sighting and when to stop for photographs or a break.',
         'This page lists every C.A.T.S private tour that starts in Nairobi, from a few hours in Nairobi National Park to full Kenya safaris across the Masai Mara, Amboseli, Lake Nakuru, Lake Naivasha, Ol Pejeta, Samburu and Tsavo. Looking to share costs instead? See our group joining tours.',
