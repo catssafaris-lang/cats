@@ -114,6 +114,248 @@ export interface SafariPricingEntry {
 }
 
 export const safariPricing: Record<string, SafariPricingEntry> = {
+  "7-day-lake-naivasha-nakuru-masai-mara-safari": {
+    "pricing": {
+      "seasons": {
+        "shoulder_a": {
+          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+          "rates": {
+            "1": {
+              "economy": 3630,
+              "comfort": 4000,
+              "luxury": 4360,
+              "superior_luxury": 5450
+            },
+            "2": {
+              "economy": 2590,
+              "comfort": 2850,
+              "luxury": 3110,
+              "superior_luxury": 3890
+            },
+            "3": {
+              "economy": 2510,
+              "comfort": 2760,
+              "luxury": 3010,
+              "superior_luxury": 3760
+            },
+            "4": {
+              "economy": 2470,
+              "comfort": 2710,
+              "luxury": 2960,
+              "superior_luxury": 3700
+            },
+            "5": {
+              "economy": 2410,
+              "comfort": 2640,
+              "luxury": 2890,
+              "superior_luxury": 3610
+            },
+            "6-7": {
+              "economy": 2330,
+              "comfort": 2570,
+              "luxury": 2800,
+              "superior_luxury": 3500
+            },
+            "srs": {
+              "economy": 390,
+              "comfort": 430,
+              "luxury": 470,
+              "superior_luxury": 610
+            }
+          }
+        },
+        "low": {
+          "dates": "1st Apr – 31st May",
+          "rates": {
+            "1": {
+              "economy": 3080,
+              "comfort": 3390,
+              "luxury": 3700,
+              "superior_luxury": 4630
+            },
+            "2": {
+              "economy": 2210,
+              "comfort": 2440,
+              "luxury": 2650,
+              "superior_luxury": 3310
+            },
+            "3": {
+              "economy": 2140,
+              "comfort": 2350,
+              "luxury": 2570,
+              "superior_luxury": 3210
+            },
+            "4": {
+              "economy": 2100,
+              "comfort": 2310,
+              "luxury": 2520,
+              "superior_luxury": 3150
+            },
+            "5": {
+              "economy": 2050,
+              "comfort": 2250,
+              "luxury": 2460,
+              "superior_luxury": 3080
+            },
+            "6-7": {
+              "economy": 1990,
+              "comfort": 2180,
+              "luxury": 2390,
+              "superior_luxury": 2990
+            },
+            "srs": {
+              "economy": 340,
+              "comfort": 370,
+              "luxury": 410,
+              "superior_luxury": 530
+            }
+          }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
+          "rates": {
+            "1": {
+              "economy": 4700,
+              "comfort": 5150,
+              "luxury": 5610,
+              "superior_luxury": 7010
+            },
+            "2": {
+              "economy": 3400,
+              "comfort": 3720,
+              "luxury": 4040,
+              "superior_luxury": 5050
+            },
+            "3": {
+              "economy": 3290,
+              "comfort": 3610,
+              "luxury": 3920,
+              "superior_luxury": 4900
+            },
+            "4": {
+              "economy": 3230,
+              "comfort": 3540,
+              "luxury": 3850,
+              "superior_luxury": 4810
+            },
+            "5": {
+              "economy": 3170,
+              "comfort": 3480,
+              "luxury": 3770,
+              "superior_luxury": 4710
+            },
+            "6-7": {
+              "economy": 3070,
+              "comfort": 3360,
+              "luxury": 3650,
+              "superior_luxury": 4560
+            },
+            "srs": {
+              "economy": 490,
+              "comfort": 540,
+              "luxury": 590,
+              "superior_luxury": 760
+            }
+          }
+        },
+        "shoulder_b": {
+          "dates": "1st Nov – 15th Dec",
+          "rates": {
+            "1": {
+              "economy": 3990,
+              "comfort": 4390,
+              "luxury": 4790,
+              "superior_luxury": 5990
+            },
+            "2": {
+              "economy": 2860,
+              "comfort": 3140,
+              "luxury": 3430,
+              "superior_luxury": 4290
+            },
+            "3": {
+              "economy": 2770,
+              "comfort": 3050,
+              "luxury": 3330,
+              "superior_luxury": 4160
+            },
+            "4": {
+              "economy": 2710,
+              "comfort": 2990,
+              "luxury": 3260,
+              "superior_luxury": 4080
+            },
+            "5": {
+              "economy": 2660,
+              "comfort": 2930,
+              "luxury": 3190,
+              "superior_luxury": 3990
+            },
+            "6-7": {
+              "economy": 2570,
+              "comfort": 2830,
+              "luxury": 3080,
+              "superior_luxury": 3850
+            },
+            "srs": {
+              "economy": 440,
+              "comfort": 480,
+              "luxury": 530,
+              "superior_luxury": 680
+            }
+          }
+        }
+      },
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
+      "currency": "USD",
+      "note": "Prices per person sharing in double/twin room",
+      "supplements": "Christmas, New Year (16 Dec – 2 Jan) and Easter: supplements / extra costs apply and are confirmed upon booking."
+    },
+    "accommodations": {
+      "economy": [
+        "Naivasha Kongoni Lodge",
+        "Elsamere Lodge",
+        "Lake Nakuru Flamingo Lodge",
+        "Mara Chui Camp",
+        "Elangata Olerai Camp",
+        "Jambo Mara Safari Lodge",
+        "Olorien Mara Camp",
+        "Enkorok Mara Camp"
+      ],
+      "comfort": [
+        "Lake Naivasha Sopa Resort",
+        "Lake Naivasha Country Club",
+        "Crater Lake Tented Camp",
+        "Lake Nakuru Lodge",
+        "Lake Nakuru Sopa Lodge",
+        "Sarova Lion Hill Game Lodge",
+        "Mara Simba Lodge",
+        "Sarova Mara Game Camp",
+        "Sentrim Mara Camp",
+        "Fig Tree Camp",
+        "Basecamp Masai Mara"
+      ],
+      "luxury": [
+        "Enashipai Resort & Spa",
+        "Loldia House",
+        "Great Rift Valley Lodge & Golf Resort",
+        "The Cliff – Lake Nakuru",
+        "Mara Serena Safari Lodge",
+        "Fairmont Mara Safari Club",
+        "Mara Engai Lodge",
+        "Governors' Camp",
+        "Mara Intrepids Tented Camp"
+      ],
+      "superior_luxury": [
+        "Hippo Point – Private House",
+        "Angama Mara",
+        "Mahali Mzuri",
+        "Mara Plains Camp",
+        "&Beyond Bateleur Camp",
+        "Cottar's 1920s Safari Camp"
+      ]
+    }
+  },
   "3-day-mara-encounter-masai-mara": {
     "pricing": {
       "seasons": {
