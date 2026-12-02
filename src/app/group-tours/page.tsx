@@ -26,7 +26,7 @@ const faqs = [
   { q: 'What is included in a group joining safari?', a: 'Inclusions vary by package and are listed on each tour page. They typically cover transport in a safari vehicle, a driver-guide, game drives, and the park fees and meals stated in the itinerary.' },
   { q: 'Can I upgrade a group tour to a private tour?', a: 'Yes. Most routes can be run privately for your party. Ask us for a private quote and we will compare the two options for you.' },
   { q: 'What accommodation is used on multi-day group safaris?', a: 'Multi-day packages list their accommodation categories — Economy, Comfort, Luxury or Superior Luxury — on each package page.' },
-  { q: 'How do I pay for a group tour?', a: 'A deposit confirms your booking: 20% for day trips, 30% for 2–3 day safaris, 40% for 4–12 day safaris and 50% for Kenya–Tanzania safaris, with the balance due 60 days before departure. Bookings within 60 days are paid in full. See our booking terms.' },
+  { q: 'How do I pay for a group tour?', a: 'A deposit confirms your booking: 20% for day trips, 30% for 2–3 day safaris, 40% for 4–12 day safaris and 50% for Kenya–Tanzania safaris, with the balance due 60 days before departure for standard safaris (90 days for luxury and group, 120 days for peak season). Bookings within 30 days are paid in full. See our booking terms.' },
   { q: 'Are prices per person?', a: 'Group joining prices are shown per person as a starting rate. The exact price depends on season and accommodation and is listed on each package page.' },
   { q: 'How fast will you respond to a group tour inquiry?', a: 'We reply within 24 hours; public holidays may take a little longer. For Nairobi National Park and day trips, WhatsApp +254 723 951 388 for immediate help.' },
 ];
