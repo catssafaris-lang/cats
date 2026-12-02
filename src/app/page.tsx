@@ -9,7 +9,7 @@ import { privateNairobiTours, groupNairobiTours, groupCoastTours, festiveNairobi
 export const metadata: Metadata = {
   title: { absolute: 'Kenya Safaris, Nairobi National Park Tours & Day Trips from Nairobi | C.A.T.S Safaris' },
   description: 'Book Kenya safari packages, private Nairobi National Park tours, day trips from Nairobi, Masai Mara and Amboseli safaris, Kenya–Tanzania safaris and Diani beach holidays. Reply within 24 hours.',
-  alternates: { canonical: '/' },
+  alternates: { canonical: '/', languages: { en: '/', de: '/de', fr: '/fr', 'x-default': '/' } },
 };
 
 const heroSlides = [

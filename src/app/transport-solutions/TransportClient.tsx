@@ -762,6 +762,7 @@ export function TransportClient() {
               C.A.T.S delivers reliable, professional corporate transport solutions built around your schedule and budget.
             </p>
             <div className="w-[60px] h-[2px] bg-gradient-to-r from-[#c8962e] to-[#e8b84a] mx-auto mt-5" />
+            <p className="mt-5 text-sm text-gray-600">Planning an incentive safari or team trip? See <a href="/corporate-group-travel" className="font-semibold text-[#856d3c] underline underline-offset-4">Corporate &amp; Group Travel</a>.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-14">
@@ -814,7 +815,7 @@ export function TransportClient() {
                 <h3 className="text-2xl md:text-3xl font-extrabold text-white mb-3" style={{ fontFamily: 'var(--font-playfair)' }}>Corporate Leasing</h3>
                 <p className="text-gray-200 text-sm leading-relaxed mb-5">
                   Lock in a dedicated fleet without the overhead of ownership. The C.A.T.S corporate leasing programme offers 3-month, 6-month, and 
-                  12-month contracts on SUVs, minivans, buses, and safari vehicles &mdash; maintained, insured, and delivered to your doorstep. 
+                  12-month contracts on SUVs, minivans, buses, and safari vehicles &mdash; maintained and delivered to your doorstep. 
                   Ideal for tour operators, hotels, schools, embassies, and organisations operating across Nairobi, Mombasa, and upcountry Kenya.
                 </p>
                 <ul className="flex flex-wrap gap-2 mb-5">

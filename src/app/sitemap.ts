@@ -32,6 +32,9 @@ export default function sitemap() {
     { url: '/faqs', priority: 0.6, changeFrequency: 'monthly' as const },
     { url: '/payment-methods', priority: 0.5, changeFrequency: 'monthly' as const },
     { url: '/blog', priority: 0.8, changeFrequency: 'weekly' as const },
+    { url: '/de', priority: 0.8, changeFrequency: 'monthly' as const },
+    { url: '/fr', priority: 0.8, changeFrequency: 'monthly' as const },
+    { url: '/corporate-group-travel', priority: 0.8, changeFrequency: 'monthly' as const },
   ];
 
   const safariPages = safaris.map((s) => ({

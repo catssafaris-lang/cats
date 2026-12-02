@@ -55,6 +55,7 @@ export default function Page() {
       related={[
         { label: 'Private Tours', href: '/private-tours' },
         { label: 'Festive Season Safaris', href: '/festive-season-safaris' },
+        { label: 'Corporate & Group Travel', href: '/corporate-group-travel' },
         { label: 'Group Tours from Nairobi', href: '/kenya-safaris/group-tours-nairobi' },
         { label: 'Group Tours from Kenya Beach', href: '/kenya-safaris/group-tours-beach' },
         { label: 'Nairobi Excursions & Day Trips', href: '/nairobi-excursions-day-trips' },

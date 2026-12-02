@@ -1,4 +1,5 @@
 // Blog post data with full article content
+import { newBlogPosts } from './blogNew';
 
 export interface BlogPost {
     slug: string;
@@ -15,6 +16,7 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+    ...newBlogPosts,
     {
         slug: 'kws-parks-kenya-kws-park-fees',
         title: "Kenya Wildlife Service (KWS): Complete Guide to Kenya National Parks, Wildlife & Park Entry Fees",
@@ -777,12 +779,12 @@ East Africa sits close to the equator, and the sun is fierce — even on overcas
 
 Before you zip up that duffel bag, run through this final checklist:
 
-- ✅ Passport (valid for at least 6 months beyond travel dates) and visa documentation
-- ✅ Travel insurance confirmation
-- ✅ Vaccination records (Yellow Fever certificate may be required)
-- ✅ Printed copies of booking confirmations and emergency contacts
-- ✅ Small denominations of USD for tips and incidentals
-- ✅ A positive attitude and a sense of adventure
+- Passport (valid for at least 6 months beyond travel dates) and visa documentation
+- Travel insurance confirmation
+- Vaccination records (Yellow Fever certificate may be required)
+- Printed copies of booking confirmations and emergency contacts
+- Small denominations of USD for tips and incidentals
+- A positive attitude and a sense of adventure
 
 ## Ready to Start Packing?
 
@@ -2264,7 +2266,7 @@ From the moment you enquire to the moment you head home, we handle every detail:
 
 The Masai Mara is calling — and it is closer than you think. Whether you want a luxury fly-in experience, a group tour with fellow adventurers, or a private family safari, we will craft the perfect itinerary for you.
 
-👉 [Browse our Masai Mara safari packages](/safaris) or [contact us today](/contact) to start planning your dream safari.
+[Browse our Masai Mara safari packages](/kenya-safaris) or [contact us today](/contact) to start planning your dream safari.
 
 ---
 
@@ -2426,7 +2428,7 @@ Our local guides know Nairobi National Park inside and out — where the lions w
 
 A seasoned safari is closer than you think — just 15 minutes from the city centre. Whether you have a free morning, a long layover, or a full day to explore, Nairobi National Park will surprise and delight you.
 
-👉 [Explore our Nairobi excursions](/nairobi-excursions) or [contact us today](/contact) to book your Nairobi National Park safari.
+[Explore our Nairobi excursions](/nairobi-excursions-day-trips) or [contact us today](/contact) to book your Nairobi National Park safari.
 
 ---
 
@@ -2520,7 +2522,7 @@ Perfect for travellers with limited time, layovers, or those wanting a taste of 
 - **Lake Naivasha & Hell's Gate**: Combine boat rides, cycling, and walking safaris
 - **Amboseli Day Trip**: A long day but rewarding with Kilimanjaro views
 
-Day trips typically include transport, park fees, a guide, and sometimes lunch. [Browse our day trips and excursions](/safaris).
+Day trips typically include transport, park fees, a guide, and sometimes lunch. [Browse our day trips and excursions](/kenya-safaris).
 
 ### Multi-Day Safaris (2–14 Days)
 
@@ -2531,7 +2533,7 @@ The classic safari experience. Multi-day trips offer:
 - Sunrise and sunset game drives (the magical golden hours)
 - Cultural experiences and community visits
 
-The **sweet spot** for most travellers is a **3–5 day safari**, which balances cost, variety, and depth of experience. [Explore our multi-day safari packages](/safaris).
+The **sweet spot** for most travellers is a **3–5 day safari**, which balances cost, variety, and depth of experience. [Explore our multi-day safari packages](/kenya-safaris).
 
 ## What Affects Your Safari Cost?
 
@@ -2599,7 +2601,7 @@ International tour companies add significant markups. Booking directly with a Ke
 If your dates are flexible, ask us about special offers or last-minute availability at premium lodges.
 
 ### 6. Combine Beach and Bush
-Planning a Mombasa or Diani Beach holiday? Adding a 2–3 day safari from the coast is often more affordable than a standalone trip. [Explore our beach and bush packages](/safaris).
+Planning a Mombasa or Diani Beach holiday? Adding a 2–3 day safari from the coast is often more affordable than a standalone trip. [Explore our beach and bush packages](/kenya-safaris).
 
 ## The C.A.T.S Pricing Promise
 
@@ -2655,11 +2657,11 @@ For peak season (July–October), book 3–6 months ahead. For other times, 1–
 
 Every safari is unique, and the best way to get an accurate price is to tell us what you're looking for. Whether you have a specific budget in mind or want us to recommend the best options, our team is here to help.
 
-📞 **Call us:** [+254 723 951 388](tel:+254 723 951 388)
-📧 **Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
-🌐 **Browse safaris:** [View all safari packages](/safaris)
+**Call us:** [+254 723 951 388](tel:+254723951388)
+**Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
+**Browse safaris:** [View all safari packages](/kenya-safaris)
 
-👉 [Get your free, personalised safari quote today](/contact) — no obligation, no hidden fees, just honest advice from local experts.
+[Get your free, personalised safari quote today](/contact) — no obligation, no hidden fees, just honest advice from local experts.
 
 ---
 
@@ -2812,7 +2814,7 @@ For families who want the complete Kenya experience:
 
 **Highlights:** The Big Five in the Mara, cycling with wildlife, elephants with Kilimanjaro, diverse activities throughout.
 
-[View our family safari packages](/family-safaris) or [contact us to customise an itinerary](/contact).
+[View our family safari packages](/kenya-safaris) or [contact us to customise an itinerary](/contact).
 
 ## Safety Tips for Families on Safari
 
@@ -2903,11 +2905,11 @@ We specialise in creating **family-friendly safari itineraries** that keep both 
 
 Your kids don't need another screen — they need the wonder of watching a cheetah sprint across the savannah, the giggles of feeding a giraffe, and the awe of an African sunset. Give them the gift of adventure.
 
-📞 **Call us:** [+254 723 951 388](tel:+254 723 951 388)
-📧 **Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
-👨‍👩‍👧‍👦 **Family safaris:** [View family packages](/family-safaris)
+**Call us:** [+254 723 951 388](tel:+254723951388)
+**Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
+ **Family safaris:** [View family packages](/kenya-safaris)
 
-👉 [Get a free family safari quote today](/contact) — tell us your kids' ages and interests, and we'll design the perfect adventure for your family.
+[Get a free family safari quote today](/contact) — tell us your kids' ages and interests, and we'll design the perfect adventure for your family.
 
 ---
 
@@ -3122,20 +3124,20 @@ We work through a carefully curated network of partners who share our commitment
 ## Practical Safety Checklist for Your Kenya Trip
 
 Before you go:
-- ✅ Check your government's travel advisory
-- ✅ Get appropriate vaccinations and antimalarials
-- ✅ Purchase comprehensive travel insurance
-- ✅ Register with your embassy's travel service
-- ✅ Share your itinerary with someone at home
-- ✅ Book with a licensed, reputable operator
+- Check your government's travel advisory
+- Get appropriate vaccinations and antimalarials
+- Purchase comprehensive travel insurance
+- Register with your embassy's travel service
+- Share your itinerary with someone at home
+- Book with a licensed, reputable operator
 
 During your trip:
-- ✅ Follow your guide's instructions
-- ✅ Keep valuables in hotel safes
-- ✅ Use reputable transport
-- ✅ Stay hydrated and use sun protection
-- ✅ Keep copies of important documents (digital and physical)
-- ✅ Save your operator's emergency contact number
+- Follow your guide's instructions
+- Keep valuables in hotel safes
+- Use reputable transport
+- Stay hydrated and use sun protection
+- Keep copies of important documents (digital and physical)
+- Save your operator's emergency contact number
 
 ## The Bottom Line
 
@@ -3149,11 +3151,11 @@ The elephants of Amboseli, the wildebeest of the Mara, the beaches of Diani, and
 
 Book with confidence. Our team will handle every detail so you can focus on the experience of a lifetime.
 
-📞 **Call us:** [+254 723 951 388](tel:+254 723 951 388)
-📧 **Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
-🌐 **Explore:** [Browse all safari packages](/safaris)
+**Call us:** [+254 723 951 388](tel:+254723951388)
+**Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
+**Explore:** [Browse all safari packages](/kenya-safaris)
 
-👉 [Get a free safari quote today](/contact) — let our local experts plan your safe, unforgettable Kenya adventure.
+[Get a free safari quote today](/contact) — let our local experts plan your safe, unforgettable Kenya adventure.
 
 ---
 
@@ -3299,11 +3301,11 @@ Now that you know the best time to visit the Masai Mara, the next step is simple
 
 C.A.T.S Safaris (Collective African Tours & Safaris) has been crafting unforgettable Kenya safari experiences under a team leader with 15+ years of experience, for both local and international travellers. Whether you're planning a budget camping safari, a luxury lodge experience, or a family adventure — we build it around your dates, budget, and interests.
 
-📞 **Call us:** [+254 723 951 388](tel:+254 723 951 388)
-📧 **Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
-🌐 **Explore:** [Browse all Masai Mara safari packages](/masai-mara-kenya-safaris)
+**Call us:** [+254 723 951 388](tel:+254723951388)
+**Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
+**Explore:** [Browse all Masai Mara safari packages](/kenya-safaris/masai-mara)
 
-👉 [Get a free personalised Masai Mara safari quote](/contact) — within 24 hours.
+[Get a free personalised Masai Mara safari quote](/contact) — within 24 hours.
 
 ---
 
@@ -3311,8 +3313,8 @@ C.A.T.S Safaris (Collective African Tours & Safaris) has been crafting unforgett
 
 - [The Great Wildebeest Migration: A Complete Guide](/blog/great-wildebeest-migration-complete-guide)
 - [Is Kenya Safe for Tourists?](/blog/is-kenya-safe-for-tourists)
-- [Kenya Safari Packing List: The Grand Guide](/blog/kenya-safari-packing-list)
-- [How Much Does a Kenya Safari Cost?](/blog/how-much-does-kenya-safari-cost)
+- [Kenya Safari Packing List: The Grand Guide](/blog/safari-packing-list-what-to-bring)
+- [How Much Does a Kenya Safari Cost?](/blog/how-much-does-a-kenya-safari-cost)
 
 ---
 
@@ -3332,7 +3334,7 @@ C.A.T.S Safaris (Collective African Tours & Safaris) has been crafting unforgett
 
 From sleek executive sedans for corporate travellers to rugged 4x4 Land Cruisers built for the African bush, our transport solutions cover every need. Whether you're a solo adventurer, a family on holiday, a wedding party, or a company organising staff logistics — we have the right vehicle, the right driver, and the right price.
 
-> **Book any vehicle 24/7** — call [+254 723 951 388](tel:+254 723 951 388) or message us on WhatsApp for instant availability and transparent pricing.
+> **Book any vehicle 24/7** — call [+254 723 951 388](tel:+254723951388) or message us on WhatsApp for instant availability and transparent pricing.
 
 ---
 
@@ -3492,13 +3494,13 @@ Booking transport with C.A.T.S is simple:
 2. **Get a quote** — transparent pricing within hours (often minutes)
 3. **Confirm & go** — secure your booking with a simple deposit
 
-📞 **Call:** [+254 723 951 388](tel:+254 723 951 388)
+**Call:** [+254 723 951 388](tel:+254723951388)
 
-📧 **Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
+**Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
 
-💬 **WhatsApp:** [Message us on +254 723 951 388](https://wa.me/254723951388)
+**WhatsApp:** [Message us on +254 723 951 388](https://wa.me/254723951388)
 
-🌐 **Explore all transport options:** [catssafaris.com/transport-solutions](/transport-solutions)
+**Explore all transport options:** [catssafaris.com/transport-solutions](/transport-solutions)
 
 ---
 
@@ -3507,9 +3509,9 @@ Booking transport with C.A.T.S is simple:
 Looking beyond transport? We're a full-service safari and travel company. Explore our:
 
 - [Kenya safari packages](/kenya-safaris) — from budget to luxury
-- [Masai Mara safaris](/safaris) — including migration specials
+- [Masai Mara safaris](/kenya-safaris) — including migration specials
 - [Mountain climbing expeditions](/mountain-climbing) — Kilimanjaro, Mt Kenya, and more
-- [Beach holidays](/destinations/diani-beach) — Diani, Watamu, Lamu
+- [Beach holidays](/kenya-safaris/diani-excursions) — Diani, Watamu, Lamu
 - [Contact us](/contact) for a fully customised itinerary
 
 ---
@@ -3743,7 +3745,7 @@ When you book through C.A.T.S, our [mountain climbing packages](/mountain-climbi
 - **Pre-climb hotel accommodation** in Moshi or Arusha
 - **Oxygen and first aid equipment**
 
-Optional extras include extra acclimatisation days, upgraded tents, and post-climb safaris to [Serengeti](/destinations/serengeti-national-park), [Ngorongoro Crater](/blog/ngorongoro-crater-natural-wonder), or [Amboseli](/kenya-safaris/amboseli).
+Optional extras include extra acclimatisation days, upgraded tents, and post-climb safaris to [Serengeti](/tanzania-safaris), [Ngorongoro Crater](/blog/ngorongoro-crater-natural-wonder), or [Amboseli](/kenya-safaris/amboseli).
 
 ---
 
@@ -3758,7 +3760,7 @@ Popular combinations include:
 - **Kilimanjaro + Zanzibar beach holiday** (3–5 days of tropical relaxation)
 - **Kilimanjaro + Masai Mara migration safari** (July–October)
 
-[Browse our safari packages](/safaris) or [contact us](/contact) for a custom combination itinerary.
+[Browse our safari packages](/kenya-safaris) or [contact us](/contact) for a custom combination itinerary.
 
 ---
 
@@ -3768,11 +3770,11 @@ Climbing Kilimanjaro is one of those rare adventures that genuinely changes your
 
 At C.A.T.S, we make sure every detail is handled so you can focus on the climb. From choosing the right route to matching you with the best guides and ensuring your safety at every step — we've got you covered.
 
-📞 **Call us:** [+254 723 951 388](tel:+254 723 951 388)
-📧 **Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
-🌐 **Explore:** [View Kilimanjaro packages](/mountain-climbing)
+**Call us:** [+254 723 951 388](tel:+254723951388)
+**Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
+**Explore:** [View Kilimanjaro packages](/mountain-climbing)
 
-👉 [Request a free Kilimanjaro climbing quote](/contact) — tell us your preferred dates and we'll build the perfect expedition.
+[Request a free Kilimanjaro climbing quote](/contact) — tell us your preferred dates and we'll build the perfect expedition.
 
 ---
 
@@ -3889,7 +3891,7 @@ Famous for its flamingos, rhino sanctuary, and compact size (easy to explore in 
 ### Lake Naivasha
 A freshwater lake surrounded by papyrus beds, home to hippos, fish eagles, and over 400 bird species. The nearby **Hell's Gate National Park** offers the unique opportunity to cycle and walk among wildlife.
 
-Accommodation ranges from luxury lakeside retreats to budget-friendly guesthouses in Naivasha town. These destinations pair perfectly with a [Masai Mara safari](/safaris) on a longer Rift Valley itinerary.
+Accommodation ranges from luxury lakeside retreats to budget-friendly guesthouses in Naivasha town. These destinations pair perfectly with a [Masai Mara safari](/kenya-safaris) on a longer Rift Valley itinerary.
 
 ---
 
@@ -3942,11 +3944,11 @@ Tell us your:
 
 And we'll put together a shortlist of handpicked properties with current rates and availability.
 
-📞 **Call us:** [+254 723 951 388](tel:+254 723 951 388)
-📧 **Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
-🌐 **Explore:** [Browse safari packages](/safaris)
+**Call us:** [+254 723 951 388](tel:+254723951388)
+**Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
+**Explore:** [Browse safari packages](/kenya-safaris)
 
-👉 [Get personalised lodge recommendations](/contact) — no obligation, just expert advice from a team that knows Kenya's safari lodges inside out.
+[Get personalised lodge recommendations](/contact) — no obligation, just expert advice from a team that knows Kenya's safari lodges inside out.
 
 ---
 
@@ -3980,7 +3982,7 @@ At C.A.T.S (Collective African Tours & Safaris), Amboseli has been one of our mo
 | **Size** | 392 km² |
 | **Distance from Nairobi** | ~240 km (4–5 hours by road) |
 | **Famous for** | Large elephant herds, Kilimanjaro views |
-| **Big Five** | Elephant ✅, Lion ✅, Buffalo ✅, Leopard (rare) ⚠️, Rhino (very rare) ⚠️ |
+| **Big Five** | Elephant, Lion, Buffalo, Leopard (rare), Rhino (very rare) |
 | **Bird species** | 400+ |
 | **Best time to visit** | June–October (dry season) and January–February |
 
@@ -4139,11 +4141,11 @@ We'll help you:
 - Combine Amboseli with other parks for the signature Kenya safari
 - Arrange comfortable, safe transport with experienced drivers
 
-📞 **Call us:** [+254 723 951 388](tel:+254 723 951 388)
-📧 **Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
-🌐 **Explore:** [Browse Kenya safari packages](/kenya-safaris)
+**Call us:** [+254 723 951 388](tel:+254723951388)
+**Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
+**Explore:** [Browse Kenya safari packages](/kenya-safaris)
 
-👉 [Get a free Amboseli safari quote](/contact) — personalised to your dates, budget, and interests.
+[Get a free Amboseli safari quote](/contact) — personalised to your dates, budget, and interests.
 
 ---
 

@@ -425,6 +425,28 @@ export default function KenyaLodgesPage() {
         </div>
       </section>
 
+      {/* Accommodation guide */}
+      <section className="bg-white border-b">
+        <div className="max-w-6xl mx-auto px-4 py-12">
+          <h2 className="text-2xl md:text-3xl font-bold mb-3 font-serif text-[#2d3530]">Choosing Your Safari Accommodation</h2>
+          <p className="text-gray-700 leading-7 max-w-3xl mb-8">Every multi-day C.A.T.S safari can be booked at four accommodation levels. The pricing table on each package page shows the per-person price for each level by season, and the named property is confirmed in your written itinerary, subject to availability.</p>
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              ['Economy', 'Clean, comfortable budget camps or lodges, often just outside the park gate.'],
+              ['Comfort', 'Well-run mid-range lodges and tented camps with good food and service.'],
+              ['Luxury', 'High-end lodges and tented camps in excellent locations.'],
+              ['Superior Luxury', 'Top-tier properties, often in private conservancies, with exclusive settings.'],
+            ].map(([t, d]) => (
+              <div key={t} className="rounded-xl border border-stone-200 bg-[#FAF8F5] p-5">
+                <h3 className="font-semibold text-[#2d3530] mb-1">{t}</h3>
+                <p className="text-sm text-gray-700 leading-6">{d}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 text-sm text-gray-600">Lodge or tented camp? Read <a href="/blog/kenya-safari-lodges-vs-tented-camps" className="font-semibold text-[#856d3c] underline underline-offset-4">Kenya Safari Accommodation: Lodges vs Tented Camps</a>. Listings below are for reference only and do not mean C.A.T.S has a contract with every property.</p>
+        </div>
+      </section>
+
       {/* Quick Stats */}
       <section className="bg-[var(--warm-ivory)] border-b">
         <div className="max-w-7xl mx-auto px-4 py-6 grid grid-cols-3 gap-4 text-center">
