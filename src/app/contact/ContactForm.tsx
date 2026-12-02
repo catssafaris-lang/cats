@@ -143,6 +143,7 @@ export default function ContactForm() {
         body: JSON.stringify(payload),
       });
       if (res.ok) {
+        try { (window as any).gtag?.('event', 'generate_lead', { form_name: 'contact' }); } catch {}
         setSent(true);
       } else {
         alert('Submission failed. Please try again or email us directly at info@catssafaris.com');

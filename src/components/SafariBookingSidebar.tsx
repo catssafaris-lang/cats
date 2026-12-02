@@ -36,7 +36,7 @@ export default function SafariBookingSidebar({ safari }: { safari: Safari }) {
       {/* Header */}
       <div className="bg-[#5c4d42] text-white p-6">
         <h3 className="text-xl font-bold mb-1 font-serif">Book This Safari</h3>
-        <p className="text-white/70 text-sm">Personalised itinerary, guaranteed departures</p>
+        <p className="text-white/70 text-sm">Personalised itinerary, written confirmation</p>
       </div>
 
       {/* Safari Quick Info */}

@@ -3,7 +3,7 @@ import TourStyleHub from '@/components/TourStyleHub';
 import { festiveNairobiTours, toCard, isExcursion, isDayTrip } from '@/data/tourStyles';
 
 const title = 'Christmas & New Year Safaris from Nairobi 2026/27 | Festive Season Kenya Tours';
-const description = 'Festive season 2026/27 in Kenya: Christmas and New Year safaris from Nairobi, Nairobi National Park tours over the holidays, Boxing Day day trips and short Masai Mara & Amboseli breaks. Book early for 16 Dec – 2 Jan.';
+const description = 'Festive season 2026/27 in Kenya: Christmas and New Year safaris from Nairobi, Nairobi National Park tours over the holidays, Boxing Day day trips and short Masai Mara & Amboseli breaks. Book early for 20 Dec – 5 Jan.';
 const canonical = '/festive-season-safaris';
 
 export const metadata: Metadata = {
@@ -14,11 +14,11 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
-  { q: 'When is the festive season for safaris in Kenya?', a: 'In our season calendar the festive peak runs from 16 December to 2 January. It is one of the busiest periods of the year for Kenya safaris, so lodges and vehicles book up early.' },
+  { q: 'When is the festive season for safaris in Kenya?', a: 'In our season calendar the festive peak runs from 20 December to 5 January. It is one of the busiest periods of the year for Kenya safaris, so lodges and vehicles book up early.' },
   { q: 'Is Nairobi National Park open on Christmas Day and New Year\'s Day?', a: 'Kenya Wildlife Service parks, including Nairobi National Park, normally open every day of the year. A Christmas morning or New Year\'s Day game drive is a popular family outing. Check with us when booking in case of any special notice.' },
   { q: 'What is the best festive-season trip if I only have one day?', a: 'A private Nairobi National Park half-day tour or a full-day trip to Amboseli, Lake Naivasha with Hell\'s Gate, Lake Nakuru or Ol Pejeta. All start and end in Nairobi with hotel pickup.' },
   { q: 'What can families do in Nairobi over the Christmas holidays?', a: 'Families enjoy Nairobi National Park game drives, the Giraffe Centre, the Sheldrick elephant orphanage visiting hour and the Karen Blixen Museum. These can be combined into one private day with hotel pickup.' },
-  { q: 'Are festive-season prices higher?', a: 'Yes. 16 December to 2 January is priced at peak-season rates on our multi-day packages. Prices shown on cards are starting rates — the festive rate for each package is in its pricing table. All festive safaris are also subject to supplements / extra costs, which are confirmed with you at the time of booking.' },
+  { q: 'Are festive-season prices higher?', a: 'Yes. 20 December to 5 January is priced at peak-season rates on our multi-day packages. Prices shown on cards are starting rates — the festive rate for each package is in its pricing table. All festive safaris are also subject to supplements / extra costs, which are confirmed with you at the time of booking.' },
   { q: 'What is the weather like in Kenya in late December?', a: 'Late December is generally warm, and the short rains usually ease by mid-December, leaving the parks green with good game viewing. Weather can vary, so pack a light rain jacket.' },
   { q: 'Can I spend Christmas or New Year at a safari lodge?', a: 'Yes. Many lodges host festive dinners. All festive safaris are subject to supplements / extra costs (such as compulsory lodge gala dinners), which are confirmed with you at the time of booking — before you pay anything.' },
   { q: 'How early should I book a Christmas safari?', a: 'As early as possible. Popular lodges in the Masai Mara and Amboseli often fill weeks ahead of the holidays. Excursions in Nairobi can sometimes be arranged at shorter notice — WhatsApp us to check.' },
@@ -43,12 +43,12 @@ export default function Page() {
       heroImage={nnp?.image || toCard(tours[0]).image}
       heroAlt="Festive season game drive in Nairobi National Park"
       lead="Spend the holidays in the wild. Nairobi National Park tours, Boxing Day day trips and short Christmas and New Year safaris — all starting in Nairobi."
-      trust={['Festive Peak: 16 Dec – 2 Jan', 'Festive Supplements Confirmed on Booking', 'Private & Group Options', 'Hotel & JKIA Pickup', 'WhatsApp for Instant Help']}
+      trust={['Festive Peak: 20 Dec – 5 Jan', 'Festive Supplements Confirmed on Booking', 'Private & Group Options', 'Hotel & JKIA Pickup', 'WhatsApp for Instant Help']}
       intro={[
         'The festive season is one of the best times to discover Kenya with family and friends. Whether you are home for Christmas, visiting Nairobi over New Year, or looking for a Boxing Day adventure, every tour on this page starts in Nairobi and is ready to book.',
         'Choose a few hours in Nairobi National Park, a full day trip to Amboseli, Lake Naivasha, Lake Nakuru or Ol Pejeta, or a short Christmas or New Year break in the Masai Mara or Amboseli. Each card shows whether it is a Private Tour or a Group Joining Tour.',
       ]}
-      notice="Festive dates (16 December – 2 January) are peak season. Card prices are starting rates; the festive rate for each package is shown in its pricing table. All festive safaris are subject to supplements / extra costs, confirmed upon booking. Lodges fill early — send your dates now so we can hold your preferred option."
+      notice="Festive dates (20 December – 5 January) are peak season. Card prices are starting rates; the festive rate for each package is shown in its pricing table. All festive safaris are subject to supplements / extra costs, confirmed upon booking. Lodges fill early — send your dates now so we can hold your preferred option."
       sections={[
         { id: 'nairobi-national-park', title: 'Nairobi National Park & City Tours over the Holidays', intro: 'Christmas morning game drives, New Year family outings, Giraffe Centre and Sheldrick visits — a few hours from your Nairobi hotel.', tours: pick(isExcursion) },
         { id: 'day-trips', title: 'Boxing Day & New Year Day Trips from Nairobi', intro: 'Out after breakfast, back in Nairobi the same evening.', tours: pick(isDayTrip) },

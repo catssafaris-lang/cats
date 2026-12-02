@@ -117,8 +117,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-lake-naivasha-nakuru-masai-mara-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3630,
@@ -164,102 +164,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3080,
-              "comfort": 3390,
-              "luxury": 3700,
-              "superior_luxury": 4630
-            },
-            "2": {
-              "economy": 2210,
-              "comfort": 2440,
-              "luxury": 2650,
-              "superior_luxury": 3310
-            },
-            "3": {
-              "economy": 2140,
-              "comfort": 2350,
-              "luxury": 2570,
-              "superior_luxury": 3210
-            },
-            "4": {
-              "economy": 2100,
-              "comfort": 2310,
-              "luxury": 2520,
-              "superior_luxury": 3150
-            },
-            "5": {
-              "economy": 2050,
-              "comfort": 2250,
-              "luxury": 2460,
-              "superior_luxury": 3080
-            },
-            "6-7": {
-              "economy": 1990,
-              "comfort": 2180,
-              "luxury": 2390,
-              "superior_luxury": 2990
-            },
-            "srs": {
-              "economy": 340,
-              "comfort": 370,
-              "luxury": 410,
-              "superior_luxury": 530
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4700,
-              "comfort": 5150,
-              "luxury": 5610,
-              "superior_luxury": 7010
-            },
-            "2": {
-              "economy": 3400,
-              "comfort": 3720,
-              "luxury": 4040,
-              "superior_luxury": 5050
-            },
-            "3": {
-              "economy": 3290,
-              "comfort": 3610,
-              "luxury": 3920,
-              "superior_luxury": 4900
-            },
-            "4": {
-              "economy": 3230,
-              "comfort": 3540,
-              "luxury": 3850,
-              "superior_luxury": 4810
-            },
-            "5": {
-              "economy": 3170,
-              "comfort": 3480,
-              "luxury": 3770,
-              "superior_luxury": 4710
-            },
-            "6-7": {
-              "economy": 3070,
-              "comfort": 3360,
-              "luxury": 3650,
-              "superior_luxury": 4560
-            },
-            "srs": {
-              "economy": 490,
-              "comfort": 540,
-              "luxury": 590,
-              "superior_luxury": 760
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3990,
@@ -304,12 +210,59 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 680
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4700,
+              "comfort": 5150,
+              "luxury": 5610,
+              "superior_luxury": 7010
+            },
+            "2": {
+              "economy": 3400,
+              "comfort": 3720,
+              "luxury": 4040,
+              "superior_luxury": 5050
+            },
+            "3": {
+              "economy": 3290,
+              "comfort": 3610,
+              "luxury": 3920,
+              "superior_luxury": 4900
+            },
+            "4": {
+              "economy": 3230,
+              "comfort": 3540,
+              "luxury": 3850,
+              "superior_luxury": 4810
+            },
+            "5": {
+              "economy": 3170,
+              "comfort": 3480,
+              "luxury": 3770,
+              "superior_luxury": 4710
+            },
+            "6-7": {
+              "economy": 3070,
+              "comfort": 3360,
+              "luxury": 3650,
+              "superior_luxury": 4560
+            },
+            "srs": {
+              "economy": 490,
+              "comfort": 540,
+              "luxury": 590,
+              "superior_luxury": 760
+            }
+          }
         }
       },
       "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room",
-      "supplements": "Christmas, New Year (16 Dec – 2 Jan) and Easter: supplements / extra costs apply and are confirmed upon booking."
+      "supplements": "Christmas, New Year (20 Dec – 5 Jan) and Easter: supplements / extra costs apply and are confirmed upon booking."
     },
     "accommodations": {
       "economy": [
@@ -359,8 +312,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "3-day-mara-encounter-masai-mara": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1590,
@@ -399,88 +352,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1460,
-              "comfort": 1610,
-              "luxury": 1750
-            },
-            "2": {
-              "economy": 950,
-              "comfort": 1040,
-              "luxury": 1140
-            },
-            "3": {
-              "economy": 820,
-              "comfort": 900,
-              "luxury": 980
-            },
-            "4": {
-              "economy": 760,
-              "comfort": 840,
-              "luxury": 910
-            },
-            "5": {
-              "economy": 710,
-              "comfort": 780,
-              "luxury": 850
-            },
-            "6-7": {
-              "economy": 690,
-              "comfort": 760,
-              "luxury": 830
-            },
-            "srs": {
-              "economy": 100,
-              "comfort": 110,
-              "luxury": 120
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2120,
-              "comfort": 2330,
-              "luxury": 2540
-            },
-            "2": {
-              "economy": 1490,
-              "comfort": 1640,
-              "luxury": 1790
-            },
-            "3": {
-              "economy": 1330,
-              "comfort": 1460,
-              "luxury": 1600
-            },
-            "4": {
-              "economy": 1250,
-              "comfort": 1380,
-              "luxury": 1500
-            },
-            "5": {
-              "economy": 1190,
-              "comfort": 1310,
-              "luxury": 1430
-            },
-            "6-7": {
-              "economy": 1160,
-              "comfort": 1280,
-              "luxury": 1390
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 150,
-              "luxury": 170
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1800,
@@ -518,9 +391,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 140
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2120,
+              "comfort": 2330,
+              "luxury": 2540
+            },
+            "2": {
+              "economy": 1490,
+              "comfort": 1640,
+              "luxury": 1790
+            },
+            "3": {
+              "economy": 1330,
+              "comfort": 1460,
+              "luxury": 1600
+            },
+            "4": {
+              "economy": 1250,
+              "comfort": 1380,
+              "luxury": 1500
+            },
+            "5": {
+              "economy": 1190,
+              "comfort": 1310,
+              "luxury": 1430
+            },
+            "6-7": {
+              "economy": 1160,
+              "comfort": 1280,
+              "luxury": 1390
+            },
+            "srs": {
+              "economy": 140,
+              "comfort": 150,
+              "luxury": 170
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -600,8 +513,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "2-day-mara-discovery-safari-masai-mara": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1130,
@@ -640,88 +553,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1010,
-              "comfort": 1110,
-              "luxury": 1210
-            },
-            "2": {
-              "economy": 690,
-              "comfort": 760,
-              "luxury": 830
-            },
-            "3": {
-              "economy": 600,
-              "comfort": 660,
-              "luxury": 720
-            },
-            "4": {
-              "economy": 560,
-              "comfort": 620,
-              "luxury": 670
-            },
-            "5": {
-              "economy": 540,
-              "comfort": 590,
-              "luxury": 650
-            },
-            "6-7": {
-              "economy": 510,
-              "comfort": 560,
-              "luxury": 610
-            },
-            "srs": {
-              "economy": 50,
-              "comfort": 60,
-              "luxury": 60
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1600,
-              "comfort": 1760,
-              "luxury": 1920
-            },
-            "2": {
-              "economy": 1180,
-              "comfort": 1300,
-              "luxury": 1420
-            },
-            "3": {
-              "economy": 1070,
-              "comfort": 1180,
-              "luxury": 1280
-            },
-            "4": {
-              "economy": 1020,
-              "comfort": 1120,
-              "luxury": 1220
-            },
-            "5": {
-              "economy": 1000,
-              "comfort": 1100,
-              "luxury": 1200
-            },
-            "6-7": {
-              "economy": 960,
-              "comfort": 1060,
-              "luxury": 1150
-            },
-            "srs": {
-              "economy": 80,
-              "comfort": 90,
-              "luxury": 100
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1400,
@@ -759,9 +592,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 60
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1600,
+              "comfort": 1760,
+              "luxury": 1920
+            },
+            "2": {
+              "economy": 1180,
+              "comfort": 1300,
+              "luxury": 1420
+            },
+            "3": {
+              "economy": 1070,
+              "comfort": 1180,
+              "luxury": 1280
+            },
+            "4": {
+              "economy": 1020,
+              "comfort": 1120,
+              "luxury": 1220
+            },
+            "5": {
+              "economy": 1000,
+              "comfort": 1100,
+              "luxury": 1200
+            },
+            "6-7": {
+              "economy": 960,
+              "comfort": 1060,
+              "luxury": 1150
+            },
+            "srs": {
+              "economy": 80,
+              "comfort": 90,
+              "luxury": 100
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -841,8 +714,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "elephants-on-parade-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 900,
@@ -881,88 +754,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 795,
-              "comfort": 875,
-              "luxury": 955
-            },
-            "2": {
-              "economy": 530,
-              "comfort": 580,
-              "luxury": 635
-            },
-            "3": {
-              "economy": 440,
-              "comfort": 485,
-              "luxury": 530
-            },
-            "4": {
-              "economy": 415,
-              "comfort": 460,
-              "luxury": 495
-            },
-            "5": {
-              "economy": 390,
-              "comfort": 425,
-              "luxury": 470
-            },
-            "6-7": {
-              "economy": 380,
-              "comfort": 415,
-              "luxury": 460
-            },
-            "srs": {
-              "economy": 25,
-              "comfort": 25,
-              "luxury": 35
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1100,
-              "comfort": 1210,
-              "luxury": 1320
-            },
-            "2": {
-              "economy": 710,
-              "comfort": 780,
-              "luxury": 850
-            },
-            "3": {
-              "economy": 600,
-              "comfort": 660,
-              "luxury": 720
-            },
-            "4": {
-              "economy": 560,
-              "comfort": 620,
-              "luxury": 670
-            },
-            "5": {
-              "economy": 510,
-              "comfort": 560,
-              "luxury": 610
-            },
-            "6-7": {
-              "economy": 490,
-              "comfort": 540,
-              "luxury": 590
-            },
-            "srs": {
-              "economy": 40,
-              "comfort": 40,
-              "luxury": 50
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1010,
@@ -1000,9 +793,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 45
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1100,
+              "comfort": 1210,
+              "luxury": 1320
+            },
+            "2": {
+              "economy": 710,
+              "comfort": 780,
+              "luxury": 850
+            },
+            "3": {
+              "economy": 600,
+              "comfort": 660,
+              "luxury": 720
+            },
+            "4": {
+              "economy": 560,
+              "comfort": 620,
+              "luxury": 670
+            },
+            "5": {
+              "economy": 510,
+              "comfort": 560,
+              "luxury": 610
+            },
+            "6-7": {
+              "economy": 490,
+              "comfort": 540,
+              "luxury": 590
+            },
+            "srs": {
+              "economy": 40,
+              "comfort": 40,
+              "luxury": 50
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -1037,8 +870,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-days-masai-mara-amboseli-unlimited-wildlife": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3030,
@@ -1077,88 +910,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2660,
-              "comfort": 2930,
-              "luxury": 3190
-            },
-            "2": {
-              "economy": 1750,
-              "comfort": 1930,
-              "luxury": 2100
-            },
-            "3": {
-              "economy": 1510,
-              "comfort": 1660,
-              "luxury": 1810
-            },
-            "4": {
-              "economy": 1390,
-              "comfort": 1530,
-              "luxury": 1670
-            },
-            "5": {
-              "economy": 1310,
-              "comfort": 1440,
-              "luxury": 1570
-            },
-            "6-7": {
-              "economy": 1260,
-              "comfort": 1390,
-              "luxury": 1510
-            },
-            "srs": {
-              "economy": 180,
-              "comfort": 200,
-              "luxury": 220
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4390,
-              "comfort": 4830,
-              "luxury": 5270
-            },
-            "2": {
-              "economy": 2890,
-              "comfort": 3180,
-              "luxury": 3470
-            },
-            "3": {
-              "economy": 2490,
-              "comfort": 2740,
-              "luxury": 2990
-            },
-            "4": {
-              "economy": 2280,
-              "comfort": 2510,
-              "luxury": 2740
-            },
-            "5": {
-              "economy": 2170,
-              "comfort": 2390,
-              "luxury": 2600
-            },
-            "6-7": {
-              "economy": 2080,
-              "comfort": 2290,
-              "luxury": 2500
-            },
-            "srs": {
-              "economy": 300,
-              "comfort": 330,
-              "luxury": 360
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3400,
@@ -1196,9 +949,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 280
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4390,
+              "comfort": 4830,
+              "luxury": 5270
+            },
+            "2": {
+              "economy": 2890,
+              "comfort": 3180,
+              "luxury": 3470
+            },
+            "3": {
+              "economy": 2490,
+              "comfort": 2740,
+              "luxury": 2990
+            },
+            "4": {
+              "economy": 2280,
+              "comfort": 2510,
+              "luxury": 2740
+            },
+            "5": {
+              "economy": 2170,
+              "comfort": 2390,
+              "luxury": 2600
+            },
+            "6-7": {
+              "economy": 2080,
+              "comfort": 2290,
+              "luxury": 2500
+            },
+            "srs": {
+              "economy": 300,
+              "comfort": 330,
+              "luxury": 360
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -1251,8 +1044,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-days-lakes-to-lions-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2290,
@@ -1291,88 +1084,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2050,
-              "comfort": 2260,
-              "luxury": 2460
-            },
-            "2": {
-              "economy": 1360,
-              "comfort": 1500,
-              "luxury": 1630
-            },
-            "3": {
-              "economy": 1180,
-              "comfort": 1300,
-              "luxury": 1420
-            },
-            "4": {
-              "economy": 1080,
-              "comfort": 1190,
-              "luxury": 1300
-            },
-            "5": {
-              "economy": 1030,
-              "comfort": 1130,
-              "luxury": 1240
-            },
-            "6-7": {
-              "economy": 1000,
-              "comfort": 1100,
-              "luxury": 1200
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 150,
-              "luxury": 170
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2920,
-              "comfort": 3210,
-              "luxury": 3500
-            },
-            "2": {
-              "economy": 2040,
-              "comfort": 2240,
-              "luxury": 2450
-            },
-            "3": {
-              "economy": 1810,
-              "comfort": 1990,
-              "luxury": 2170
-            },
-            "4": {
-              "economy": 1700,
-              "comfort": 1870,
-              "luxury": 2040
-            },
-            "5": {
-              "economy": 1630,
-              "comfort": 1790,
-              "luxury": 1960
-            },
-            "6-7": {
-              "economy": 1590,
-              "comfort": 1750,
-              "luxury": 1910
-            },
-            "srs": {
-              "economy": 210,
-              "comfort": 230,
-              "luxury": 250
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2460,
@@ -1410,9 +1123,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 190
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2920,
+              "comfort": 3210,
+              "luxury": 3500
+            },
+            "2": {
+              "economy": 2040,
+              "comfort": 2240,
+              "luxury": 2450
+            },
+            "3": {
+              "economy": 1810,
+              "comfort": 1990,
+              "luxury": 2170
+            },
+            "4": {
+              "economy": 1700,
+              "comfort": 1870,
+              "luxury": 2040
+            },
+            "5": {
+              "economy": 1630,
+              "comfort": 1790,
+              "luxury": 1960
+            },
+            "6-7": {
+              "economy": 1590,
+              "comfort": 1750,
+              "luxury": 1910
+            },
+            "srs": {
+              "economy": 210,
+              "comfort": 230,
+              "luxury": 250
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -1435,8 +1188,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "3-days-twin-parks-safari-tsavo": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1330,
@@ -1475,88 +1228,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1175,
-              "comfort": 1290,
-              "luxury": 1410
-            },
-            "2": {
-              "economy": 785,
-              "comfort": 865,
-              "luxury": 945
-            },
-            "3": {
-              "economy": 670,
-              "comfort": 740,
-              "luxury": 805
-            },
-            "4": {
-              "economy": 615,
-              "comfort": 680,
-              "luxury": 740
-            },
-            "5": {
-              "economy": 580,
-              "comfort": 645,
-              "luxury": 695
-            },
-            "6-7": {
-              "economy": 565,
-              "comfort": 615,
-              "luxury": 680
-            },
-            "srs": {
-              "economy": 45,
-              "comfort": 55,
-              "luxury": 55
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1570,
-              "comfort": 1730,
-              "luxury": 1880
-            },
-            "2": {
-              "economy": 1010,
-              "comfort": 1110,
-              "luxury": 1210
-            },
-            "3": {
-              "economy": 840,
-              "comfort": 920,
-              "luxury": 1010
-            },
-            "4": {
-              "economy": 770,
-              "comfort": 850,
-              "luxury": 920
-            },
-            "5": {
-              "economy": 720,
-              "comfort": 790,
-              "luxury": 860
-            },
-            "6-7": {
-              "economy": 690,
-              "comfort": 760,
-              "luxury": 830
-            },
-            "srs": {
-              "economy": 80,
-              "comfort": 90,
-              "luxury": 100
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1495,
@@ -1594,9 +1267,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 65
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1570,
+              "comfort": 1730,
+              "luxury": 1880
+            },
+            "2": {
+              "economy": 1010,
+              "comfort": 1110,
+              "luxury": 1210
+            },
+            "3": {
+              "economy": 840,
+              "comfort": 920,
+              "luxury": 1010
+            },
+            "4": {
+              "economy": 770,
+              "comfort": 850,
+              "luxury": 920
+            },
+            "5": {
+              "economy": 720,
+              "comfort": 790,
+              "luxury": 860
+            },
+            "6-7": {
+              "economy": 690,
+              "comfort": 760,
+              "luxury": 830
+            },
+            "srs": {
+              "economy": 80,
+              "comfort": 90,
+              "luxury": 100
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -1654,7 +1367,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -1695,7 +1408,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -1736,7 +1449,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -1777,7 +1490,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -1818,7 +1531,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -1828,7 +1541,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "min_price": 160,
       "currency": "USD",
       "note": "Per person rate in a shared 4x4 Land Cruiser. Minimum 7 travellers required. Price includes park fees, professional guide, and bottled water.",
-      "child_note": "Child rates (ages 3-11) available on request. Infants under 3 travel free."
+      "child_note": "Child rates (ages 3-10) available on request. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -1869,7 +1582,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -1910,7 +1623,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": {
       "economy": [
@@ -1955,8 +1668,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-tanzania-wildlife-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4680,
@@ -1995,88 +1708,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4120,
-              "comfort": 4530,
-              "luxury": 4940
-            },
-            "2": {
-              "economy": 2710,
-              "comfort": 2980,
-              "luxury": 3250
-            },
-            "3": {
-              "economy": 2330,
-              "comfort": 2560,
-              "luxury": 2800
-            },
-            "4": {
-              "economy": 2140,
-              "comfort": 2350,
-              "luxury": 2570
-            },
-            "5": {
-              "economy": 2030,
-              "comfort": 2230,
-              "luxury": 2440
-            },
-            "6-7": {
-              "economy": 1950,
-              "comfort": 2140,
-              "luxury": 2340
-            },
-            "srs": {
-              "economy": 270,
-              "comfort": 300,
-              "luxury": 320
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 6780,
-              "comfort": 7460,
-              "luxury": 8140
-            },
-            "2": {
-              "economy": 4460,
-              "comfort": 4910,
-              "luxury": 5350
-            },
-            "3": {
-              "economy": 3830,
-              "comfort": 4210,
-              "luxury": 4600
-            },
-            "4": {
-              "economy": 3530,
-              "comfort": 3880,
-              "luxury": 4240
-            },
-            "5": {
-              "economy": 3340,
-              "comfort": 3670,
-              "luxury": 4010
-            },
-            "6-7": {
-              "economy": 3210,
-              "comfort": 3530,
-              "luxury": 3850
-            },
-            "srs": {
-              "economy": 450,
-              "comfort": 500,
-              "luxury": 540
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 5240,
@@ -2114,9 +1747,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 420
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 6780,
+              "comfort": 7460,
+              "luxury": 8140
+            },
+            "2": {
+              "economy": 4460,
+              "comfort": 4910,
+              "luxury": 5350
+            },
+            "3": {
+              "economy": 3830,
+              "comfort": 4210,
+              "luxury": 4600
+            },
+            "4": {
+              "economy": 3530,
+              "comfort": 3880,
+              "luxury": 4240
+            },
+            "5": {
+              "economy": 3340,
+              "comfort": 3670,
+              "luxury": 4010
+            },
+            "6-7": {
+              "economy": 3210,
+              "comfort": 3530,
+              "luxury": 3850
+            },
+            "srs": {
+              "economy": 450,
+              "comfort": 500,
+              "luxury": 540
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -2165,8 +1838,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-best-of-kenya-tanzania-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 6530,
@@ -2205,88 +1878,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 5750,
-              "comfort": 6330,
-              "luxury": 6900
-            },
-            "2": {
-              "economy": 3780,
-              "comfort": 4160,
-              "luxury": 4540
-            },
-            "3": {
-              "economy": 3250,
-              "comfort": 3580,
-              "luxury": 3900
-            },
-            "4": {
-              "economy": 2990,
-              "comfort": 3290,
-              "luxury": 3590
-            },
-            "5": {
-              "economy": 2840,
-              "comfort": 3120,
-              "luxury": 3410
-            },
-            "6-7": {
-              "economy": 2730,
-              "comfort": 3000,
-              "luxury": 3280
-            },
-            "srs": {
-              "economy": 380,
-              "comfort": 420,
-              "luxury": 460
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 9460,
-              "comfort": 10410,
-              "luxury": 11350
-            },
-            "2": {
-              "economy": 6230,
-              "comfort": 6850,
-              "luxury": 7480
-            },
-            "3": {
-              "economy": 5360,
-              "comfort": 5900,
-              "luxury": 6430
-            },
-            "4": {
-              "economy": 4920,
-              "comfort": 5410,
-              "luxury": 5900
-            },
-            "5": {
-              "economy": 4680,
-              "comfort": 5150,
-              "luxury": 5620
-            },
-            "6-7": {
-              "economy": 4490,
-              "comfort": 4940,
-              "luxury": 5390
-            },
-            "srs": {
-              "economy": 620,
-              "comfort": 680,
-              "luxury": 740
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 7320,
@@ -2324,9 +1917,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 580
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 9460,
+              "comfort": 10410,
+              "luxury": 11350
+            },
+            "2": {
+              "economy": 6230,
+              "comfort": 6850,
+              "luxury": 7480
+            },
+            "3": {
+              "economy": 5360,
+              "comfort": 5900,
+              "luxury": 6430
+            },
+            "4": {
+              "economy": 4920,
+              "comfort": 5410,
+              "luxury": 5900
+            },
+            "5": {
+              "economy": 4680,
+              "comfort": 5150,
+              "luxury": 5620
+            },
+            "6-7": {
+              "economy": 4490,
+              "comfort": 4940,
+              "luxury": 5390
+            },
+            "srs": {
+              "economy": 620,
+              "comfort": 680,
+              "luxury": 740
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -2387,8 +2020,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "8-day-kenya-tanzania-zanzibar-beach-combo": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 8140,
@@ -2427,88 +2060,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 7160,
-              "comfort": 7880,
-              "luxury": 8590
-            },
-            "2": {
-              "economy": 4710,
-              "comfort": 5180,
-              "luxury": 5650
-            },
-            "3": {
-              "economy": 4050,
-              "comfort": 4460,
-              "luxury": 4860
-            },
-            "4": {
-              "economy": 3720,
-              "comfort": 4090,
-              "luxury": 4460
-            },
-            "5": {
-              "economy": 3540,
-              "comfort": 3890,
-              "luxury": 4250
-            },
-            "6-7": {
-              "economy": 3400,
-              "comfort": 3740,
-              "luxury": 4080
-            },
-            "srs": {
-              "economy": 470,
-              "comfort": 520,
-              "luxury": 560
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 11800,
-              "comfort": 12980,
-              "luxury": 14160
-            },
-            "2": {
-              "economy": 7770,
-              "comfort": 8550,
-              "luxury": 9320
-            },
-            "3": {
-              "economy": 6680,
-              "comfort": 7350,
-              "luxury": 8020
-            },
-            "4": {
-              "economy": 6130,
-              "comfort": 6740,
-              "luxury": 7360
-            },
-            "5": {
-              "economy": 5830,
-              "comfort": 6410,
-              "luxury": 7000
-            },
-            "6-7": {
-              "economy": 5590,
-              "comfort": 6150,
-              "luxury": 6710
-            },
-            "srs": {
-              "economy": 780,
-              "comfort": 860,
-              "luxury": 940
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 9110,
@@ -2546,9 +2099,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 720
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 11800,
+              "comfort": 12980,
+              "luxury": 14160
+            },
+            "2": {
+              "economy": 7770,
+              "comfort": 8550,
+              "luxury": 9320
+            },
+            "3": {
+              "economy": 6680,
+              "comfort": 7350,
+              "luxury": 8020
+            },
+            "4": {
+              "economy": 6130,
+              "comfort": 6740,
+              "luxury": 7360
+            },
+            "5": {
+              "economy": 5830,
+              "comfort": 6410,
+              "luxury": 7000
+            },
+            "6-7": {
+              "economy": 5590,
+              "comfort": 6150,
+              "luxury": 6710
+            },
+            "srs": {
+              "economy": 780,
+              "comfort": 860,
+              "luxury": 940
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -2621,8 +2214,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "10-day-east-africa-grand-circuit": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 9280,
@@ -2661,88 +2254,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 8160,
-              "comfort": 8980,
-              "luxury": 9790
-            },
-            "2": {
-              "economy": 5370,
-              "comfort": 5910,
-              "luxury": 6440
-            },
-            "3": {
-              "economy": 4620,
-              "comfort": 5080,
-              "luxury": 5540
-            },
-            "4": {
-              "economy": 4240,
-              "comfort": 4660,
-              "luxury": 5090
-            },
-            "5": {
-              "economy": 4030,
-              "comfort": 4430,
-              "luxury": 4840
-            },
-            "6-7": {
-              "economy": 3870,
-              "comfort": 4260,
-              "luxury": 4640
-            },
-            "srs": {
-              "economy": 540,
-              "comfort": 590,
-              "luxury": 650
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 13450,
-              "comfort": 14800,
-              "luxury": 16140
-            },
-            "2": {
-              "economy": 8850,
-              "comfort": 9740,
-              "luxury": 10620
-            },
-            "3": {
-              "economy": 7610,
-              "comfort": 8370,
-              "luxury": 9130
-            },
-            "4": {
-              "economy": 6990,
-              "comfort": 7690,
-              "luxury": 8390
-            },
-            "5": {
-              "economy": 6640,
-              "comfort": 7300,
-              "luxury": 7970
-            },
-            "6-7": {
-              "economy": 6370,
-              "comfort": 7010,
-              "luxury": 7640
-            },
-            "srs": {
-              "economy": 890,
-              "comfort": 980,
-              "luxury": 1070
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 10380,
@@ -2780,9 +2293,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 830
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 13450,
+              "comfort": 14800,
+              "luxury": 16140
+            },
+            "2": {
+              "economy": 8850,
+              "comfort": 9740,
+              "luxury": 10620
+            },
+            "3": {
+              "economy": 7610,
+              "comfort": 8370,
+              "luxury": 9130
+            },
+            "4": {
+              "economy": 6990,
+              "comfort": 7690,
+              "luxury": 8390
+            },
+            "5": {
+              "economy": 6640,
+              "comfort": 7300,
+              "luxury": 7970
+            },
+            "6-7": {
+              "economy": 6370,
+              "comfort": 7010,
+              "luxury": 7640
+            },
+            "srs": {
+              "economy": 890,
+              "comfort": 980,
+              "luxury": 1070
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -2855,8 +2408,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-zanzibar-beach-holiday": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1830,
@@ -2895,88 +2448,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1620,
-              "comfort": 1780,
-              "luxury": 1940
-            },
-            "2": {
-              "economy": 1060,
-              "comfort": 1170,
-              "luxury": 1270
-            },
-            "3": {
-              "economy": 920,
-              "comfort": 1010,
-              "luxury": 1100
-            },
-            "4": {
-              "economy": 840,
-              "comfort": 920,
-              "luxury": 1010
-            },
-            "5": {
-              "economy": 800,
-              "comfort": 880,
-              "luxury": 960
-            },
-            "6-7": {
-              "economy": 770,
-              "comfort": 850,
-              "luxury": 920
-            },
-            "srs": {
-              "economy": 110,
-              "comfort": 120,
-              "luxury": 130
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2660,
-              "comfort": 2930,
-              "luxury": 3190
-            },
-            "2": {
-              "economy": 1750,
-              "comfort": 1930,
-              "luxury": 2100
-            },
-            "3": {
-              "economy": 1510,
-              "comfort": 1660,
-              "luxury": 1810
-            },
-            "4": {
-              "economy": 1390,
-              "comfort": 1530,
-              "luxury": 1670
-            },
-            "5": {
-              "economy": 1310,
-              "comfort": 1440,
-              "luxury": 1570
-            },
-            "6-7": {
-              "economy": 1260,
-              "comfort": 1390,
-              "luxury": 1510
-            },
-            "srs": {
-              "economy": 180,
-              "comfort": 200,
-              "luxury": 220
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2060,
@@ -3014,9 +2487,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 170
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2660,
+              "comfort": 2930,
+              "luxury": 3190
+            },
+            "2": {
+              "economy": 1750,
+              "comfort": 1930,
+              "luxury": 2100
+            },
+            "3": {
+              "economy": 1510,
+              "comfort": 1660,
+              "luxury": 1810
+            },
+            "4": {
+              "economy": 1390,
+              "comfort": 1530,
+              "luxury": 1670
+            },
+            "5": {
+              "economy": 1310,
+              "comfort": 1440,
+              "luxury": 1570
+            },
+            "6-7": {
+              "economy": 1260,
+              "comfort": 1390,
+              "luxury": 1510
+            },
+            "srs": {
+              "economy": 180,
+              "comfort": 200,
+              "luxury": 220
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -3061,8 +2574,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "3-day-nairobi-to-diani-amboseli-giants": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1450,
@@ -3101,88 +2614,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1280,
-              "comfort": 1410,
-              "luxury": 1535
-            },
-            "2": {
-              "economy": 830,
-              "comfort": 910,
-              "luxury": 995
-            },
-            "3": {
-              "economy": 705,
-              "comfort": 775,
-              "luxury": 845
-            },
-            "4": {
-              "economy": 635,
-              "comfort": 695,
-              "luxury": 760
-            },
-            "5": {
-              "economy": 600,
-              "comfort": 660,
-              "luxury": 725
-            },
-            "6-7": {
-              "economy": 575,
-              "comfort": 635,
-              "luxury": 690
-            },
-            "srs": {
-              "economy": 70,
-              "comfort": 80,
-              "luxury": 90
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1850,
-              "comfort": 2040,
-              "luxury": 2220
-            },
-            "2": {
-              "economy": 1230,
-              "comfort": 1350,
-              "luxury": 1480
-            },
-            "3": {
-              "economy": 1040,
-              "comfort": 1140,
-              "luxury": 1250
-            },
-            "4": {
-              "economy": 950,
-              "comfort": 1040,
-              "luxury": 1140
-            },
-            "5": {
-              "economy": 900,
-              "comfort": 990,
-              "luxury": 1080
-            },
-            "6-7": {
-              "economy": 870,
-              "comfort": 960,
-              "luxury": 1040
-            },
-            "srs": {
-              "economy": 100,
-              "comfort": 110,
-              "luxury": 120
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1630,
@@ -3220,9 +2653,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 110
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1850,
+              "comfort": 2040,
+              "luxury": 2220
+            },
+            "2": {
+              "economy": 1230,
+              "comfort": 1350,
+              "luxury": 1480
+            },
+            "3": {
+              "economy": 1040,
+              "comfort": 1140,
+              "luxury": 1250
+            },
+            "4": {
+              "economy": 950,
+              "comfort": 1040,
+              "luxury": 1140
+            },
+            "5": {
+              "economy": 900,
+              "comfort": 990,
+              "luxury": 1080
+            },
+            "6-7": {
+              "economy": 870,
+              "comfort": 960,
+              "luxury": 1040
+            },
+            "srs": {
+              "economy": 100,
+              "comfort": 110,
+              "luxury": 120
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -3257,8 +2730,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-amboseli-tsavo-beast-to-beach": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2020,
@@ -3297,88 +2770,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1780,
-              "comfort": 1960,
-              "luxury": 2135
-            },
-            "2": {
-              "economy": 1200,
-              "comfort": 1325,
-              "luxury": 1440
-            },
-            "3": {
-              "economy": 1030,
-              "comfort": 1140,
-              "luxury": 1235
-            },
-            "4": {
-              "economy": 945,
-              "comfort": 1040,
-              "luxury": 1130
-            },
-            "5": {
-              "economy": 900,
-              "comfort": 990,
-              "luxury": 1075
-            },
-            "6-7": {
-              "economy": 855,
-              "comfort": 945,
-              "luxury": 1025
-            },
-            "srs": {
-              "economy": 80,
-              "comfort": 90,
-              "luxury": 95
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2330,
-              "comfort": 2560,
-              "luxury": 2800
-            },
-            "2": {
-              "economy": 1540,
-              "comfort": 1690,
-              "luxury": 1850
-            },
-            "3": {
-              "economy": 1310,
-              "comfort": 1440,
-              "luxury": 1570
-            },
-            "4": {
-              "economy": 1200,
-              "comfort": 1320,
-              "luxury": 1440
-            },
-            "5": {
-              "economy": 1140,
-              "comfort": 1250,
-              "luxury": 1370
-            },
-            "6-7": {
-              "economy": 1080,
-              "comfort": 1190,
-              "luxury": 1300
-            },
-            "srs": {
-              "economy": 120,
-              "comfort": 130,
-              "luxury": 140
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2270,
@@ -3416,9 +2809,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 125
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2330,
+              "comfort": 2560,
+              "luxury": 2800
+            },
+            "2": {
+              "economy": 1540,
+              "comfort": 1690,
+              "luxury": 1850
+            },
+            "3": {
+              "economy": 1310,
+              "comfort": 1440,
+              "luxury": 1570
+            },
+            "4": {
+              "economy": 1200,
+              "comfort": 1320,
+              "luxury": 1440
+            },
+            "5": {
+              "economy": 1140,
+              "comfort": 1250,
+              "luxury": 1370
+            },
+            "6-7": {
+              "economy": 1080,
+              "comfort": 1190,
+              "luxury": 1300
+            },
+            "srs": {
+              "economy": 120,
+              "comfort": 130,
+              "luxury": 140
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -3453,8 +2886,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "10-day-kenya-highlights-diani-beach": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 5110,
@@ -3493,88 +2926,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4500,
-              "comfort": 4950,
-              "luxury": 5400
-            },
-            "2": {
-              "economy": 2960,
-              "comfort": 3260,
-              "luxury": 3550
-            },
-            "3": {
-              "economy": 2540,
-              "comfort": 2790,
-              "luxury": 3050
-            },
-            "4": {
-              "economy": 2340,
-              "comfort": 2570,
-              "luxury": 2810
-            },
-            "5": {
-              "economy": 2220,
-              "comfort": 2440,
-              "luxury": 2660
-            },
-            "6-7": {
-              "economy": 2140,
-              "comfort": 2350,
-              "luxury": 2570
-            },
-            "srs": {
-              "economy": 300,
-              "comfort": 330,
-              "luxury": 360
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 7410,
-              "comfort": 8150,
-              "luxury": 8890
-            },
-            "2": {
-              "economy": 4870,
-              "comfort": 5360,
-              "luxury": 5840
-            },
-            "3": {
-              "economy": 4190,
-              "comfort": 4610,
-              "luxury": 5030
-            },
-            "4": {
-              "economy": 3860,
-              "comfort": 4250,
-              "luxury": 4630
-            },
-            "5": {
-              "economy": 3660,
-              "comfort": 4030,
-              "luxury": 4390
-            },
-            "6-7": {
-              "economy": 3520,
-              "comfort": 3870,
-              "luxury": 4220
-            },
-            "srs": {
-              "economy": 490,
-              "comfort": 540,
-              "luxury": 590
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 5720,
@@ -3612,9 +2965,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 460
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 7410,
+              "comfort": 8150,
+              "luxury": 8890
+            },
+            "2": {
+              "economy": 4870,
+              "comfort": 5360,
+              "luxury": 5840
+            },
+            "3": {
+              "economy": 4190,
+              "comfort": 4610,
+              "luxury": 5030
+            },
+            "4": {
+              "economy": 3860,
+              "comfort": 4250,
+              "luxury": 4630
+            },
+            "5": {
+              "economy": 3660,
+              "comfort": 4030,
+              "luxury": 4390
+            },
+            "6-7": {
+              "economy": 3520,
+              "comfort": 3870,
+              "luxury": 4220
+            },
+            "srs": {
+              "economy": 490,
+              "comfort": 540,
+              "luxury": 590
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -3685,8 +3078,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "2-day-diani-beach-to-tsavo-east": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "6-7": {
               "economy": 360,
@@ -3708,54 +3101,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "6-7": {
-              "economy": 320,
-              "comfort": 355,
-              "luxury": 380,
-              "superior_luxury": 475
-            },
-            "01": {
-              "economy": 730,
-              "comfort": 805,
-              "luxury": 880,
-              "superior_luxury": 1095
-            },
-            "srs": {
-              "economy": 25,
-              "comfort": 25,
-              "luxury": 35,
-              "superior_luxury": 35
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "6-7": {
-              "economy": 430,
-              "comfort": 470,
-              "luxury": 520,
-              "superior_luxury": 640
-            },
-            "01": {
-              "economy": 990,
-              "comfort": 1090,
-              "luxury": 1190,
-              "superior_luxury": 1480
-            },
-            "srs": {
-              "economy": 40,
-              "comfort": 40,
-              "luxury": 50,
-              "superior_luxury": 60
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "6-7": {
               "economy": 405,
@@ -3776,9 +3123,32 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 45
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "6-7": {
+              "economy": 430,
+              "comfort": 470,
+              "luxury": 520,
+              "superior_luxury": 640
+            },
+            "01": {
+              "economy": 990,
+              "comfort": 1090,
+              "luxury": 1190,
+              "superior_luxury": 1480
+            },
+            "srs": {
+              "economy": 40,
+              "comfort": 40,
+              "luxury": 50,
+              "superior_luxury": 60
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -3802,8 +3172,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "3-day-diani-to-amboseli-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1860,
@@ -3842,88 +3212,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1630,
-              "comfort": 1790,
-              "luxury": 1960
-            },
-            "2": {
-              "economy": 1070,
-              "comfort": 1180,
-              "luxury": 1280
-            },
-            "3": {
-              "economy": 930,
-              "comfort": 1020,
-              "luxury": 1120
-            },
-            "4": {
-              "economy": 850,
-              "comfort": 940,
-              "luxury": 1020
-            },
-            "5": {
-              "economy": 810,
-              "comfort": 890,
-              "luxury": 970
-            },
-            "6-7": {
-              "economy": 780,
-              "comfort": 860,
-              "luxury": 940
-            },
-            "srs": {
-              "economy": 110,
-              "comfort": 120,
-              "luxury": 130
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2690,
-              "comfort": 2960,
-              "luxury": 3230
-            },
-            "2": {
-              "economy": 1770,
-              "comfort": 1950,
-              "luxury": 2120
-            },
-            "3": {
-              "economy": 1520,
-              "comfort": 1670,
-              "luxury": 1820
-            },
-            "4": {
-              "economy": 1400,
-              "comfort": 1540,
-              "luxury": 1680
-            },
-            "5": {
-              "economy": 1330,
-              "comfort": 1460,
-              "luxury": 1600
-            },
-            "6-7": {
-              "economy": 1280,
-              "comfort": 1410,
-              "luxury": 1540
-            },
-            "srs": {
-              "economy": 180,
-              "comfort": 200,
-              "luxury": 220
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2070,
@@ -3961,9 +3251,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 170
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2690,
+              "comfort": 2960,
+              "luxury": 3230
+            },
+            "2": {
+              "economy": 1770,
+              "comfort": 1950,
+              "luxury": 2120
+            },
+            "3": {
+              "economy": 1520,
+              "comfort": 1670,
+              "luxury": 1820
+            },
+            "4": {
+              "economy": 1400,
+              "comfort": 1540,
+              "luxury": 1680
+            },
+            "5": {
+              "economy": 1330,
+              "comfort": 1460,
+              "luxury": 1600
+            },
+            "6-7": {
+              "economy": 1280,
+              "comfort": 1410,
+              "luxury": 1540
+            },
+            "srs": {
+              "economy": 180,
+              "comfort": 200,
+              "luxury": 220
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -3996,8 +3326,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-coastal-wildlife-explorer-diani": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2450,
@@ -4036,88 +3366,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2170,
-              "comfort": 2390,
-              "luxury": 2600
-            },
-            "2": {
-              "economy": 1420,
-              "comfort": 1560,
-              "luxury": 1700
-            },
-            "3": {
-              "economy": 1230,
-              "comfort": 1350,
-              "luxury": 1480
-            },
-            "4": {
-              "economy": 1130,
-              "comfort": 1240,
-              "luxury": 1360
-            },
-            "5": {
-              "economy": 1070,
-              "comfort": 1180,
-              "luxury": 1280
-            },
-            "6-7": {
-              "economy": 1030,
-              "comfort": 1130,
-              "luxury": 1240
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 150,
-              "luxury": 170
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3570,
-              "comfort": 3930,
-              "luxury": 4280
-            },
-            "2": {
-              "economy": 2340,
-              "comfort": 2570,
-              "luxury": 2810
-            },
-            "3": {
-              "economy": 2020,
-              "comfort": 2220,
-              "luxury": 2420
-            },
-            "4": {
-              "economy": 1850,
-              "comfort": 2040,
-              "luxury": 2220
-            },
-            "5": {
-              "economy": 1760,
-              "comfort": 1940,
-              "luxury": 2110
-            },
-            "6-7": {
-              "economy": 1690,
-              "comfort": 1860,
-              "luxury": 2030
-            },
-            "srs": {
-              "economy": 240,
-              "comfort": 260,
-              "luxury": 290
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2760,
@@ -4155,9 +3405,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 230
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3570,
+              "comfort": 3930,
+              "luxury": 4280
+            },
+            "2": {
+              "economy": 2340,
+              "comfort": 2570,
+              "luxury": 2810
+            },
+            "3": {
+              "economy": 2020,
+              "comfort": 2220,
+              "luxury": 2420
+            },
+            "4": {
+              "economy": 1850,
+              "comfort": 2040,
+              "luxury": 2220
+            },
+            "5": {
+              "economy": 1760,
+              "comfort": 1940,
+              "luxury": 2110
+            },
+            "6-7": {
+              "economy": 1690,
+              "comfort": 1860,
+              "luxury": 2030
+            },
+            "srs": {
+              "economy": 240,
+              "comfort": 260,
+              "luxury": 290
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -4203,8 +3493,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-kenya-safari-and-diani-beach": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4920,
@@ -4243,88 +3533,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4330,
-              "comfort": 4760,
-              "luxury": 5200
-            },
-            "2": {
-              "economy": 2850,
-              "comfort": 3140,
-              "luxury": 3420
-            },
-            "3": {
-              "economy": 2450,
-              "comfort": 2700,
-              "luxury": 2940
-            },
-            "4": {
-              "economy": 2260,
-              "comfort": 2490,
-              "luxury": 2710
-            },
-            "5": {
-              "economy": 2140,
-              "comfort": 2350,
-              "luxury": 2570
-            },
-            "6-7": {
-              "economy": 2050,
-              "comfort": 2260,
-              "luxury": 2460
-            },
-            "srs": {
-              "economy": 280,
-              "comfort": 310,
-              "luxury": 340
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 7140,
-              "comfort": 7850,
-              "luxury": 8570
-            },
-            "2": {
-              "economy": 4700,
-              "comfort": 5170,
-              "luxury": 5640
-            },
-            "3": {
-              "economy": 4040,
-              "comfort": 4440,
-              "luxury": 4850
-            },
-            "4": {
-              "economy": 3710,
-              "comfort": 4080,
-              "luxury": 4450
-            },
-            "5": {
-              "economy": 3530,
-              "comfort": 3880,
-              "luxury": 4240
-            },
-            "6-7": {
-              "economy": 3380,
-              "comfort": 3720,
-              "luxury": 4060
-            },
-            "srs": {
-              "economy": 470,
-              "comfort": 520,
-              "luxury": 560
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 5510,
@@ -4362,9 +3572,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 430
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 7140,
+              "comfort": 7850,
+              "luxury": 8570
+            },
+            "2": {
+              "economy": 4700,
+              "comfort": 5170,
+              "luxury": 5640
+            },
+            "3": {
+              "economy": 4040,
+              "comfort": 4440,
+              "luxury": 4850
+            },
+            "4": {
+              "economy": 3710,
+              "comfort": 4080,
+              "luxury": 4450
+            },
+            "5": {
+              "economy": 3530,
+              "comfort": 3880,
+              "luxury": 4240
+            },
+            "6-7": {
+              "economy": 3380,
+              "comfort": 3720,
+              "luxury": 4060
+            },
+            "srs": {
+              "economy": 470,
+              "comfort": 520,
+              "luxury": 560
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -4426,8 +3676,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "2-day-amboseli-express": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1200,
@@ -4466,88 +3716,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1070,
-              "comfort": 1180,
-              "luxury": 1280
-            },
-            "2": {
-              "economy": 700,
-              "comfort": 770,
-              "luxury": 840
-            },
-            "3": {
-              "economy": 600,
-              "comfort": 660,
-              "luxury": 720
-            },
-            "4": {
-              "economy": 560,
-              "comfort": 620,
-              "luxury": 670
-            },
-            "5": {
-              "economy": 530,
-              "comfort": 580,
-              "luxury": 640
-            },
-            "6-7": {
-              "economy": 500,
-              "comfort": 550,
-              "luxury": 600
-            },
-            "srs": {
-              "economy": 80,
-              "comfort": 90,
-              "luxury": 100
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1760,
-              "comfort": 1940,
-              "luxury": 2110
-            },
-            "2": {
-              "economy": 1160,
-              "comfort": 1280,
-              "luxury": 1390
-            },
-            "3": {
-              "economy": 1000,
-              "comfort": 1100,
-              "luxury": 1200
-            },
-            "4": {
-              "economy": 920,
-              "comfort": 1010,
-              "luxury": 1100
-            },
-            "5": {
-              "economy": 870,
-              "comfort": 960,
-              "luxury": 1040
-            },
-            "6-7": {
-              "economy": 830,
-              "comfort": 910,
-              "luxury": 1000
-            },
-            "srs": {
-              "economy": 120,
-              "comfort": 130,
-              "luxury": 140
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1360,
@@ -4585,9 +3755,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 110
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1760,
+              "comfort": 1940,
+              "luxury": 2110
+            },
+            "2": {
+              "economy": 1160,
+              "comfort": 1280,
+              "luxury": 1390
+            },
+            "3": {
+              "economy": 1000,
+              "comfort": 1100,
+              "luxury": 1200
+            },
+            "4": {
+              "economy": 920,
+              "comfort": 1010,
+              "luxury": 1100
+            },
+            "5": {
+              "economy": 870,
+              "comfort": 960,
+              "luxury": 1040
+            },
+            "6-7": {
+              "economy": 830,
+              "comfort": 910,
+              "luxury": 1000
+            },
+            "srs": {
+              "economy": 120,
+              "comfort": 130,
+              "luxury": 140
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -4620,8 +3830,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "3-day-amboseli-classic": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2280,
@@ -4660,88 +3870,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2000,
-              "comfort": 2200,
-              "luxury": 2400
-            },
-            "2": {
-              "economy": 1310,
-              "comfort": 1440,
-              "luxury": 1570
-            },
-            "3": {
-              "economy": 1130,
-              "comfort": 1240,
-              "luxury": 1360
-            },
-            "4": {
-              "economy": 1040,
-              "comfort": 1140,
-              "luxury": 1250
-            },
-            "5": {
-              "economy": 990,
-              "comfort": 1090,
-              "luxury": 1190
-            },
-            "6-7": {
-              "economy": 950,
-              "comfort": 1040,
-              "luxury": 1140
-            },
-            "srs": {
-              "economy": 130,
-              "comfort": 140,
-              "luxury": 160
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3290,
-              "comfort": 3620,
-              "luxury": 3950
-            },
-            "2": {
-              "economy": 2170,
-              "comfort": 2390,
-              "luxury": 2600
-            },
-            "3": {
-              "economy": 1860,
-              "comfort": 2050,
-              "luxury": 2230
-            },
-            "4": {
-              "economy": 1710,
-              "comfort": 1880,
-              "luxury": 2050
-            },
-            "5": {
-              "economy": 1620,
-              "comfort": 1780,
-              "luxury": 1940
-            },
-            "6-7": {
-              "economy": 1560,
-              "comfort": 1720,
-              "luxury": 1870
-            },
-            "srs": {
-              "economy": 220,
-              "comfort": 240,
-              "luxury": 260
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2540,
@@ -4779,9 +3909,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 190
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3290,
+              "comfort": 3620,
+              "luxury": 3950
+            },
+            "2": {
+              "economy": 2170,
+              "comfort": 2390,
+              "luxury": 2600
+            },
+            "3": {
+              "economy": 1860,
+              "comfort": 2050,
+              "luxury": 2230
+            },
+            "4": {
+              "economy": 1710,
+              "comfort": 1880,
+              "luxury": 2050
+            },
+            "5": {
+              "economy": 1620,
+              "comfort": 1780,
+              "luxury": 1940
+            },
+            "6-7": {
+              "economy": 1560,
+              "comfort": 1720,
+              "luxury": 1870
+            },
+            "srs": {
+              "economy": 220,
+              "comfort": 240,
+              "luxury": 260
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -4814,8 +3984,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "3-day-masai-mara-fly-in": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1820,
@@ -4854,88 +4024,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1600,
-              "comfort": 1760,
-              "luxury": 1920
-            },
-            "2": {
-              "economy": 1050,
-              "comfort": 1160,
-              "luxury": 1260
-            },
-            "3": {
-              "economy": 910,
-              "comfort": 1000,
-              "luxury": 1090
-            },
-            "4": {
-              "economy": 830,
-              "comfort": 910,
-              "luxury": 1000
-            },
-            "5": {
-              "economy": 790,
-              "comfort": 870,
-              "luxury": 950
-            },
-            "6-7": {
-              "economy": 760,
-              "comfort": 840,
-              "luxury": 910
-            },
-            "srs": {
-              "economy": 110,
-              "comfort": 120,
-              "luxury": 130
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2630,
-              "comfort": 2890,
-              "luxury": 3160
-            },
-            "2": {
-              "economy": 1730,
-              "comfort": 1900,
-              "luxury": 2080
-            },
-            "3": {
-              "economy": 1490,
-              "comfort": 1640,
-              "luxury": 1790
-            },
-            "4": {
-              "economy": 1370,
-              "comfort": 1510,
-              "luxury": 1640
-            },
-            "5": {
-              "economy": 1300,
-              "comfort": 1430,
-              "luxury": 1560
-            },
-            "6-7": {
-              "economy": 1250,
-              "comfort": 1380,
-              "luxury": 1500
-            },
-            "srs": {
-              "economy": 180,
-              "comfort": 200,
-              "luxury": 220
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2040,
@@ -4973,9 +4063,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 160
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2630,
+              "comfort": 2890,
+              "luxury": 3160
+            },
+            "2": {
+              "economy": 1730,
+              "comfort": 1900,
+              "luxury": 2080
+            },
+            "3": {
+              "economy": 1490,
+              "comfort": 1640,
+              "luxury": 1790
+            },
+            "4": {
+              "economy": 1370,
+              "comfort": 1510,
+              "luxury": 1640
+            },
+            "5": {
+              "economy": 1300,
+              "comfort": 1430,
+              "luxury": 1560
+            },
+            "6-7": {
+              "economy": 1250,
+              "comfort": 1380,
+              "luxury": 1500
+            },
+            "srs": {
+              "economy": 180,
+              "comfort": 200,
+              "luxury": 220
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing. Includes return flights from Nairobi."
     },
@@ -5013,8 +4143,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "2-day-amboseli-luxury-fly-in": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2560,
@@ -5053,88 +4183,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2250,
-              "comfort": 2480,
-              "luxury": 2700
-            },
-            "2": {
-              "economy": 1480,
-              "comfort": 1630,
-              "luxury": 1780
-            },
-            "3": {
-              "economy": 1270,
-              "comfort": 1400,
-              "luxury": 1520
-            },
-            "4": {
-              "economy": 1170,
-              "comfort": 1290,
-              "luxury": 1400
-            },
-            "5": {
-              "economy": 1110,
-              "comfort": 1220,
-              "luxury": 1330
-            },
-            "6-7": {
-              "economy": 1060,
-              "comfort": 1170,
-              "luxury": 1270
-            },
-            "srs": {
-              "economy": 150,
-              "comfort": 160,
-              "luxury": 180
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3700,
-              "comfort": 4070,
-              "luxury": 4440
-            },
-            "2": {
-              "economy": 2440,
-              "comfort": 2680,
-              "luxury": 2930
-            },
-            "3": {
-              "economy": 2100,
-              "comfort": 2310,
-              "luxury": 2520
-            },
-            "4": {
-              "economy": 1930,
-              "comfort": 2120,
-              "luxury": 2320
-            },
-            "5": {
-              "economy": 1830,
-              "comfort": 2010,
-              "luxury": 2200
-            },
-            "6-7": {
-              "economy": 1750,
-              "comfort": 1930,
-              "luxury": 2100
-            },
-            "srs": {
-              "economy": 240,
-              "comfort": 260,
-              "luxury": 290
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2870,
@@ -5172,9 +4222,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 230
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3700,
+              "comfort": 4070,
+              "luxury": 4440
+            },
+            "2": {
+              "economy": 2440,
+              "comfort": 2680,
+              "luxury": 2930
+            },
+            "3": {
+              "economy": 2100,
+              "comfort": 2310,
+              "luxury": 2520
+            },
+            "4": {
+              "economy": 1930,
+              "comfort": 2120,
+              "luxury": 2320
+            },
+            "5": {
+              "economy": 1830,
+              "comfort": 2010,
+              "luxury": 2200
+            },
+            "6-7": {
+              "economy": 1750,
+              "comfort": 1930,
+              "luxury": 2100
+            },
+            "srs": {
+              "economy": 240,
+              "comfort": 260,
+              "luxury": 290
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing. Includes return flights from Nairobi."
     },
@@ -5207,8 +4297,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-masai-mara-migration": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2450,
@@ -5247,88 +4337,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2170,
-              "comfort": 2390,
-              "luxury": 2600
-            },
-            "2": {
-              "economy": 1420,
-              "comfort": 1560,
-              "luxury": 1700
-            },
-            "3": {
-              "economy": 1230,
-              "comfort": 1350,
-              "luxury": 1480
-            },
-            "4": {
-              "economy": 1130,
-              "comfort": 1240,
-              "luxury": 1360
-            },
-            "5": {
-              "economy": 1070,
-              "comfort": 1180,
-              "luxury": 1280
-            },
-            "6-7": {
-              "economy": 1030,
-              "comfort": 1130,
-              "luxury": 1240
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 150,
-              "luxury": 170
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3570,
-              "comfort": 3930,
-              "luxury": 4280
-            },
-            "2": {
-              "economy": 2340,
-              "comfort": 2570,
-              "luxury": 2810
-            },
-            "3": {
-              "economy": 2020,
-              "comfort": 2220,
-              "luxury": 2420
-            },
-            "4": {
-              "economy": 1850,
-              "comfort": 2040,
-              "luxury": 2220
-            },
-            "5": {
-              "economy": 1760,
-              "comfort": 1940,
-              "luxury": 2110
-            },
-            "6-7": {
-              "economy": 1690,
-              "comfort": 1860,
-              "luxury": 2030
-            },
-            "srs": {
-              "economy": 240,
-              "comfort": 260,
-              "luxury": 290
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2760,
@@ -5366,9 +4376,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 230
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3570,
+              "comfort": 3930,
+              "luxury": 4280
+            },
+            "2": {
+              "economy": 2340,
+              "comfort": 2570,
+              "luxury": 2810
+            },
+            "3": {
+              "economy": 2020,
+              "comfort": 2220,
+              "luxury": 2420
+            },
+            "4": {
+              "economy": 1850,
+              "comfort": 2040,
+              "luxury": 2220
+            },
+            "5": {
+              "economy": 1760,
+              "comfort": 1940,
+              "luxury": 2110
+            },
+            "6-7": {
+              "economy": 1690,
+              "comfort": 1860,
+              "luxury": 2030
+            },
+            "srs": {
+              "economy": 240,
+              "comfort": 260,
+              "luxury": 290
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -5406,8 +4456,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-zanzibar-stone-town-beach": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2080,
@@ -5446,88 +4496,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1830,
-              "comfort": 2010,
-              "luxury": 2200
-            },
-            "2": {
-              "economy": 1200,
-              "comfort": 1320,
-              "luxury": 1440
-            },
-            "3": {
-              "economy": 1040,
-              "comfort": 1140,
-              "luxury": 1250
-            },
-            "4": {
-              "economy": 950,
-              "comfort": 1040,
-              "luxury": 1140
-            },
-            "5": {
-              "economy": 910,
-              "comfort": 1000,
-              "luxury": 1090
-            },
-            "6-7": {
-              "economy": 870,
-              "comfort": 960,
-              "luxury": 1040
-            },
-            "srs": {
-              "economy": 120,
-              "comfort": 130,
-              "luxury": 140
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3010,
-              "comfort": 3310,
-              "luxury": 3610
-            },
-            "2": {
-              "economy": 1980,
-              "comfort": 2180,
-              "luxury": 2380
-            },
-            "3": {
-              "economy": 1710,
-              "comfort": 1880,
-              "luxury": 2050
-            },
-            "4": {
-              "economy": 1570,
-              "comfort": 1730,
-              "luxury": 1880
-            },
-            "5": {
-              "economy": 1490,
-              "comfort": 1640,
-              "luxury": 1790
-            },
-            "6-7": {
-              "economy": 1430,
-              "comfort": 1570,
-              "luxury": 1720
-            },
-            "srs": {
-              "economy": 200,
-              "comfort": 220,
-              "luxury": 240
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2330,
@@ -5565,9 +4535,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 180
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3010,
+              "comfort": 3310,
+              "luxury": 3610
+            },
+            "2": {
+              "economy": 1980,
+              "comfort": 2180,
+              "luxury": 2380
+            },
+            "3": {
+              "economy": 1710,
+              "comfort": 1880,
+              "luxury": 2050
+            },
+            "4": {
+              "economy": 1570,
+              "comfort": 1730,
+              "luxury": 1880
+            },
+            "5": {
+              "economy": 1490,
+              "comfort": 1640,
+              "luxury": 1790
+            },
+            "6-7": {
+              "economy": 1430,
+              "comfort": 1570,
+              "luxury": 1720
+            },
+            "srs": {
+              "economy": 200,
+              "comfort": 220,
+              "luxury": 240
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -5597,8 +4607,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "6-day-ultimate-zanzibar-getaway": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2650,
@@ -5637,88 +4647,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2330,
-              "comfort": 2560,
-              "luxury": 2800
-            },
-            "2": {
-              "economy": 1530,
-              "comfort": 1680,
-              "luxury": 1840
-            },
-            "3": {
-              "economy": 1330,
-              "comfort": 1460,
-              "luxury": 1600
-            },
-            "4": {
-              "economy": 1220,
-              "comfort": 1340,
-              "luxury": 1460
-            },
-            "5": {
-              "economy": 1150,
-              "comfort": 1260,
-              "luxury": 1380
-            },
-            "6-7": {
-              "economy": 1110,
-              "comfort": 1220,
-              "luxury": 1330
-            },
-            "srs": {
-              "economy": 150,
-              "comfort": 160,
-              "luxury": 180
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3840,
-              "comfort": 4220,
-              "luxury": 4610
-            },
-            "2": {
-              "economy": 2530,
-              "comfort": 2780,
-              "luxury": 3040
-            },
-            "3": {
-              "economy": 2170,
-              "comfort": 2390,
-              "luxury": 2600
-            },
-            "4": {
-              "economy": 1990,
-              "comfort": 2190,
-              "luxury": 2390
-            },
-            "5": {
-              "economy": 1890,
-              "comfort": 2080,
-              "luxury": 2270
-            },
-            "6-7": {
-              "economy": 1820,
-              "comfort": 2000,
-              "luxury": 2180
-            },
-            "srs": {
-              "economy": 250,
-              "comfort": 280,
-              "luxury": 300
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2970,
@@ -5756,9 +4686,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 240
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3840,
+              "comfort": 4220,
+              "luxury": 4610
+            },
+            "2": {
+              "economy": 2530,
+              "comfort": 2780,
+              "luxury": 3040
+            },
+            "3": {
+              "economy": 2170,
+              "comfort": 2390,
+              "luxury": 2600
+            },
+            "4": {
+              "economy": 1990,
+              "comfort": 2190,
+              "luxury": 2390
+            },
+            "5": {
+              "economy": 1890,
+              "comfort": 2080,
+              "luxury": 2270
+            },
+            "6-7": {
+              "economy": 1820,
+              "comfort": 2000,
+              "luxury": 2180
+            },
+            "srs": {
+              "economy": 250,
+              "comfort": 280,
+              "luxury": 300
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -5788,8 +4758,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "3-day-amboseli-flight-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2280,
@@ -5828,88 +4798,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2000,
-              "comfort": 2200,
-              "luxury": 2400
-            },
-            "2": {
-              "economy": 1310,
-              "comfort": 1440,
-              "luxury": 1570
-            },
-            "3": {
-              "economy": 1130,
-              "comfort": 1240,
-              "luxury": 1360
-            },
-            "4": {
-              "economy": 1040,
-              "comfort": 1140,
-              "luxury": 1250
-            },
-            "5": {
-              "economy": 990,
-              "comfort": 1090,
-              "luxury": 1190
-            },
-            "6-7": {
-              "economy": 950,
-              "comfort": 1040,
-              "luxury": 1140
-            },
-            "srs": {
-              "economy": 130,
-              "comfort": 140,
-              "luxury": 160
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3290,
-              "comfort": 3620,
-              "luxury": 3950
-            },
-            "2": {
-              "economy": 2170,
-              "comfort": 2390,
-              "luxury": 2600
-            },
-            "3": {
-              "economy": 1860,
-              "comfort": 2050,
-              "luxury": 2230
-            },
-            "4": {
-              "economy": 1710,
-              "comfort": 1880,
-              "luxury": 2050
-            },
-            "5": {
-              "economy": 1620,
-              "comfort": 1780,
-              "luxury": 1940
-            },
-            "6-7": {
-              "economy": 1560,
-              "comfort": 1720,
-              "luxury": 1870
-            },
-            "srs": {
-              "economy": 220,
-              "comfort": 240,
-              "luxury": 260
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2540,
@@ -5947,9 +4837,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 190
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3290,
+              "comfort": 3620,
+              "luxury": 3950
+            },
+            "2": {
+              "economy": 2170,
+              "comfort": 2390,
+              "luxury": 2600
+            },
+            "3": {
+              "economy": 1860,
+              "comfort": 2050,
+              "luxury": 2230
+            },
+            "4": {
+              "economy": 1710,
+              "comfort": 1880,
+              "luxury": 2050
+            },
+            "5": {
+              "economy": 1620,
+              "comfort": 1780,
+              "luxury": 1940
+            },
+            "6-7": {
+              "economy": 1560,
+              "comfort": 1720,
+              "luxury": 1870
+            },
+            "srs": {
+              "economy": 220,
+              "comfort": 240,
+              "luxury": 260
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing. Includes return flights from Nairobi."
     },
@@ -5982,8 +4912,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-diani-to-nairobi-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2370,
@@ -6022,88 +4952,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2080,
-              "comfort": 2290,
-              "luxury": 2500
-            },
-            "2": {
-              "economy": 1370,
-              "comfort": 1510,
-              "luxury": 1640
-            },
-            "3": {
-              "economy": 1180,
-              "comfort": 1300,
-              "luxury": 1420
-            },
-            "4": {
-              "economy": 1080,
-              "comfort": 1190,
-              "luxury": 1300
-            },
-            "5": {
-              "economy": 1030,
-              "comfort": 1130,
-              "luxury": 1240
-            },
-            "6-7": {
-              "economy": 990,
-              "comfort": 1090,
-              "luxury": 1190
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 150,
-              "luxury": 170
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3430,
-              "comfort": 3770,
-              "luxury": 4120
-            },
-            "2": {
-              "economy": 2260,
-              "comfort": 2490,
-              "luxury": 2710
-            },
-            "3": {
-              "economy": 1940,
-              "comfort": 2130,
-              "luxury": 2330
-            },
-            "4": {
-              "economy": 1790,
-              "comfort": 1970,
-              "luxury": 2150
-            },
-            "5": {
-              "economy": 1700,
-              "comfort": 1870,
-              "luxury": 2040
-            },
-            "6-7": {
-              "economy": 1630,
-              "comfort": 1790,
-              "luxury": 1960
-            },
-            "srs": {
-              "economy": 230,
-              "comfort": 250,
-              "luxury": 280
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2650,
@@ -6141,9 +4991,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 220
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3430,
+              "comfort": 3770,
+              "luxury": 4120
+            },
+            "2": {
+              "economy": 2260,
+              "comfort": 2490,
+              "luxury": 2710
+            },
+            "3": {
+              "economy": 1940,
+              "comfort": 2130,
+              "luxury": 2330
+            },
+            "4": {
+              "economy": 1790,
+              "comfort": 1970,
+              "luxury": 2150
+            },
+            "5": {
+              "economy": 1700,
+              "comfort": 1870,
+              "luxury": 2040
+            },
+            "6-7": {
+              "economy": 1630,
+              "comfort": 1790,
+              "luxury": 1960
+            },
+            "srs": {
+              "economy": 230,
+              "comfort": 250,
+              "luxury": 280
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -6189,8 +5079,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "2-day-ol-pejeta-wildlife-sanctuary": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1410,
@@ -6229,88 +5119,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1250,
-              "comfort": 1380,
-              "luxury": 1500
-            },
-            "2": {
-              "economy": 820,
-              "comfort": 900,
-              "luxury": 980
-            },
-            "3": {
-              "economy": 710,
-              "comfort": 780,
-              "luxury": 850
-            },
-            "4": {
-              "economy": 650,
-              "comfort": 720,
-              "luxury": 780
-            },
-            "5": {
-              "economy": 610,
-              "comfort": 670,
-              "luxury": 730
-            },
-            "6-7": {
-              "economy": 590,
-              "comfort": 650,
-              "luxury": 710
-            },
-            "srs": {
-              "economy": 90,
-              "comfort": 100,
-              "luxury": 110
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2060,
-              "comfort": 2270,
-              "luxury": 2470
-            },
-            "2": {
-              "economy": 1360,
-              "comfort": 1500,
-              "luxury": 1630
-            },
-            "3": {
-              "economy": 1160,
-              "comfort": 1280,
-              "luxury": 1390
-            },
-            "4": {
-              "economy": 1070,
-              "comfort": 1180,
-              "luxury": 1280
-            },
-            "5": {
-              "economy": 1020,
-              "comfort": 1120,
-              "luxury": 1220
-            },
-            "6-7": {
-              "economy": 970,
-              "comfort": 1070,
-              "luxury": 1160
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 150,
-              "luxury": 170
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1590,
@@ -6348,9 +5158,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 130
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2060,
+              "comfort": 2270,
+              "luxury": 2470
+            },
+            "2": {
+              "economy": 1360,
+              "comfort": 1500,
+              "luxury": 1630
+            },
+            "3": {
+              "economy": 1160,
+              "comfort": 1280,
+              "luxury": 1390
+            },
+            "4": {
+              "economy": 1070,
+              "comfort": 1180,
+              "luxury": 1280
+            },
+            "5": {
+              "economy": 1020,
+              "comfort": 1120,
+              "luxury": 1220
+            },
+            "6-7": {
+              "economy": 970,
+              "comfort": 1070,
+              "luxury": 1160
+            },
+            "srs": {
+              "economy": 140,
+              "comfort": 150,
+              "luxury": 170
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -6371,8 +5221,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "2-day-rift-valley-lakes-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1240,
@@ -6411,88 +5261,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1080,
-              "comfort": 1190,
-              "luxury": 1300
-            },
-            "2": {
-              "economy": 710,
-              "comfort": 780,
-              "luxury": 850
-            },
-            "3": {
-              "economy": 610,
-              "comfort": 670,
-              "luxury": 730
-            },
-            "4": {
-              "economy": 570,
-              "comfort": 630,
-              "luxury": 680
-            },
-            "5": {
-              "economy": 540,
-              "comfort": 590,
-              "luxury": 650
-            },
-            "6-7": {
-              "economy": 510,
-              "comfort": 560,
-              "luxury": 610
-            },
-            "srs": {
-              "economy": 80,
-              "comfort": 90,
-              "luxury": 100
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1790,
-              "comfort": 1970,
-              "luxury": 2150
-            },
-            "2": {
-              "economy": 1170,
-              "comfort": 1290,
-              "luxury": 1400
-            },
-            "3": {
-              "economy": 1010,
-              "comfort": 1110,
-              "luxury": 1210
-            },
-            "4": {
-              "economy": 930,
-              "comfort": 1020,
-              "luxury": 1120
-            },
-            "5": {
-              "economy": 880,
-              "comfort": 970,
-              "luxury": 1060
-            },
-            "6-7": {
-              "economy": 840,
-              "comfort": 920,
-              "luxury": 1010
-            },
-            "srs": {
-              "economy": 120,
-              "comfort": 130,
-              "luxury": 140
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1380,
@@ -6530,9 +5300,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 110
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1790,
+              "comfort": 1970,
+              "luxury": 2150
+            },
+            "2": {
+              "economy": 1170,
+              "comfort": 1290,
+              "luxury": 1400
+            },
+            "3": {
+              "economy": 1010,
+              "comfort": 1110,
+              "luxury": 1210
+            },
+            "4": {
+              "economy": 930,
+              "comfort": 1020,
+              "luxury": 1120
+            },
+            "5": {
+              "economy": 880,
+              "comfort": 970,
+              "luxury": 1060
+            },
+            "6-7": {
+              "economy": 840,
+              "comfort": 920,
+              "luxury": 1010
+            },
+            "srs": {
+              "economy": 120,
+              "comfort": 130,
+              "luxury": 140
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -6564,8 +5374,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "3-day-tsavo-west-amboseli-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2080,
@@ -6604,88 +5414,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1830,
-              "comfort": 2010,
-              "luxury": 2200
-            },
-            "2": {
-              "economy": 1200,
-              "comfort": 1320,
-              "luxury": 1440
-            },
-            "3": {
-              "economy": 1040,
-              "comfort": 1140,
-              "luxury": 1250
-            },
-            "4": {
-              "economy": 950,
-              "comfort": 1040,
-              "luxury": 1140
-            },
-            "5": {
-              "economy": 910,
-              "comfort": 1000,
-              "luxury": 1090
-            },
-            "6-7": {
-              "economy": 870,
-              "comfort": 960,
-              "luxury": 1040
-            },
-            "srs": {
-              "economy": 120,
-              "comfort": 130,
-              "luxury": 140
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3010,
-              "comfort": 3310,
-              "luxury": 3610
-            },
-            "2": {
-              "economy": 1980,
-              "comfort": 2180,
-              "luxury": 2380
-            },
-            "3": {
-              "economy": 1710,
-              "comfort": 1880,
-              "luxury": 2050
-            },
-            "4": {
-              "economy": 1570,
-              "comfort": 1730,
-              "luxury": 1880
-            },
-            "5": {
-              "economy": 1490,
-              "comfort": 1640,
-              "luxury": 1790
-            },
-            "6-7": {
-              "economy": 1430,
-              "comfort": 1570,
-              "luxury": 1720
-            },
-            "srs": {
-              "economy": 200,
-              "comfort": 220,
-              "luxury": 240
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2330,
@@ -6723,9 +5453,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 180
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3010,
+              "comfort": 3310,
+              "luxury": 3610
+            },
+            "2": {
+              "economy": 1980,
+              "comfort": 2180,
+              "luxury": 2380
+            },
+            "3": {
+              "economy": 1710,
+              "comfort": 1880,
+              "luxury": 2050
+            },
+            "4": {
+              "economy": 1570,
+              "comfort": 1730,
+              "luxury": 1880
+            },
+            "5": {
+              "economy": 1490,
+              "comfort": 1640,
+              "luxury": 1790
+            },
+            "6-7": {
+              "economy": 1430,
+              "comfort": 1570,
+              "luxury": 1720
+            },
+            "srs": {
+              "economy": 200,
+              "comfort": 220,
+              "luxury": 240
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -6771,8 +5541,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-classic-parks-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2560,
@@ -6811,88 +5581,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2250,
-              "comfort": 2480,
-              "luxury": 2700
-            },
-            "2": {
-              "economy": 1480,
-              "comfort": 1630,
-              "luxury": 1780
-            },
-            "3": {
-              "economy": 1270,
-              "comfort": 1400,
-              "luxury": 1520
-            },
-            "4": {
-              "economy": 1170,
-              "comfort": 1290,
-              "luxury": 1400
-            },
-            "5": {
-              "economy": 1110,
-              "comfort": 1220,
-              "luxury": 1330
-            },
-            "6-7": {
-              "economy": 1060,
-              "comfort": 1170,
-              "luxury": 1270
-            },
-            "srs": {
-              "economy": 150,
-              "comfort": 160,
-              "luxury": 180
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3700,
-              "comfort": 4070,
-              "luxury": 4440
-            },
-            "2": {
-              "economy": 2440,
-              "comfort": 2680,
-              "luxury": 2930
-            },
-            "3": {
-              "economy": 2100,
-              "comfort": 2310,
-              "luxury": 2520
-            },
-            "4": {
-              "economy": 1930,
-              "comfort": 2120,
-              "luxury": 2320
-            },
-            "5": {
-              "economy": 1830,
-              "comfort": 2010,
-              "luxury": 2200
-            },
-            "6-7": {
-              "economy": 1750,
-              "comfort": 1930,
-              "luxury": 2100
-            },
-            "srs": {
-              "economy": 240,
-              "comfort": 260,
-              "luxury": 290
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2870,
@@ -6930,9 +5620,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 230
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3700,
+              "comfort": 4070,
+              "luxury": 4440
+            },
+            "2": {
+              "economy": 2440,
+              "comfort": 2680,
+              "luxury": 2930
+            },
+            "3": {
+              "economy": 2100,
+              "comfort": 2310,
+              "luxury": 2520
+            },
+            "4": {
+              "economy": 1930,
+              "comfort": 2120,
+              "luxury": 2320
+            },
+            "5": {
+              "economy": 1830,
+              "comfort": 2010,
+              "luxury": 2200
+            },
+            "6-7": {
+              "economy": 1750,
+              "comfort": 1930,
+              "luxury": 2100
+            },
+            "srs": {
+              "economy": 240,
+              "comfort": 260,
+              "luxury": 290
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -6979,8 +5709,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-amboseli-naivasha-mara-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3320,
@@ -7019,88 +5749,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2910,
-              "comfort": 3200,
-              "luxury": 3490
-            },
-            "2": {
-              "economy": 1920,
-              "comfort": 2110,
-              "luxury": 2300
-            },
-            "3": {
-              "economy": 1650,
-              "comfort": 1820,
-              "luxury": 1980
-            },
-            "4": {
-              "economy": 1510,
-              "comfort": 1660,
-              "luxury": 1810
-            },
-            "5": {
-              "economy": 1430,
-              "comfort": 1570,
-              "luxury": 1720
-            },
-            "6-7": {
-              "economy": 1380,
-              "comfort": 1520,
-              "luxury": 1660
-            },
-            "srs": {
-              "economy": 200,
-              "comfort": 220,
-              "luxury": 240
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4810,
-              "comfort": 5290,
-              "luxury": 5770
-            },
-            "2": {
-              "economy": 3170,
-              "comfort": 3490,
-              "luxury": 3800
-            },
-            "3": {
-              "economy": 2720,
-              "comfort": 2990,
-              "luxury": 3260
-            },
-            "4": {
-              "economy": 2500,
-              "comfort": 2750,
-              "luxury": 3000
-            },
-            "5": {
-              "economy": 2380,
-              "comfort": 2620,
-              "luxury": 2860
-            },
-            "6-7": {
-              "economy": 2280,
-              "comfort": 2510,
-              "luxury": 2740
-            },
-            "srs": {
-              "economy": 320,
-              "comfort": 350,
-              "luxury": 380
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3700,
@@ -7138,9 +5788,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 290
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4810,
+              "comfort": 5290,
+              "luxury": 5770
+            },
+            "2": {
+              "economy": 3170,
+              "comfort": 3490,
+              "luxury": 3800
+            },
+            "3": {
+              "economy": 2720,
+              "comfort": 2990,
+              "luxury": 3260
+            },
+            "4": {
+              "economy": 2500,
+              "comfort": 2750,
+              "luxury": 3000
+            },
+            "5": {
+              "economy": 2380,
+              "comfort": 2620,
+              "luxury": 2860
+            },
+            "6-7": {
+              "economy": 2280,
+              "comfort": 2510,
+              "luxury": 2740
+            },
+            "srs": {
+              "economy": 320,
+              "comfort": 350,
+              "luxury": 380
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -7202,8 +5892,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "6-day-five-park-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4070,
@@ -7242,88 +5932,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3580,
-              "comfort": 3940,
-              "luxury": 4300
-            },
-            "2": {
-              "economy": 2350,
-              "comfort": 2580,
-              "luxury": 2820
-            },
-            "3": {
-              "economy": 2030,
-              "comfort": 2230,
-              "luxury": 2440
-            },
-            "4": {
-              "economy": 1860,
-              "comfort": 2050,
-              "luxury": 2230
-            },
-            "5": {
-              "economy": 1760,
-              "comfort": 1940,
-              "luxury": 2110
-            },
-            "6-7": {
-              "economy": 1700,
-              "comfort": 1870,
-              "luxury": 2040
-            },
-            "srs": {
-              "economy": 240,
-              "comfort": 260,
-              "luxury": 290
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 5900,
-              "comfort": 6490,
-              "luxury": 7080
-            },
-            "2": {
-              "economy": 3890,
-              "comfort": 4280,
-              "luxury": 4670
-            },
-            "3": {
-              "economy": 3340,
-              "comfort": 3670,
-              "luxury": 4010
-            },
-            "4": {
-              "economy": 3070,
-              "comfort": 3380,
-              "luxury": 3680
-            },
-            "5": {
-              "economy": 2910,
-              "comfort": 3200,
-              "luxury": 3490
-            },
-            "6-7": {
-              "economy": 2790,
-              "comfort": 3070,
-              "luxury": 3350
-            },
-            "srs": {
-              "economy": 390,
-              "comfort": 430,
-              "luxury": 470
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4560,
@@ -7361,9 +5971,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 370
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 5900,
+              "comfort": 6490,
+              "luxury": 7080
+            },
+            "2": {
+              "economy": 3890,
+              "comfort": 4280,
+              "luxury": 4670
+            },
+            "3": {
+              "economy": 3340,
+              "comfort": 3670,
+              "luxury": 4010
+            },
+            "4": {
+              "economy": 3070,
+              "comfort": 3380,
+              "luxury": 3680
+            },
+            "5": {
+              "economy": 2910,
+              "comfort": 3200,
+              "luxury": 3490
+            },
+            "6-7": {
+              "economy": 2790,
+              "comfort": 3070,
+              "luxury": 3350
+            },
+            "srs": {
+              "economy": 390,
+              "comfort": 430,
+              "luxury": 470
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -7430,8 +6080,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "6-day-samburu-nakuru-mara-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4160,
@@ -7470,88 +6120,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3670,
-              "comfort": 4040,
-              "luxury": 4400
-            },
-            "2": {
-              "economy": 2410,
-              "comfort": 2650,
-              "luxury": 2890
-            },
-            "3": {
-              "economy": 2070,
-              "comfort": 2280,
-              "luxury": 2480
-            },
-            "4": {
-              "economy": 1910,
-              "comfort": 2100,
-              "luxury": 2290
-            },
-            "5": {
-              "economy": 1810,
-              "comfort": 1990,
-              "luxury": 2170
-            },
-            "6-7": {
-              "economy": 1740,
-              "comfort": 1910,
-              "luxury": 2090
-            },
-            "srs": {
-              "economy": 240,
-              "comfort": 260,
-              "luxury": 290
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 6030,
-              "comfort": 6630,
-              "luxury": 7240
-            },
-            "2": {
-              "economy": 3980,
-              "comfort": 4380,
-              "luxury": 4780
-            },
-            "3": {
-              "economy": 3420,
-              "comfort": 3760,
-              "luxury": 4100
-            },
-            "4": {
-              "economy": 3140,
-              "comfort": 3450,
-              "luxury": 3770
-            },
-            "5": {
-              "economy": 2980,
-              "comfort": 3280,
-              "luxury": 3580
-            },
-            "6-7": {
-              "economy": 2860,
-              "comfort": 3150,
-              "luxury": 3430
-            },
-            "srs": {
-              "economy": 390,
-              "comfort": 430,
-              "luxury": 470
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4670,
@@ -7589,9 +6159,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 370
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 6030,
+              "comfort": 6630,
+              "luxury": 7240
+            },
+            "2": {
+              "economy": 3980,
+              "comfort": 4380,
+              "luxury": 4780
+            },
+            "3": {
+              "economy": 3420,
+              "comfort": 3760,
+              "luxury": 4100
+            },
+            "4": {
+              "economy": 3140,
+              "comfort": 3450,
+              "luxury": 3770
+            },
+            "5": {
+              "economy": 2980,
+              "comfort": 3280,
+              "luxury": 3580
+            },
+            "6-7": {
+              "economy": 2860,
+              "comfort": 3150,
+              "luxury": 3430
+            },
+            "srs": {
+              "economy": 390,
+              "comfort": 430,
+              "luxury": 470
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -7646,8 +6256,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-full-week-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 5020,
@@ -7686,88 +6296,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4410,
-              "comfort": 4850,
-              "luxury": 5290
-            },
-            "2": {
-              "economy": 2900,
-              "comfort": 3190,
-              "luxury": 3480
-            },
-            "3": {
-              "economy": 2500,
-              "comfort": 2750,
-              "luxury": 3000
-            },
-            "4": {
-              "economy": 2300,
-              "comfort": 2530,
-              "luxury": 2760
-            },
-            "5": {
-              "economy": 2180,
-              "comfort": 2400,
-              "luxury": 2620
-            },
-            "6-7": {
-              "economy": 2090,
-              "comfort": 2300,
-              "luxury": 2510
-            },
-            "srs": {
-              "economy": 300,
-              "comfort": 330,
-              "luxury": 360
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 7270,
-              "comfort": 8000,
-              "luxury": 8720
-            },
-            "2": {
-              "economy": 4790,
-              "comfort": 5270,
-              "luxury": 5750
-            },
-            "3": {
-              "economy": 4120,
-              "comfort": 4530,
-              "luxury": 4940
-            },
-            "4": {
-              "economy": 3780,
-              "comfort": 4160,
-              "luxury": 4540
-            },
-            "5": {
-              "economy": 3590,
-              "comfort": 3950,
-              "luxury": 4310
-            },
-            "6-7": {
-              "economy": 3450,
-              "comfort": 3800,
-              "luxury": 4140
-            },
-            "srs": {
-              "economy": 480,
-              "comfort": 530,
-              "luxury": 580
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 5620,
@@ -7805,9 +6335,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 440
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 7270,
+              "comfort": 8000,
+              "luxury": 8720
+            },
+            "2": {
+              "economy": 4790,
+              "comfort": 5270,
+              "luxury": 5750
+            },
+            "3": {
+              "economy": 4120,
+              "comfort": 4530,
+              "luxury": 4940
+            },
+            "4": {
+              "economy": 3780,
+              "comfort": 4160,
+              "luxury": 4540
+            },
+            "5": {
+              "economy": 3590,
+              "comfort": 3950,
+              "luxury": 4310
+            },
+            "6-7": {
+              "economy": 3450,
+              "comfort": 3800,
+              "luxury": 4140
+            },
+            "srs": {
+              "economy": 480,
+              "comfort": 530,
+              "luxury": 580
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -7874,8 +6444,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-big-7-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4830,
@@ -7914,88 +6484,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4250,
-              "comfort": 4680,
-              "luxury": 5100
-            },
-            "2": {
-              "economy": 2790,
-              "comfort": 3070,
-              "luxury": 3350
-            },
-            "3": {
-              "economy": 2410,
-              "comfort": 2650,
-              "luxury": 2890
-            },
-            "4": {
-              "economy": 2210,
-              "comfort": 2430,
-              "luxury": 2650
-            },
-            "5": {
-              "economy": 2090,
-              "comfort": 2300,
-              "luxury": 2510
-            },
-            "6-7": {
-              "economy": 2020,
-              "comfort": 2220,
-              "luxury": 2420
-            },
-            "srs": {
-              "economy": 280,
-              "comfort": 310,
-              "luxury": 340
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 7000,
-              "comfort": 7700,
-              "luxury": 8400
-            },
-            "2": {
-              "economy": 4600,
-              "comfort": 5060,
-              "luxury": 5520
-            },
-            "3": {
-              "economy": 3950,
-              "comfort": 4340,
-              "luxury": 4740
-            },
-            "4": {
-              "economy": 3640,
-              "comfort": 4000,
-              "luxury": 4370
-            },
-            "5": {
-              "economy": 3450,
-              "comfort": 3800,
-              "luxury": 4140
-            },
-            "6-7": {
-              "economy": 3320,
-              "comfort": 3650,
-              "luxury": 3980
-            },
-            "srs": {
-              "economy": 460,
-              "comfort": 510,
-              "luxury": 550
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 5400,
@@ -8033,9 +6523,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 430
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 7000,
+              "comfort": 7700,
+              "luxury": 8400
+            },
+            "2": {
+              "economy": 4600,
+              "comfort": 5060,
+              "luxury": 5520
+            },
+            "3": {
+              "economy": 3950,
+              "comfort": 4340,
+              "luxury": 4740
+            },
+            "4": {
+              "economy": 3640,
+              "comfort": 4000,
+              "luxury": 4370
+            },
+            "5": {
+              "economy": 3450,
+              "comfort": 3800,
+              "luxury": 4140
+            },
+            "6-7": {
+              "economy": 3320,
+              "comfort": 3650,
+              "luxury": 3980
+            },
+            "srs": {
+              "economy": 460,
+              "comfort": 510,
+              "luxury": 550
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -8114,8 +6644,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "8-day-explorers-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 5490,
@@ -8154,88 +6684,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4830,
-              "comfort": 5310,
-              "luxury": 5800
-            },
-            "2": {
-              "economy": 3180,
-              "comfort": 3500,
-              "luxury": 3820
-            },
-            "3": {
-              "economy": 2740,
-              "comfort": 3010,
-              "luxury": 3290
-            },
-            "4": {
-              "economy": 2510,
-              "comfort": 2760,
-              "luxury": 3010
-            },
-            "5": {
-              "economy": 2390,
-              "comfort": 2630,
-              "luxury": 2870
-            },
-            "6-7": {
-              "economy": 2290,
-              "comfort": 2520,
-              "luxury": 2750
-            },
-            "srs": {
-              "economy": 320,
-              "comfort": 350,
-              "luxury": 380
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 7960,
-              "comfort": 8760,
-              "luxury": 9550
-            },
-            "2": {
-              "economy": 5240,
-              "comfort": 5760,
-              "luxury": 6290
-            },
-            "3": {
-              "economy": 4500,
-              "comfort": 4950,
-              "luxury": 5400
-            },
-            "4": {
-              "economy": 4140,
-              "comfort": 4550,
-              "luxury": 4970
-            },
-            "5": {
-              "economy": 3930,
-              "comfort": 4320,
-              "luxury": 4720
-            },
-            "6-7": {
-              "economy": 3770,
-              "comfort": 4150,
-              "luxury": 4520
-            },
-            "srs": {
-              "economy": 530,
-              "comfort": 580,
-              "luxury": 640
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 6140,
@@ -8273,9 +6723,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 490
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 7960,
+              "comfort": 8760,
+              "luxury": 9550
+            },
+            "2": {
+              "economy": 5240,
+              "comfort": 5760,
+              "luxury": 6290
+            },
+            "3": {
+              "economy": 4500,
+              "comfort": 4950,
+              "luxury": 5400
+            },
+            "4": {
+              "economy": 4140,
+              "comfort": 4550,
+              "luxury": 4970
+            },
+            "5": {
+              "economy": 3930,
+              "comfort": 4320,
+              "luxury": 4720
+            },
+            "6-7": {
+              "economy": 3770,
+              "comfort": 4150,
+              "luxury": 4520
+            },
+            "srs": {
+              "economy": 530,
+              "comfort": 580,
+              "luxury": 640
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -8354,8 +6844,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "8-day-6-in-8-discovery": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 5640,
@@ -8394,88 +6884,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4960,
-              "comfort": 5460,
-              "luxury": 5950
-            },
-            "2": {
-              "economy": 3260,
-              "comfort": 3590,
-              "luxury": 3910
-            },
-            "3": {
-              "economy": 2810,
-              "comfort": 3090,
-              "luxury": 3370
-            },
-            "4": {
-              "economy": 2580,
-              "comfort": 2840,
-              "luxury": 3100
-            },
-            "5": {
-              "economy": 2450,
-              "comfort": 2700,
-              "luxury": 2940
-            },
-            "6-7": {
-              "economy": 2350,
-              "comfort": 2580,
-              "luxury": 2820
-            },
-            "srs": {
-              "economy": 330,
-              "comfort": 360,
-              "luxury": 400
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 8180,
-              "comfort": 9000,
-              "luxury": 9820
-            },
-            "2": {
-              "economy": 5380,
-              "comfort": 5920,
-              "luxury": 6460
-            },
-            "3": {
-              "economy": 4630,
-              "comfort": 5090,
-              "luxury": 5560
-            },
-            "4": {
-              "economy": 4250,
-              "comfort": 4680,
-              "luxury": 5100
-            },
-            "5": {
-              "economy": 4030,
-              "comfort": 4430,
-              "luxury": 4840
-            },
-            "6-7": {
-              "economy": 3880,
-              "comfort": 4270,
-              "luxury": 4660
-            },
-            "srs": {
-              "economy": 540,
-              "comfort": 590,
-              "luxury": 650
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 6320,
@@ -8513,9 +6923,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 500
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 8180,
+              "comfort": 9000,
+              "luxury": 9820
+            },
+            "2": {
+              "economy": 5380,
+              "comfort": 5920,
+              "luxury": 6460
+            },
+            "3": {
+              "economy": 4630,
+              "comfort": 5090,
+              "luxury": 5560
+            },
+            "4": {
+              "economy": 4250,
+              "comfort": 4680,
+              "luxury": 5100
+            },
+            "5": {
+              "economy": 4030,
+              "comfort": 4430,
+              "luxury": 4840
+            },
+            "6-7": {
+              "economy": 3880,
+              "comfort": 4270,
+              "luxury": 4660
+            },
+            "srs": {
+              "economy": 540,
+              "comfort": 590,
+              "luxury": 650
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -8602,7 +7052,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "min_price": 260,
       "currency": "USD",
       "note": "Per person rate in a shared 4x4 Land Cruiser. Minimum 2 travellers required. Price includes park fees, boat ride, professional guide, lunch, and bottled water.",
-      "child_note": "Child rates (ages 3-11) available on request. Infants under 3 travel free."
+      "child_note": "Child rates (ages 3-10) available on request. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -8612,7 +7062,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "min_price": 280,
       "currency": "USD",
       "note": "Per person rate in a shared 4x4 Land Cruiser. Minimum 2 travellers required. Price includes park fees, professional guide, lunch, and bottled water.",
-      "child_note": "Child rates (ages 3-11) available on request. Infants under 3 travel free."
+      "child_note": "Child rates (ages 3-10) available on request. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -8622,7 +7072,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "min_price": 320,
       "currency": "USD",
       "note": "Per person rate in a shared 4x4 Land Cruiser. Minimum 2 travellers required. Price includes conservancy fees, professional guide, lunch, and bottled water.",
-      "child_note": "Child rates (ages 3-11) available on request. Infants under 3 travel free."
+      "child_note": "Child rates (ages 3-10) available on request. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -8632,26 +7082,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "seasonal": true,
       "seasons": [
         {
-          "name": "Shoulder Season (Dry)",
-          "months": "3 Jan – 31 Mar",
-          "rates": {
-            "economy": 960,
-            "comfort": 1060
-          },
-          "srs": 40
-        },
-        {
-          "name": "Green Season (Long Rains)",
-          "months": "1 Apr – 31 May",
-          "rates": {
-            "economy": 690,
-            "comfort": 760
-          },
-          "srs": 40
-        },
-        {
-          "name": "Shoulder Season",
-          "months": "June & 1 Nov – 15 Dec",
+          "name": "Low Season",
+          "months": "6 Jan – 30 Apr",
           "rates": {
             "economy": 710,
             "comfort": 780
@@ -8659,8 +7091,17 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
           "srs": 40
         },
         {
-          "name": "Peak Season (Migration & Festive)",
-          "months": "1 Jul – 31 Oct & 16 Dec – 2 Jan",
+          "name": "High Season",
+          "months": "1 May – 30 Jun & 1 Nov – 19 Dec",
+          "rates": {
+            "economy": 960,
+            "comfort": 1060
+          },
+          "srs": 40
+        },
+        {
+          "name": "Peak Season",
+          "months": "1 Jul – 31 Oct, 20 Dec – 5 Jan & Easter",
           "rates": {
             "economy": 1060,
             "comfort": 1170
@@ -8671,8 +7112,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "duration": 2,
       "currency": "USD",
       "note": "Per person sharing. All rates include shared 4x4 Land Cruiser, professional guide, park fees, accommodation & meals as per itinerary.",
-      "departures": "Daily departures, minimum 2 persons",
-      "child_rates": "Children under 3 years: FREE | Children 3–12 years: 75% of adult rate"
+      "departures": "Subject to availability · minimum 7 travellers · departure confirmed once the final number of citizens, residents and non-residents is confirmed",
+      "child_rates": "Children under 3 years: FREE | Children 3–10 years: 75% of adult rate | Children 11+: Adult rate"
     },
     "accommodations": {
       "economy": [
@@ -8689,26 +7130,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "seasonal": true,
       "seasons": [
         {
-          "name": "Shoulder Season (Dry)",
-          "months": "3 Jan – 31 Mar",
-          "rates": {
-            "economy": 820,
-            "comfort": 900
-          },
-          "srs": 40
-        },
-        {
-          "name": "Green Season (Long Rains)",
-          "months": "1 Apr – 31 May",
-          "rates": {
-            "economy": 590,
-            "comfort": 650
-          },
-          "srs": 40
-        },
-        {
-          "name": "Shoulder Season",
-          "months": "June & 1 Nov – 15 Dec",
+          "name": "Low Season",
+          "months": "6 Jan – 30 Apr",
           "rates": {
             "economy": 610,
             "comfort": 670
@@ -8716,8 +7139,17 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
           "srs": 40
         },
         {
-          "name": "Peak Season (Migration & Festive)",
-          "months": "1 Jul – 31 Oct & 16 Dec – 2 Jan",
+          "name": "High Season",
+          "months": "1 May – 30 Jun & 1 Nov – 19 Dec",
+          "rates": {
+            "economy": 820,
+            "comfort": 900
+          },
+          "srs": 40
+        },
+        {
+          "name": "Peak Season",
+          "months": "1 Jul – 31 Oct, 20 Dec – 5 Jan & Easter",
           "rates": {
             "economy": 910,
             "comfort": 1000
@@ -8728,8 +7160,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "duration": 2,
       "currency": "USD",
       "note": "Per person sharing. All rates include shared 4x4 Land Cruiser, professional guide, park fees, accommodation & meals as per itinerary.",
-      "departures": "Daily departures, minimum 2 persons",
-      "child_rates": "Children under 3 years: FREE | Children 3–12 years: 75% of adult rate"
+      "departures": "Subject to availability · minimum 7 travellers · departure confirmed once the final number of citizens, residents and non-residents is confirmed",
+      "child_rates": "Children under 3 years: FREE | Children 3–10 years: 75% of adult rate | Children 11+: Adult rate"
     },
     "accommodations": {
       "economy": [
@@ -8746,26 +7178,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "seasonal": true,
       "seasons": [
         {
-          "name": "Shoulder Season (Dry)",
-          "months": "3 Jan – 31 Mar",
-          "rates": {
-            "economy": 870,
-            "comfort": 960
-          },
-          "srs": 40
-        },
-        {
-          "name": "Green Season (Long Rains)",
-          "months": "1 Apr – 31 May",
-          "rates": {
-            "economy": 620,
-            "comfort": 680
-          },
-          "srs": 40
-        },
-        {
-          "name": "Shoulder Season",
-          "months": "June & 1 Nov – 15 Dec",
+          "name": "Low Season",
+          "months": "6 Jan – 30 Apr",
           "rates": {
             "economy": 650,
             "comfort": 720
@@ -8773,8 +7187,17 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
           "srs": 40
         },
         {
-          "name": "Peak Season (Migration & Festive)",
-          "months": "1 Jul – 31 Oct & 16 Dec – 2 Jan",
+          "name": "High Season",
+          "months": "1 May – 30 Jun & 1 Nov – 19 Dec",
+          "rates": {
+            "economy": 870,
+            "comfort": 960
+          },
+          "srs": 40
+        },
+        {
+          "name": "Peak Season",
+          "months": "1 Jul – 31 Oct, 20 Dec – 5 Jan & Easter",
           "rates": {
             "economy": 950,
             "comfort": 1040
@@ -8785,8 +7208,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "duration": 2,
       "currency": "USD",
       "note": "Per person sharing. All rates include shared 4x4 Land Cruiser, professional guide, conservancy fees, accommodation & meals as per itinerary.",
-      "departures": "Daily departures, minimum 2 persons",
-      "child_rates": "Children under 3 years: FREE | Children 3–12 years: 75% of adult rate"
+      "departures": "Subject to availability · minimum 7 travellers · departure confirmed once the final number of citizens, residents and non-residents is confirmed",
+      "child_rates": "Children under 3 years: FREE | Children 3–10 years: 75% of adult rate | Children 11+: Adult rate"
     },
     "accommodations": {
       "economy": [
@@ -8836,7 +7259,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -8873,8 +7296,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "safaris-from-diani-beach": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1140,
@@ -8913,88 +7336,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1000,
-              "comfort": 1100,
-              "luxury": 1200
-            },
-            "2": {
-              "economy": 660,
-              "comfort": 730,
-              "luxury": 790
-            },
-            "3": {
-              "economy": 570,
-              "comfort": 630,
-              "luxury": 680
-            },
-            "4": {
-              "economy": 530,
-              "comfort": 580,
-              "luxury": 640
-            },
-            "5": {
-              "economy": 490,
-              "comfort": 540,
-              "luxury": 590
-            },
-            "6-7": {
-              "economy": 470,
-              "comfort": 520,
-              "luxury": 560
-            },
-            "srs": {
-              "economy": 70,
-              "comfort": 80,
-              "luxury": 80
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1650,
-              "comfort": 1820,
-              "luxury": 1980
-            },
-            "2": {
-              "economy": 1080,
-              "comfort": 1190,
-              "luxury": 1300
-            },
-            "3": {
-              "economy": 930,
-              "comfort": 1020,
-              "luxury": 1120
-            },
-            "4": {
-              "economy": 850,
-              "comfort": 940,
-              "luxury": 1020
-            },
-            "5": {
-              "economy": 810,
-              "comfort": 890,
-              "luxury": 970
-            },
-            "6-7": {
-              "economy": 790,
-              "comfort": 870,
-              "luxury": 950
-            },
-            "srs": {
-              "economy": 110,
-              "comfort": 120,
-              "luxury": 130
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1280,
@@ -9032,9 +7375,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 110
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1650,
+              "comfort": 1820,
+              "luxury": 1980
+            },
+            "2": {
+              "economy": 1080,
+              "comfort": 1190,
+              "luxury": 1300
+            },
+            "3": {
+              "economy": 930,
+              "comfort": 1020,
+              "luxury": 1120
+            },
+            "4": {
+              "economy": 850,
+              "comfort": 940,
+              "luxury": 1020
+            },
+            "5": {
+              "economy": 810,
+              "comfort": 890,
+              "luxury": 970
+            },
+            "6-7": {
+              "economy": 790,
+              "comfort": 870,
+              "luxury": 950
+            },
+            "srs": {
+              "economy": 110,
+              "comfort": 120,
+              "luxury": 130
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -9077,7 +7460,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -9087,7 +7470,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "min_price": 420,
       "currency": "USD",
       "note": "Starting price per person for group safari tours departing from Diani and Mombasa. Actual rates vary by tour, season, and accommodation level. Contact us for current rates.",
-      "child_note": "Child rates (ages 3-11) available on request. Infants under 3 travel free."
+      "child_note": "Child rates (ages 3-10) available on request. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -9097,26 +7480,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "seasonal": true,
       "seasons": [
         {
-          "name": "Shoulder Season (Dry)",
-          "months": "3 Jan – 31 Mar",
-          "rates": {
-            "economy": 640,
-            "comfort": 700
-          },
-          "srs": 40
-        },
-        {
-          "name": "Green Season (Long Rains)",
-          "months": "1 Apr – 31 May",
-          "rates": {
-            "economy": 460,
-            "comfort": 510
-          },
-          "srs": 40
-        },
-        {
-          "name": "Shoulder Season",
-          "months": "June & 1 Nov – 15 Dec",
+          "name": "Low Season",
+          "months": "6 Jan – 30 Apr",
           "rates": {
             "economy": 490,
             "comfort": 540
@@ -9124,8 +7489,17 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
           "srs": 40
         },
         {
-          "name": "Peak Season (Migration & Festive)",
-          "months": "1 Jul – 31 Oct & 16 Dec – 2 Jan",
+          "name": "High Season",
+          "months": "1 May – 30 Jun & 1 Nov – 19 Dec",
+          "rates": {
+            "economy": 640,
+            "comfort": 700
+          },
+          "srs": 40
+        },
+        {
+          "name": "Peak Season",
+          "months": "1 Jul – 31 Oct, 20 Dec – 5 Jan & Easter",
           "rates": {
             "economy": 710,
             "comfort": 780
@@ -9136,8 +7510,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "duration": 2,
       "currency": "USD",
       "note": "Per person sharing. All rates include shared 4x4 Land Cruiser, professional guide, park fees, accommodation & meals as per itinerary. Pickup from Diani or Mombasa hotels.",
-      "departures": "Daily departures, minimum 2 persons",
-      "child_rates": "Children under 3 years: FREE | Children 3–12 years: 75% of adult rate"
+      "departures": "Subject to availability · minimum 7 travellers · departure confirmed once the final number of citizens, residents and non-residents is confirmed",
+      "child_rates": "Children under 3 years: FREE | Children 3–10 years: 75% of adult rate | Children 11+: Adult rate"
     },
     "accommodations": {
       "economy": [
@@ -9151,8 +7525,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-lake-naivasha-masai-mara-5-ways-to-explore": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2840,
@@ -9191,88 +7565,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2500,
-              "comfort": 2750,
-              "luxury": 3000
-            },
-            "2": {
-              "economy": 1640,
-              "comfort": 1800,
-              "luxury": 1970
-            },
-            "3": {
-              "economy": 1410,
-              "comfort": 1550,
-              "luxury": 1690
-            },
-            "4": {
-              "economy": 1300,
-              "comfort": 1430,
-              "luxury": 1560
-            },
-            "5": {
-              "economy": 1240,
-              "comfort": 1360,
-              "luxury": 1490
-            },
-            "6-7": {
-              "economy": 1180,
-              "comfort": 1300,
-              "luxury": 1420
-            },
-            "srs": {
-              "economy": 160,
-              "comfort": 180,
-              "luxury": 190
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4120,
-              "comfort": 4530,
-              "luxury": 4940
-            },
-            "2": {
-              "economy": 2710,
-              "comfort": 2980,
-              "luxury": 3250
-            },
-            "3": {
-              "economy": 2330,
-              "comfort": 2560,
-              "luxury": 2800
-            },
-            "4": {
-              "economy": 2140,
-              "comfort": 2350,
-              "luxury": 2570
-            },
-            "5": {
-              "economy": 2030,
-              "comfort": 2230,
-              "luxury": 2440
-            },
-            "6-7": {
-              "economy": 1950,
-              "comfort": 2140,
-              "luxury": 2340
-            },
-            "srs": {
-              "economy": 270,
-              "comfort": 300,
-              "luxury": 320
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3190,
@@ -9310,9 +7604,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 250
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4120,
+              "comfort": 4530,
+              "luxury": 4940
+            },
+            "2": {
+              "economy": 2710,
+              "comfort": 2980,
+              "luxury": 3250
+            },
+            "3": {
+              "economy": 2330,
+              "comfort": 2560,
+              "luxury": 2800
+            },
+            "4": {
+              "economy": 2140,
+              "comfort": 2350,
+              "luxury": 2570
+            },
+            "5": {
+              "economy": 2030,
+              "comfort": 2230,
+              "luxury": 2440
+            },
+            "6-7": {
+              "economy": 1950,
+              "comfort": 2140,
+              "luxury": 2340
+            },
+            "srs": {
+              "economy": 270,
+              "comfort": 300,
+              "luxury": 320
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -9362,26 +7696,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "seasonal": true,
       "seasons": [
         {
-          "name": "Shoulder Season (Dry)",
-          "months": "3 Jan – 31 Mar",
-          "rates": {
-            "economy": 1230,
-            "comfort": 1350
-          },
-          "srs": 40
-        },
-        {
-          "name": "Green Season (Long Rains)",
-          "months": "1 Apr – 31 May",
-          "rates": {
-            "economy": 920,
-            "comfort": 1010
-          },
-          "srs": 40
-        },
-        {
-          "name": "Shoulder Season",
-          "months": "June & 1 Nov – 15 Dec",
+          "name": "Low Season",
+          "months": "6 Jan – 30 Apr",
           "rates": {
             "economy": 960,
             "comfort": 1060
@@ -9389,8 +7705,17 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
           "srs": 40
         },
         {
-          "name": "Peak Season (Migration & Festive)",
-          "months": "1 Jul – 31 Oct & 16 Dec – 2 Jan",
+          "name": "High Season",
+          "months": "1 May – 30 Jun & 1 Nov – 19 Dec",
+          "rates": {
+            "economy": 1230,
+            "comfort": 1350
+          },
+          "srs": 40
+        },
+        {
+          "name": "Peak Season",
+          "months": "1 Jul – 31 Oct, 20 Dec – 5 Jan & Easter",
           "rates": {
             "economy": 1380,
             "comfort": 1520
@@ -9401,8 +7726,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "duration": 3,
       "currency": "USD",
       "note": "Per person sharing. All rates include shared 4x4 Land Cruiser, professional guide, park fees, accommodation & meals as per itinerary.",
-      "departures": "Daily departures, minimum 2 persons",
-      "child_rates": "Children under 3 years: FREE | Children 3–12 years: 75% of adult rate"
+      "departures": "Subject to availability · minimum 7 travellers · departure confirmed once the final number of citizens, residents and non-residents is confirmed",
+      "child_rates": "Children under 3 years: FREE | Children 3–10 years: 75% of adult rate | Children 11+: Adult rate"
     },
     "accommodations": {
       "economy": [
@@ -9416,8 +7741,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "2-day-masai-mara-fly-in-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1950,
@@ -9456,88 +7781,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1720,
-              "comfort": 1890,
-              "luxury": 2060
-            },
-            "2": {
-              "economy": 1130,
-              "comfort": 1240,
-              "luxury": 1360
-            },
-            "3": {
-              "economy": 970,
-              "comfort": 1070,
-              "luxury": 1160
-            },
-            "4": {
-              "economy": 900,
-              "comfort": 990,
-              "luxury": 1080
-            },
-            "5": {
-              "economy": 840,
-              "comfort": 920,
-              "luxury": 1010
-            },
-            "6-7": {
-              "economy": 810,
-              "comfort": 890,
-              "luxury": 970
-            },
-            "srs": {
-              "economy": 120,
-              "comfort": 130,
-              "luxury": 140
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2830,
-              "comfort": 3110,
-              "luxury": 3400
-            },
-            "2": {
-              "economy": 1860,
-              "comfort": 2050,
-              "luxury": 2230
-            },
-            "3": {
-              "economy": 1600,
-              "comfort": 1760,
-              "luxury": 1920
-            },
-            "4": {
-              "economy": 1470,
-              "comfort": 1620,
-              "luxury": 1760
-            },
-            "5": {
-              "economy": 1390,
-              "comfort": 1530,
-              "luxury": 1670
-            },
-            "6-7": {
-              "economy": 1340,
-              "comfort": 1470,
-              "luxury": 1610
-            },
-            "srs": {
-              "economy": 190,
-              "comfort": 210,
-              "luxury": 230
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2180,
@@ -9575,9 +7820,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 170
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2830,
+              "comfort": 3110,
+              "luxury": 3400
+            },
+            "2": {
+              "economy": 1860,
+              "comfort": 2050,
+              "luxury": 2230
+            },
+            "3": {
+              "economy": 1600,
+              "comfort": 1760,
+              "luxury": 1920
+            },
+            "4": {
+              "economy": 1470,
+              "comfort": 1620,
+              "luxury": 1760
+            },
+            "5": {
+              "economy": 1390,
+              "comfort": 1530,
+              "luxury": 1670
+            },
+            "6-7": {
+              "economy": 1340,
+              "comfort": 1470,
+              "luxury": 1610
+            },
+            "srs": {
+              "economy": 190,
+              "comfort": 210,
+              "luxury": 230
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing. Includes return flights from Nairobi."
     },
@@ -9615,8 +7900,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-masai-mara-fly-in-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2840,
@@ -9655,88 +7940,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2500,
-              "comfort": 2750,
-              "luxury": 3000
-            },
-            "2": {
-              "economy": 1640,
-              "comfort": 1800,
-              "luxury": 1970
-            },
-            "3": {
-              "economy": 1410,
-              "comfort": 1550,
-              "luxury": 1690
-            },
-            "4": {
-              "economy": 1300,
-              "comfort": 1430,
-              "luxury": 1560
-            },
-            "5": {
-              "economy": 1240,
-              "comfort": 1360,
-              "luxury": 1490
-            },
-            "6-7": {
-              "economy": 1180,
-              "comfort": 1300,
-              "luxury": 1420
-            },
-            "srs": {
-              "economy": 160,
-              "comfort": 180,
-              "luxury": 190
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4120,
-              "comfort": 4530,
-              "luxury": 4940
-            },
-            "2": {
-              "economy": 2710,
-              "comfort": 2980,
-              "luxury": 3250
-            },
-            "3": {
-              "economy": 2330,
-              "comfort": 2560,
-              "luxury": 2800
-            },
-            "4": {
-              "economy": 2140,
-              "comfort": 2350,
-              "luxury": 2570
-            },
-            "5": {
-              "economy": 2030,
-              "comfort": 2230,
-              "luxury": 2440
-            },
-            "6-7": {
-              "economy": 1950,
-              "comfort": 2140,
-              "luxury": 2340
-            },
-            "srs": {
-              "economy": 270,
-              "comfort": 300,
-              "luxury": 320
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3190,
@@ -9774,9 +7979,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 250
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4120,
+              "comfort": 4530,
+              "luxury": 4940
+            },
+            "2": {
+              "economy": 2710,
+              "comfort": 2980,
+              "luxury": 3250
+            },
+            "3": {
+              "economy": 2330,
+              "comfort": 2560,
+              "luxury": 2800
+            },
+            "4": {
+              "economy": 2140,
+              "comfort": 2350,
+              "luxury": 2570
+            },
+            "5": {
+              "economy": 2030,
+              "comfort": 2230,
+              "luxury": 2440
+            },
+            "6-7": {
+              "economy": 1950,
+              "comfort": 2140,
+              "luxury": 2340
+            },
+            "srs": {
+              "economy": 270,
+              "comfort": 300,
+              "luxury": 320
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing. Includes return flights from Nairobi."
     },
@@ -9848,7 +8093,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -9889,7 +8134,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -9930,7 +8175,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -9971,15 +8216,15 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": null
   },
   "3-days-taste-of-tanzania-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2450,
@@ -10018,88 +8263,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2170,
-              "comfort": 2390,
-              "luxury": 2600
-            },
-            "2": {
-              "economy": 1420,
-              "comfort": 1560,
-              "luxury": 1700
-            },
-            "3": {
-              "economy": 1230,
-              "comfort": 1350,
-              "luxury": 1480
-            },
-            "4": {
-              "economy": 1130,
-              "comfort": 1240,
-              "luxury": 1360
-            },
-            "5": {
-              "economy": 1070,
-              "comfort": 1180,
-              "luxury": 1280
-            },
-            "6-7": {
-              "economy": 1030,
-              "comfort": 1130,
-              "luxury": 1240
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 150,
-              "luxury": 170
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3570,
-              "comfort": 3930,
-              "luxury": 4280
-            },
-            "2": {
-              "economy": 2340,
-              "comfort": 2570,
-              "luxury": 2810
-            },
-            "3": {
-              "economy": 2020,
-              "comfort": 2220,
-              "luxury": 2420
-            },
-            "4": {
-              "economy": 1850,
-              "comfort": 2040,
-              "luxury": 2220
-            },
-            "5": {
-              "economy": 1760,
-              "comfort": 1940,
-              "luxury": 2110
-            },
-            "6-7": {
-              "economy": 1690,
-              "comfort": 1860,
-              "luxury": 2030
-            },
-            "srs": {
-              "economy": 240,
-              "comfort": 260,
-              "luxury": 290
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2760,
@@ -10137,9 +8302,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 230
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3570,
+              "comfort": 3930,
+              "luxury": 4280
+            },
+            "2": {
+              "economy": 2340,
+              "comfort": 2570,
+              "luxury": 2810
+            },
+            "3": {
+              "economy": 2020,
+              "comfort": 2220,
+              "luxury": 2420
+            },
+            "4": {
+              "economy": 1850,
+              "comfort": 2040,
+              "luxury": 2220
+            },
+            "5": {
+              "economy": 1760,
+              "comfort": 1940,
+              "luxury": 2110
+            },
+            "6-7": {
+              "economy": 1690,
+              "comfort": 1860,
+              "luxury": 2030
+            },
+            "srs": {
+              "economy": 240,
+              "comfort": 260,
+              "luxury": 290
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -10174,8 +8379,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-days-best-of-tanzania-fly-drive-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4640,
@@ -10214,88 +8419,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4090,
-              "comfort": 4500,
-              "luxury": 4910
-            },
-            "2": {
-              "economy": 2680,
-              "comfort": 2950,
-              "luxury": 3220
-            },
-            "3": {
-              "economy": 2310,
-              "comfort": 2540,
-              "luxury": 2770
-            },
-            "4": {
-              "economy": 2120,
-              "comfort": 2330,
-              "luxury": 2540
-            },
-            "5": {
-              "economy": 2020,
-              "comfort": 2220,
-              "luxury": 2420
-            },
-            "6-7": {
-              "economy": 1940,
-              "comfort": 2130,
-              "luxury": 2330
-            },
-            "srs": {
-              "economy": 270,
-              "comfort": 300,
-              "luxury": 320
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 6720,
-              "comfort": 7390,
-              "luxury": 8060
-            },
-            "2": {
-              "economy": 4420,
-              "comfort": 4860,
-              "luxury": 5300
-            },
-            "3": {
-              "economy": 3800,
-              "comfort": 4180,
-              "luxury": 4560
-            },
-            "4": {
-              "economy": 3490,
-              "comfort": 3840,
-              "luxury": 4190
-            },
-            "5": {
-              "economy": 3320,
-              "comfort": 3650,
-              "luxury": 3980
-            },
-            "6-7": {
-              "economy": 3190,
-              "comfort": 3510,
-              "luxury": 3830
-            },
-            "srs": {
-              "economy": 450,
-              "comfort": 500,
-              "luxury": 540
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 5190,
@@ -10333,9 +8458,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 410
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 6720,
+              "comfort": 7390,
+              "luxury": 8060
+            },
+            "2": {
+              "economy": 4420,
+              "comfort": 4860,
+              "luxury": 5300
+            },
+            "3": {
+              "economy": 3800,
+              "comfort": 4180,
+              "luxury": 4560
+            },
+            "4": {
+              "economy": 3490,
+              "comfort": 3840,
+              "luxury": 4190
+            },
+            "5": {
+              "economy": 3320,
+              "comfort": 3650,
+              "luxury": 3980
+            },
+            "6-7": {
+              "economy": 3190,
+              "comfort": 3510,
+              "luxury": 3830
+            },
+            "srs": {
+              "economy": 450,
+              "comfort": 500,
+              "luxury": 540
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing. Includes return flights from Nairobi."
     },
@@ -10496,8 +8661,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-kenya-tanzania-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2420,
@@ -10536,88 +8701,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2060,
-              "comfort": 2270,
-              "luxury": 2470
-            },
-            "2": {
-              "economy": 1470,
-              "comfort": 1620,
-              "luxury": 1760
-            },
-            "3": {
-              "economy": 1420,
-              "comfort": 1560,
-              "luxury": 1700
-            },
-            "4": {
-              "economy": 1400,
-              "comfort": 1540,
-              "luxury": 1680
-            },
-            "5": {
-              "economy": 1370,
-              "comfort": 1510,
-              "luxury": 1640
-            },
-            "6-7": {
-              "economy": 1330,
-              "comfort": 1460,
-              "luxury": 1600
-            },
-            "srs": {
-              "economy": 220,
-              "comfort": 240,
-              "luxury": 260
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3020,
-              "comfort": 3320,
-              "luxury": 3620
-            },
-            "2": {
-              "economy": 2160,
-              "comfort": 2380,
-              "luxury": 2590
-            },
-            "3": {
-              "economy": 2090,
-              "comfort": 2300,
-              "luxury": 2510
-            },
-            "4": {
-              "economy": 2050,
-              "comfort": 2260,
-              "luxury": 2460
-            },
-            "5": {
-              "economy": 2000,
-              "comfort": 2200,
-              "luxury": 2400
-            },
-            "6-7": {
-              "economy": 1950,
-              "comfort": 2140,
-              "luxury": 2340
-            },
-            "srs": {
-              "economy": 330,
-              "comfort": 360,
-              "luxury": 400
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2660,
@@ -10655,9 +8740,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 340
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3020,
+              "comfort": 3320,
+              "luxury": 3620
+            },
+            "2": {
+              "economy": 2160,
+              "comfort": 2380,
+              "luxury": 2590
+            },
+            "3": {
+              "economy": 2090,
+              "comfort": 2300,
+              "luxury": 2510
+            },
+            "4": {
+              "economy": 2050,
+              "comfort": 2260,
+              "luxury": 2460
+            },
+            "5": {
+              "economy": 2000,
+              "comfort": 2200,
+              "luxury": 2400
+            },
+            "6-7": {
+              "economy": 1950,
+              "comfort": 2140,
+              "luxury": 2340
+            },
+            "srs": {
+              "economy": 330,
+              "comfort": 360,
+              "luxury": 400
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -10676,8 +8801,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "6-day-kenya-tanzania-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2900,
@@ -10716,88 +8841,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2460,
-              "comfort": 2710,
-              "luxury": 2950
-            },
-            "2": {
-              "economy": 1760,
-              "comfort": 1940,
-              "luxury": 2110
-            },
-            "3": {
-              "economy": 1710,
-              "comfort": 1880,
-              "luxury": 2050
-            },
-            "4": {
-              "economy": 1680,
-              "comfort": 1850,
-              "luxury": 2020
-            },
-            "5": {
-              "economy": 1640,
-              "comfort": 1800,
-              "luxury": 1970
-            },
-            "6-7": {
-              "economy": 1590,
-              "comfort": 1750,
-              "luxury": 1910
-            },
-            "srs": {
-              "economy": 260,
-              "comfort": 290,
-              "luxury": 310
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3630,
-              "comfort": 3990,
-              "luxury": 4360
-            },
-            "2": {
-              "economy": 2600,
-              "comfort": 2860,
-              "luxury": 3120
-            },
-            "3": {
-              "economy": 2520,
-              "comfort": 2770,
-              "luxury": 3020
-            },
-            "4": {
-              "economy": 2460,
-              "comfort": 2710,
-              "luxury": 2950
-            },
-            "5": {
-              "economy": 2410,
-              "comfort": 2650,
-              "luxury": 2890
-            },
-            "6-7": {
-              "economy": 2330,
-              "comfort": 2560,
-              "luxury": 2800
-            },
-            "srs": {
-              "economy": 390,
-              "comfort": 430,
-              "luxury": 470
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3190,
@@ -10835,9 +8880,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 420
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3630,
+              "comfort": 3990,
+              "luxury": 4360
+            },
+            "2": {
+              "economy": 2600,
+              "comfort": 2860,
+              "luxury": 3120
+            },
+            "3": {
+              "economy": 2520,
+              "comfort": 2770,
+              "luxury": 3020
+            },
+            "4": {
+              "economy": 2460,
+              "comfort": 2710,
+              "luxury": 2950
+            },
+            "5": {
+              "economy": 2410,
+              "comfort": 2650,
+              "luxury": 2890
+            },
+            "6-7": {
+              "economy": 2330,
+              "comfort": 2560,
+              "luxury": 2800
+            },
+            "srs": {
+              "economy": 390,
+              "comfort": 430,
+              "luxury": 470
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -10856,8 +8941,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "8-day-kenya-tanzania-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4510,
@@ -10896,88 +8981,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3830,
-              "comfort": 4210,
-              "luxury": 4600
-            },
-            "2": {
-              "economy": 2740,
-              "comfort": 3010,
-              "luxury": 3290
-            },
-            "3": {
-              "economy": 2660,
-              "comfort": 2930,
-              "luxury": 3190
-            },
-            "4": {
-              "economy": 2610,
-              "comfort": 2870,
-              "luxury": 3130
-            },
-            "5": {
-              "economy": 2550,
-              "comfort": 2800,
-              "luxury": 3060
-            },
-            "6-7": {
-              "economy": 2460,
-              "comfort": 2710,
-              "luxury": 2950
-            },
-            "srs": {
-              "economy": 420,
-              "comfort": 460,
-              "luxury": 500
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 5640,
-              "comfort": 6200,
-              "luxury": 6770
-            },
-            "2": {
-              "economy": 4030,
-              "comfort": 4430,
-              "luxury": 4840
-            },
-            "3": {
-              "economy": 3910,
-              "comfort": 4300,
-              "luxury": 4690
-            },
-            "4": {
-              "economy": 3830,
-              "comfort": 4210,
-              "luxury": 4600
-            },
-            "5": {
-              "economy": 3750,
-              "comfort": 4120,
-              "luxury": 4500
-            },
-            "6-7": {
-              "economy": 3630,
-              "comfort": 3990,
-              "luxury": 4360
-            },
-            "srs": {
-              "economy": 610,
-              "comfort": 670,
-              "luxury": 730
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4960,
@@ -11015,9 +9020,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 650
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 5640,
+              "comfort": 6200,
+              "luxury": 6770
+            },
+            "2": {
+              "economy": 4030,
+              "comfort": 4430,
+              "luxury": 4840
+            },
+            "3": {
+              "economy": 3910,
+              "comfort": 4300,
+              "luxury": 4690
+            },
+            "4": {
+              "economy": 3830,
+              "comfort": 4210,
+              "luxury": 4600
+            },
+            "5": {
+              "economy": 3750,
+              "comfort": 4120,
+              "luxury": 4500
+            },
+            "6-7": {
+              "economy": 3630,
+              "comfort": 3990,
+              "luxury": 4360
+            },
+            "srs": {
+              "economy": 610,
+              "comfort": 670,
+              "luxury": 730
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -11036,8 +9081,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "10-day-kenya-tanzania-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 5640,
@@ -11076,88 +9121,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4800,
-              "comfort": 5280,
-              "luxury": 5760
-            },
-            "2": {
-              "economy": 3430,
-              "comfort": 3770,
-              "luxury": 4120
-            },
-            "3": {
-              "economy": 3320,
-              "comfort": 3650,
-              "luxury": 3980
-            },
-            "4": {
-              "economy": 3250,
-              "comfort": 3580,
-              "luxury": 3900
-            },
-            "5": {
-              "economy": 3190,
-              "comfort": 3510,
-              "luxury": 3830
-            },
-            "6-7": {
-              "economy": 3080,
-              "comfort": 3390,
-              "luxury": 3700
-            },
-            "srs": {
-              "economy": 510,
-              "comfort": 560,
-              "luxury": 610
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 7040,
-              "comfort": 7740,
-              "luxury": 8450
-            },
-            "2": {
-              "economy": 5040,
-              "comfort": 5540,
-              "luxury": 6050
-            },
-            "3": {
-              "economy": 4880,
-              "comfort": 5370,
-              "luxury": 5860
-            },
-            "4": {
-              "economy": 4790,
-              "comfort": 5270,
-              "luxury": 5750
-            },
-            "5": {
-              "economy": 4690,
-              "comfort": 5160,
-              "luxury": 5630
-            },
-            "6-7": {
-              "economy": 4530,
-              "comfort": 4980,
-              "luxury": 5440
-            },
-            "srs": {
-              "economy": 760,
-              "comfort": 840,
-              "luxury": 910
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 6200,
@@ -11195,9 +9160,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 800
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 7040,
+              "comfort": 7740,
+              "luxury": 8450
+            },
+            "2": {
+              "economy": 5040,
+              "comfort": 5540,
+              "luxury": 6050
+            },
+            "3": {
+              "economy": 4880,
+              "comfort": 5370,
+              "luxury": 5860
+            },
+            "4": {
+              "economy": 4790,
+              "comfort": 5270,
+              "luxury": 5750
+            },
+            "5": {
+              "economy": 4690,
+              "comfort": 5160,
+              "luxury": 5630
+            },
+            "6-7": {
+              "economy": 4530,
+              "comfort": 4980,
+              "luxury": 5440
+            },
+            "srs": {
+              "economy": 760,
+              "comfort": 840,
+              "luxury": 910
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -11216,8 +9221,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "12-day-kenya-tanzania-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 6770,
@@ -11256,88 +9261,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 5750,
-              "comfort": 6330,
-              "luxury": 6900
-            },
-            "2": {
-              "economy": 4110,
-              "comfort": 4520,
-              "luxury": 4930
-            },
-            "3": {
-              "economy": 3990,
-              "comfort": 4390,
-              "luxury": 4790
-            },
-            "4": {
-              "economy": 3900,
-              "comfort": 4290,
-              "luxury": 4680
-            },
-            "5": {
-              "economy": 3820,
-              "comfort": 4200,
-              "luxury": 4580
-            },
-            "6-7": {
-              "economy": 3700,
-              "comfort": 4070,
-              "luxury": 4440
-            },
-            "srs": {
-              "economy": 620,
-              "comfort": 680,
-              "luxury": 740
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 8460,
-              "comfort": 9310,
-              "luxury": 10150
-            },
-            "2": {
-              "economy": 6050,
-              "comfort": 6660,
-              "luxury": 7260
-            },
-            "3": {
-              "economy": 5860,
-              "comfort": 6450,
-              "luxury": 7030
-            },
-            "4": {
-              "economy": 5740,
-              "comfort": 6310,
-              "luxury": 6890
-            },
-            "5": {
-              "economy": 5620,
-              "comfort": 6180,
-              "luxury": 6740
-            },
-            "6-7": {
-              "economy": 5430,
-              "comfort": 5970,
-              "luxury": 6520
-            },
-            "srs": {
-              "economy": 910,
-              "comfort": 1000,
-              "luxury": 1090
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 7450,
@@ -11375,9 +9300,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 960
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 8460,
+              "comfort": 9310,
+              "luxury": 10150
+            },
+            "2": {
+              "economy": 6050,
+              "comfort": 6660,
+              "luxury": 7260
+            },
+            "3": {
+              "economy": 5860,
+              "comfort": 6450,
+              "luxury": 7030
+            },
+            "4": {
+              "economy": 5740,
+              "comfort": 6310,
+              "luxury": 6890
+            },
+            "5": {
+              "economy": 5620,
+              "comfort": 6180,
+              "luxury": 6740
+            },
+            "6-7": {
+              "economy": 5430,
+              "comfort": 5970,
+              "luxury": 6520
+            },
+            "srs": {
+              "economy": 910,
+              "comfort": 1000,
+              "luxury": 1090
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -11396,8 +9361,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "3-day-tanzania-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1610,
@@ -11436,88 +9401,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1370,
-              "comfort": 1510,
-              "luxury": 1640
-            },
-            "2": {
-              "economy": 990,
-              "comfort": 1090,
-              "luxury": 1190
-            },
-            "3": {
-              "economy": 950,
-              "comfort": 1040,
-              "luxury": 1140
-            },
-            "4": {
-              "economy": 930,
-              "comfort": 1020,
-              "luxury": 1120
-            },
-            "5": {
-              "economy": 910,
-              "comfort": 1000,
-              "luxury": 1090
-            },
-            "6-7": {
-              "economy": 890,
-              "comfort": 980,
-              "luxury": 1070
-            },
-            "srs": {
-              "economy": 150,
-              "comfort": 160,
-              "luxury": 180
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2020,
-              "comfort": 2220,
-              "luxury": 2420
-            },
-            "2": {
-              "economy": 1450,
-              "comfort": 1600,
-              "luxury": 1740
-            },
-            "3": {
-              "economy": 1400,
-              "comfort": 1540,
-              "luxury": 1680
-            },
-            "4": {
-              "economy": 1370,
-              "comfort": 1510,
-              "luxury": 1640
-            },
-            "5": {
-              "economy": 1340,
-              "comfort": 1470,
-              "luxury": 1610
-            },
-            "6-7": {
-              "economy": 1290,
-              "comfort": 1420,
-              "luxury": 1550
-            },
-            "srs": {
-              "economy": 220,
-              "comfort": 240,
-              "luxury": 260
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1770,
@@ -11555,9 +9440,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 240
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2020,
+              "comfort": 2220,
+              "luxury": 2420
+            },
+            "2": {
+              "economy": 1450,
+              "comfort": 1600,
+              "luxury": 1740
+            },
+            "3": {
+              "economy": 1400,
+              "comfort": 1540,
+              "luxury": 1680
+            },
+            "4": {
+              "economy": 1370,
+              "comfort": 1510,
+              "luxury": 1640
+            },
+            "5": {
+              "economy": 1340,
+              "comfort": 1470,
+              "luxury": 1610
+            },
+            "6-7": {
+              "economy": 1290,
+              "comfort": 1420,
+              "luxury": 1550
+            },
+            "srs": {
+              "economy": 220,
+              "comfort": 240,
+              "luxury": 260
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -11576,8 +9501,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-tanzania-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2090,
@@ -11616,88 +9541,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1790,
-              "comfort": 1970,
-              "luxury": 2150
-            },
-            "2": {
-              "economy": 1270,
-              "comfort": 1400,
-              "luxury": 1520
-            },
-            "3": {
-              "economy": 1240,
-              "comfort": 1360,
-              "luxury": 1490
-            },
-            "4": {
-              "economy": 1220,
-              "comfort": 1340,
-              "luxury": 1460
-            },
-            "5": {
-              "economy": 1180,
-              "comfort": 1300,
-              "luxury": 1420
-            },
-            "6-7": {
-              "economy": 1150,
-              "comfort": 1260,
-              "luxury": 1380
-            },
-            "srs": {
-              "economy": 200,
-              "comfort": 220,
-              "luxury": 240
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2620,
-              "comfort": 2880,
-              "luxury": 3140
-            },
-            "2": {
-              "economy": 1870,
-              "comfort": 2060,
-              "luxury": 2240
-            },
-            "3": {
-              "economy": 1820,
-              "comfort": 2000,
-              "luxury": 2180
-            },
-            "4": {
-              "economy": 1770,
-              "comfort": 1950,
-              "luxury": 2120
-            },
-            "5": {
-              "economy": 1740,
-              "comfort": 1910,
-              "luxury": 2090
-            },
-            "6-7": {
-              "economy": 1690,
-              "comfort": 1860,
-              "luxury": 2030
-            },
-            "srs": {
-              "economy": 280,
-              "comfort": 310,
-              "luxury": 340
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2310,
@@ -11735,9 +9580,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 300
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2620,
+              "comfort": 2880,
+              "luxury": 3140
+            },
+            "2": {
+              "economy": 1870,
+              "comfort": 2060,
+              "luxury": 2240
+            },
+            "3": {
+              "economy": 1820,
+              "comfort": 2000,
+              "luxury": 2180
+            },
+            "4": {
+              "economy": 1770,
+              "comfort": 1950,
+              "luxury": 2120
+            },
+            "5": {
+              "economy": 1740,
+              "comfort": 1910,
+              "luxury": 2090
+            },
+            "6-7": {
+              "economy": 1690,
+              "comfort": 1860,
+              "luxury": 2030
+            },
+            "srs": {
+              "economy": 280,
+              "comfort": 310,
+              "luxury": 340
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -11756,8 +9641,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-tanzania-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2580,
@@ -11796,88 +9681,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2190,
-              "comfort": 2410,
-              "luxury": 2630
-            },
-            "2": {
-              "economy": 1570,
-              "comfort": 1730,
-              "luxury": 1880
-            },
-            "3": {
-              "economy": 1520,
-              "comfort": 1670,
-              "luxury": 1820
-            },
-            "4": {
-              "economy": 1490,
-              "comfort": 1640,
-              "luxury": 1790
-            },
-            "5": {
-              "economy": 1460,
-              "comfort": 1610,
-              "luxury": 1750
-            },
-            "6-7": {
-              "economy": 1410,
-              "comfort": 1550,
-              "luxury": 1690
-            },
-            "srs": {
-              "economy": 240,
-              "comfort": 260,
-              "luxury": 290
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3220,
-              "comfort": 3540,
-              "luxury": 3860
-            },
-            "2": {
-              "economy": 2300,
-              "comfort": 2530,
-              "luxury": 2760
-            },
-            "3": {
-              "economy": 2230,
-              "comfort": 2450,
-              "luxury": 2680
-            },
-            "4": {
-              "economy": 2190,
-              "comfort": 2410,
-              "luxury": 2630
-            },
-            "5": {
-              "economy": 2150,
-              "comfort": 2360,
-              "luxury": 2580
-            },
-            "6-7": {
-              "economy": 2070,
-              "comfort": 2280,
-              "luxury": 2480
-            },
-            "srs": {
-              "economy": 350,
-              "comfort": 390,
-              "luxury": 420
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2840,
@@ -11915,9 +9720,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 370
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3220,
+              "comfort": 3540,
+              "luxury": 3860
+            },
+            "2": {
+              "economy": 2300,
+              "comfort": 2530,
+              "luxury": 2760
+            },
+            "3": {
+              "economy": 2230,
+              "comfort": 2450,
+              "luxury": 2680
+            },
+            "4": {
+              "economy": 2190,
+              "comfort": 2410,
+              "luxury": 2630
+            },
+            "5": {
+              "economy": 2150,
+              "comfort": 2360,
+              "luxury": 2580
+            },
+            "6-7": {
+              "economy": 2070,
+              "comfort": 2280,
+              "luxury": 2480
+            },
+            "srs": {
+              "economy": 350,
+              "comfort": 390,
+              "luxury": 420
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -11936,8 +9781,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "6-day-tanzania-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3220,
@@ -11976,88 +9821,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2740,
-              "comfort": 3010,
-              "luxury": 3290
-            },
-            "2": {
-              "economy": 1960,
-              "comfort": 2160,
-              "luxury": 2350
-            },
-            "3": {
-              "economy": 1910,
-              "comfort": 2100,
-              "luxury": 2290
-            },
-            "4": {
-              "economy": 1860,
-              "comfort": 2050,
-              "luxury": 2230
-            },
-            "5": {
-              "economy": 1820,
-              "comfort": 2000,
-              "luxury": 2180
-            },
-            "6-7": {
-              "economy": 1760,
-              "comfort": 1940,
-              "luxury": 2110
-            },
-            "srs": {
-              "economy": 300,
-              "comfort": 330,
-              "luxury": 360
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4030,
-              "comfort": 4430,
-              "luxury": 4840
-            },
-            "2": {
-              "economy": 2880,
-              "comfort": 3170,
-              "luxury": 3460
-            },
-            "3": {
-              "economy": 2790,
-              "comfort": 3070,
-              "luxury": 3350
-            },
-            "4": {
-              "economy": 2740,
-              "comfort": 3010,
-              "luxury": 3290
-            },
-            "5": {
-              "economy": 2680,
-              "comfort": 2950,
-              "luxury": 3220
-            },
-            "6-7": {
-              "economy": 2600,
-              "comfort": 2860,
-              "luxury": 3120
-            },
-            "srs": {
-              "economy": 440,
-              "comfort": 480,
-              "luxury": 530
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3550,
@@ -12095,9 +9860,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 460
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4030,
+              "comfort": 4430,
+              "luxury": 4840
+            },
+            "2": {
+              "economy": 2880,
+              "comfort": 3170,
+              "luxury": 3460
+            },
+            "3": {
+              "economy": 2790,
+              "comfort": 3070,
+              "luxury": 3350
+            },
+            "4": {
+              "economy": 2740,
+              "comfort": 3010,
+              "luxury": 3290
+            },
+            "5": {
+              "economy": 2680,
+              "comfort": 2950,
+              "luxury": 3220
+            },
+            "6-7": {
+              "economy": 2600,
+              "comfort": 2860,
+              "luxury": 3120
+            },
+            "srs": {
+              "economy": 440,
+              "comfort": 480,
+              "luxury": 530
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -12116,8 +9921,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-tanzania-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3870,
@@ -12156,88 +9961,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3290,
-              "comfort": 3620,
-              "luxury": 3950
-            },
-            "2": {
-              "economy": 2350,
-              "comfort": 2580,
-              "luxury": 2820
-            },
-            "3": {
-              "economy": 2280,
-              "comfort": 2510,
-              "luxury": 2740
-            },
-            "4": {
-              "economy": 2230,
-              "comfort": 2450,
-              "luxury": 2680
-            },
-            "5": {
-              "economy": 2190,
-              "comfort": 2410,
-              "luxury": 2630
-            },
-            "6-7": {
-              "economy": 2110,
-              "comfort": 2320,
-              "luxury": 2530
-            },
-            "srs": {
-              "economy": 360,
-              "comfort": 400,
-              "luxury": 430
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4830,
-              "comfort": 5310,
-              "luxury": 5800
-            },
-            "2": {
-              "economy": 3450,
-              "comfort": 3800,
-              "luxury": 4140
-            },
-            "3": {
-              "economy": 3350,
-              "comfort": 3690,
-              "luxury": 4020
-            },
-            "4": {
-              "economy": 3290,
-              "comfort": 3620,
-              "luxury": 3950
-            },
-            "5": {
-              "economy": 3210,
-              "comfort": 3530,
-              "luxury": 3850
-            },
-            "6-7": {
-              "economy": 3110,
-              "comfort": 3420,
-              "luxury": 3730
-            },
-            "srs": {
-              "economy": 530,
-              "comfort": 580,
-              "luxury": 640
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4250,
@@ -12275,9 +10000,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 550
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4830,
+              "comfort": 5310,
+              "luxury": 5800
+            },
+            "2": {
+              "economy": 3450,
+              "comfort": 3800,
+              "luxury": 4140
+            },
+            "3": {
+              "economy": 3350,
+              "comfort": 3690,
+              "luxury": 4020
+            },
+            "4": {
+              "economy": 3290,
+              "comfort": 3620,
+              "luxury": 3950
+            },
+            "5": {
+              "economy": 3210,
+              "comfort": 3530,
+              "luxury": 3850
+            },
+            "6-7": {
+              "economy": 3110,
+              "comfort": 3420,
+              "luxury": 3730
+            },
+            "srs": {
+              "economy": 530,
+              "comfort": 580,
+              "luxury": 640
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -12296,8 +10061,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-masai-mara-lake-nakuru-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2090,
@@ -12336,88 +10101,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1790,
-              "comfort": 1970,
-              "luxury": 2150
-            },
-            "2": {
-              "economy": 1270,
-              "comfort": 1400,
-              "luxury": 1520
-            },
-            "3": {
-              "economy": 1240,
-              "comfort": 1360,
-              "luxury": 1490
-            },
-            "4": {
-              "economy": 1220,
-              "comfort": 1340,
-              "luxury": 1460
-            },
-            "5": {
-              "economy": 1180,
-              "comfort": 1300,
-              "luxury": 1420
-            },
-            "6-7": {
-              "economy": 1150,
-              "comfort": 1260,
-              "luxury": 1380
-            },
-            "srs": {
-              "economy": 200,
-              "comfort": 220,
-              "luxury": 240
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2620,
-              "comfort": 2880,
-              "luxury": 3140
-            },
-            "2": {
-              "economy": 1870,
-              "comfort": 2060,
-              "luxury": 2240
-            },
-            "3": {
-              "economy": 1820,
-              "comfort": 2000,
-              "luxury": 2180
-            },
-            "4": {
-              "economy": 1770,
-              "comfort": 1950,
-              "luxury": 2120
-            },
-            "5": {
-              "economy": 1740,
-              "comfort": 1910,
-              "luxury": 2090
-            },
-            "6-7": {
-              "economy": 1690,
-              "comfort": 1860,
-              "luxury": 2030
-            },
-            "srs": {
-              "economy": 280,
-              "comfort": 310,
-              "luxury": 340
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2310,
@@ -12455,9 +10140,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 300
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2620,
+              "comfort": 2880,
+              "luxury": 3140
+            },
+            "2": {
+              "economy": 1870,
+              "comfort": 2060,
+              "luxury": 2240
+            },
+            "3": {
+              "economy": 1820,
+              "comfort": 2000,
+              "luxury": 2180
+            },
+            "4": {
+              "economy": 1770,
+              "comfort": 1950,
+              "luxury": 2120
+            },
+            "5": {
+              "economy": 1740,
+              "comfort": 1910,
+              "luxury": 2090
+            },
+            "6-7": {
+              "economy": 1690,
+              "comfort": 1860,
+              "luxury": 2030
+            },
+            "srs": {
+              "economy": 280,
+              "comfort": 310,
+              "luxury": 340
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -12476,8 +10201,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "6-day-masai-mara-nakuru-amboseli-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2420,
@@ -12516,88 +10241,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2060,
-              "comfort": 2270,
-              "luxury": 2470
-            },
-            "2": {
-              "economy": 1470,
-              "comfort": 1620,
-              "luxury": 1760
-            },
-            "3": {
-              "economy": 1420,
-              "comfort": 1560,
-              "luxury": 1700
-            },
-            "4": {
-              "economy": 1400,
-              "comfort": 1540,
-              "luxury": 1680
-            },
-            "5": {
-              "economy": 1370,
-              "comfort": 1510,
-              "luxury": 1640
-            },
-            "6-7": {
-              "economy": 1330,
-              "comfort": 1460,
-              "luxury": 1600
-            },
-            "srs": {
-              "economy": 220,
-              "comfort": 240,
-              "luxury": 260
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3020,
-              "comfort": 3320,
-              "luxury": 3620
-            },
-            "2": {
-              "economy": 2160,
-              "comfort": 2380,
-              "luxury": 2590
-            },
-            "3": {
-              "economy": 2090,
-              "comfort": 2300,
-              "luxury": 2510
-            },
-            "4": {
-              "economy": 2050,
-              "comfort": 2260,
-              "luxury": 2460
-            },
-            "5": {
-              "economy": 2000,
-              "comfort": 2200,
-              "luxury": 2400
-            },
-            "6-7": {
-              "economy": 1950,
-              "comfort": 2140,
-              "luxury": 2340
-            },
-            "srs": {
-              "economy": 330,
-              "comfort": 360,
-              "luxury": 400
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2660,
@@ -12635,9 +10280,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 340
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3020,
+              "comfort": 3320,
+              "luxury": 3620
+            },
+            "2": {
+              "economy": 2160,
+              "comfort": 2380,
+              "luxury": 2590
+            },
+            "3": {
+              "economy": 2090,
+              "comfort": 2300,
+              "luxury": 2510
+            },
+            "4": {
+              "economy": 2050,
+              "comfort": 2260,
+              "luxury": 2460
+            },
+            "5": {
+              "economy": 2000,
+              "comfort": 2200,
+              "luxury": 2400
+            },
+            "6-7": {
+              "economy": 1950,
+              "comfort": 2140,
+              "luxury": 2340
+            },
+            "srs": {
+              "economy": 330,
+              "comfort": 360,
+              "luxury": 400
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -12656,8 +10341,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-masai-mara-nakuru-amboseli-tsavo-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3220,
@@ -12696,48 +10381,48 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
-              "economy": 2740,
-              "comfort": 3010,
-              "luxury": 3290
+              "economy": 3550,
+              "comfort": 3910,
+              "luxury": 4260
             },
             "2": {
-              "economy": 1960,
-              "comfort": 2160,
-              "luxury": 2350
+              "economy": 2530,
+              "comfort": 2780,
+              "luxury": 3040
             },
             "3": {
-              "economy": 1910,
-              "comfort": 2100,
-              "luxury": 2290
+              "economy": 2450,
+              "comfort": 2700,
+              "luxury": 2940
             },
             "4": {
-              "economy": 1860,
-              "comfort": 2050,
-              "luxury": 2230
+              "economy": 2410,
+              "comfort": 2650,
+              "luxury": 2890
             },
             "5": {
-              "economy": 1820,
-              "comfort": 2000,
-              "luxury": 2180
+              "economy": 2350,
+              "comfort": 2580,
+              "luxury": 2820
             },
             "6-7": {
-              "economy": 1760,
-              "comfort": 1940,
-              "luxury": 2110
+              "economy": 2280,
+              "comfort": 2510,
+              "luxury": 2740
             },
             "srs": {
-              "economy": 300,
-              "comfort": 330,
-              "luxury": 360
+              "economy": 380,
+              "comfort": 420,
+              "luxury": 460
             }
           }
         },
         "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
           "rates": {
             "1": {
               "economy": 4030,
@@ -12775,49 +10460,9 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 530
             }
           }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
-          "rates": {
-            "1": {
-              "economy": 3550,
-              "comfort": 3910,
-              "luxury": 4260
-            },
-            "2": {
-              "economy": 2530,
-              "comfort": 2780,
-              "luxury": 3040
-            },
-            "3": {
-              "economy": 2450,
-              "comfort": 2700,
-              "luxury": 2940
-            },
-            "4": {
-              "economy": 2410,
-              "comfort": 2650,
-              "luxury": 2890
-            },
-            "5": {
-              "economy": 2350,
-              "comfort": 2580,
-              "luxury": 2820
-            },
-            "6-7": {
-              "economy": 2280,
-              "comfort": 2510,
-              "luxury": 2740
-            },
-            "srs": {
-              "economy": 380,
-              "comfort": 420,
-              "luxury": 460
-            }
-          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -12836,8 +10481,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-samburu-masai-mara-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3550,
@@ -12876,88 +10521,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3010,
-              "comfort": 3310,
-              "luxury": 3610
-            },
-            "2": {
-              "economy": 2160,
-              "comfort": 2380,
-              "luxury": 2590
-            },
-            "3": {
-              "economy": 2090,
-              "comfort": 2300,
-              "luxury": 2510
-            },
-            "4": {
-              "economy": 2050,
-              "comfort": 2260,
-              "luxury": 2460
-            },
-            "5": {
-              "economy": 2000,
-              "comfort": 2200,
-              "luxury": 2400
-            },
-            "6-7": {
-              "economy": 1940,
-              "comfort": 2130,
-              "luxury": 2330
-            },
-            "srs": {
-              "economy": 330,
-              "comfort": 360,
-              "luxury": 400
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4440,
-              "comfort": 4880,
-              "luxury": 5330
-            },
-            "2": {
-              "economy": 3170,
-              "comfort": 3490,
-              "luxury": 3800
-            },
-            "3": {
-              "economy": 3070,
-              "comfort": 3380,
-              "luxury": 3680
-            },
-            "4": {
-              "economy": 3010,
-              "comfort": 3310,
-              "luxury": 3610
-            },
-            "5": {
-              "economy": 2950,
-              "comfort": 3250,
-              "luxury": 3540
-            },
-            "6-7": {
-              "economy": 2850,
-              "comfort": 3140,
-              "luxury": 3420
-            },
-            "srs": {
-              "economy": 480,
-              "comfort": 530,
-              "luxury": 580
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3900,
@@ -12995,9 +10560,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 520
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4440,
+              "comfort": 4880,
+              "luxury": 5330
+            },
+            "2": {
+              "economy": 3170,
+              "comfort": 3490,
+              "luxury": 3800
+            },
+            "3": {
+              "economy": 3070,
+              "comfort": 3380,
+              "luxury": 3680
+            },
+            "4": {
+              "economy": 3010,
+              "comfort": 3310,
+              "luxury": 3610
+            },
+            "5": {
+              "economy": 2950,
+              "comfort": 3250,
+              "luxury": 3540
+            },
+            "6-7": {
+              "economy": 2850,
+              "comfort": 3140,
+              "luxury": 3420
+            },
+            "srs": {
+              "economy": 480,
+              "comfort": 530,
+              "luxury": 580
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -13016,8 +10621,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "8-day-grand-kenya-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4190,
@@ -13056,88 +10661,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3560,
-              "comfort": 3920,
-              "luxury": 4270
-            },
-            "2": {
-              "economy": 2540,
-              "comfort": 2790,
-              "luxury": 3050
-            },
-            "3": {
-              "economy": 2460,
-              "comfort": 2710,
-              "luxury": 2950
-            },
-            "4": {
-              "economy": 2420,
-              "comfort": 2660,
-              "luxury": 2900
-            },
-            "5": {
-              "economy": 2370,
-              "comfort": 2610,
-              "luxury": 2840
-            },
-            "6-7": {
-              "economy": 2290,
-              "comfort": 2520,
-              "luxury": 2750
-            },
-            "srs": {
-              "economy": 380,
-              "comfort": 420,
-              "luxury": 460
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 5240,
-              "comfort": 5760,
-              "luxury": 6290
-            },
-            "2": {
-              "economy": 3750,
-              "comfort": 4120,
-              "luxury": 4500
-            },
-            "3": {
-              "economy": 3630,
-              "comfort": 3990,
-              "luxury": 4360
-            },
-            "4": {
-              "economy": 3560,
-              "comfort": 3920,
-              "luxury": 4270
-            },
-            "5": {
-              "economy": 3480,
-              "comfort": 3830,
-              "luxury": 4180
-            },
-            "6-7": {
-              "economy": 3360,
-              "comfort": 3700,
-              "luxury": 4030
-            },
-            "srs": {
-              "economy": 570,
-              "comfort": 630,
-              "luxury": 680
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4610,
@@ -13175,9 +10700,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 590
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 5240,
+              "comfort": 5760,
+              "luxury": 6290
+            },
+            "2": {
+              "economy": 3750,
+              "comfort": 4120,
+              "luxury": 4500
+            },
+            "3": {
+              "economy": 3630,
+              "comfort": 3990,
+              "luxury": 4360
+            },
+            "4": {
+              "economy": 3560,
+              "comfort": 3920,
+              "luxury": 4270
+            },
+            "5": {
+              "economy": 3480,
+              "comfort": 3830,
+              "luxury": 4180
+            },
+            "6-7": {
+              "economy": 3360,
+              "comfort": 3700,
+              "luxury": 4030
+            },
+            "srs": {
+              "economy": 570,
+              "comfort": 630,
+              "luxury": 680
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -13196,8 +10761,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-masai-mara-diani-beach-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3710,
@@ -13236,88 +10801,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3150,
-              "comfort": 3470,
-              "luxury": 3780
-            },
-            "2": {
-              "economy": 2260,
-              "comfort": 2490,
-              "luxury": 2710
-            },
-            "3": {
-              "economy": 2180,
-              "comfort": 2400,
-              "luxury": 2620
-            },
-            "4": {
-              "economy": 2140,
-              "comfort": 2350,
-              "luxury": 2570
-            },
-            "5": {
-              "economy": 2090,
-              "comfort": 2300,
-              "luxury": 2510
-            },
-            "6-7": {
-              "economy": 2030,
-              "comfort": 2230,
-              "luxury": 2440
-            },
-            "srs": {
-              "economy": 340,
-              "comfort": 370,
-              "luxury": 410
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4630,
-              "comfort": 5090,
-              "luxury": 5560
-            },
-            "2": {
-              "economy": 3310,
-              "comfort": 3640,
-              "luxury": 3970
-            },
-            "3": {
-              "economy": 3210,
-              "comfort": 3530,
-              "luxury": 3850
-            },
-            "4": {
-              "economy": 3140,
-              "comfort": 3450,
-              "luxury": 3770
-            },
-            "5": {
-              "economy": 3080,
-              "comfort": 3390,
-              "luxury": 3700
-            },
-            "6-7": {
-              "economy": 2980,
-              "comfort": 3280,
-              "luxury": 3580
-            },
-            "srs": {
-              "economy": 500,
-              "comfort": 550,
-              "luxury": 600
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4070,
@@ -13355,9 +10840,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 530
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4630,
+              "comfort": 5090,
+              "luxury": 5560
+            },
+            "2": {
+              "economy": 3310,
+              "comfort": 3640,
+              "luxury": 3970
+            },
+            "3": {
+              "economy": 3210,
+              "comfort": 3530,
+              "luxury": 3850
+            },
+            "4": {
+              "economy": 3140,
+              "comfort": 3450,
+              "luxury": 3770
+            },
+            "5": {
+              "economy": 3080,
+              "comfort": 3390,
+              "luxury": 3700
+            },
+            "6-7": {
+              "economy": 2980,
+              "comfort": 3280,
+              "luxury": 3580
+            },
+            "srs": {
+              "economy": 500,
+              "comfort": 550,
+              "luxury": 600
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -13376,8 +10901,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-amboseli-tsavo-diani-beach-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2900,
@@ -13416,88 +10941,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2460,
-              "comfort": 2710,
-              "luxury": 2950
-            },
-            "2": {
-              "economy": 1760,
-              "comfort": 1940,
-              "luxury": 2110
-            },
-            "3": {
-              "economy": 1710,
-              "comfort": 1880,
-              "luxury": 2050
-            },
-            "4": {
-              "economy": 1680,
-              "comfort": 1850,
-              "luxury": 2020
-            },
-            "5": {
-              "economy": 1640,
-              "comfort": 1800,
-              "luxury": 1970
-            },
-            "6-7": {
-              "economy": 1590,
-              "comfort": 1750,
-              "luxury": 1910
-            },
-            "srs": {
-              "economy": 260,
-              "comfort": 290,
-              "luxury": 310
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3630,
-              "comfort": 3990,
-              "luxury": 4360
-            },
-            "2": {
-              "economy": 2600,
-              "comfort": 2860,
-              "luxury": 3120
-            },
-            "3": {
-              "economy": 2520,
-              "comfort": 2770,
-              "luxury": 3020
-            },
-            "4": {
-              "economy": 2460,
-              "comfort": 2710,
-              "luxury": 2950
-            },
-            "5": {
-              "economy": 2410,
-              "comfort": 2650,
-              "luxury": 2890
-            },
-            "6-7": {
-              "economy": 2330,
-              "comfort": 2560,
-              "luxury": 2800
-            },
-            "srs": {
-              "economy": 390,
-              "comfort": 430,
-              "luxury": 470
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3190,
@@ -13535,9 +10980,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 420
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3630,
+              "comfort": 3990,
+              "luxury": 4360
+            },
+            "2": {
+              "economy": 2600,
+              "comfort": 2860,
+              "luxury": 3120
+            },
+            "3": {
+              "economy": 2520,
+              "comfort": 2770,
+              "luxury": 3020
+            },
+            "4": {
+              "economy": 2460,
+              "comfort": 2710,
+              "luxury": 2950
+            },
+            "5": {
+              "economy": 2410,
+              "comfort": 2650,
+              "luxury": 2890
+            },
+            "6-7": {
+              "economy": 2330,
+              "comfort": 2560,
+              "luxury": 2800
+            },
+            "srs": {
+              "economy": 390,
+              "comfort": 430,
+              "luxury": 470
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -13556,8 +11041,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "10-day-masai-mara-amboseli-diani-beach-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 5160,
@@ -13596,88 +11081,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4380,
-              "comfort": 4820,
-              "luxury": 5260
-            },
-            "2": {
-              "economy": 3130,
-              "comfort": 3440,
-              "luxury": 3760
-            },
-            "3": {
-              "economy": 3030,
-              "comfort": 3330,
-              "luxury": 3640
-            },
-            "4": {
-              "economy": 2980,
-              "comfort": 3280,
-              "luxury": 3580
-            },
-            "5": {
-              "economy": 2910,
-              "comfort": 3200,
-              "luxury": 3490
-            },
-            "6-7": {
-              "economy": 2810,
-              "comfort": 3090,
-              "luxury": 3370
-            },
-            "srs": {
-              "economy": 470,
-              "comfort": 520,
-              "luxury": 560
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 6440,
-              "comfort": 7080,
-              "luxury": 7730
-            },
-            "2": {
-              "economy": 4600,
-              "comfort": 5060,
-              "luxury": 5520
-            },
-            "3": {
-              "economy": 4470,
-              "comfort": 4920,
-              "luxury": 5360
-            },
-            "4": {
-              "economy": 4370,
-              "comfort": 4810,
-              "luxury": 5240
-            },
-            "5": {
-              "economy": 4280,
-              "comfort": 4710,
-              "luxury": 5140
-            },
-            "6-7": {
-              "economy": 4140,
-              "comfort": 4550,
-              "luxury": 4970
-            },
-            "srs": {
-              "economy": 690,
-              "comfort": 760,
-              "luxury": 830
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 5670,
@@ -13715,9 +11120,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 730
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 6440,
+              "comfort": 7080,
+              "luxury": 7730
+            },
+            "2": {
+              "economy": 4600,
+              "comfort": 5060,
+              "luxury": 5520
+            },
+            "3": {
+              "economy": 4470,
+              "comfort": 4920,
+              "luxury": 5360
+            },
+            "4": {
+              "economy": 4370,
+              "comfort": 4810,
+              "luxury": 5240
+            },
+            "5": {
+              "economy": 4280,
+              "comfort": 4710,
+              "luxury": 5140
+            },
+            "6-7": {
+              "economy": 4140,
+              "comfort": 4550,
+              "luxury": 4970
+            },
+            "srs": {
+              "economy": 690,
+              "comfort": 760,
+              "luxury": 830
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -13736,8 +11181,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "12-day-kenya-safari-beach-holiday": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 6290,
@@ -13776,88 +11221,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 5340,
-              "comfort": 5870,
-              "luxury": 6410
-            },
-            "2": {
-              "economy": 3810,
-              "comfort": 4190,
-              "luxury": 4570
-            },
-            "3": {
-              "economy": 3700,
-              "comfort": 4070,
-              "luxury": 4440
-            },
-            "4": {
-              "economy": 3630,
-              "comfort": 3990,
-              "luxury": 4360
-            },
-            "5": {
-              "economy": 3550,
-              "comfort": 3910,
-              "luxury": 4260
-            },
-            "6-7": {
-              "economy": 3440,
-              "comfort": 3780,
-              "luxury": 4130
-            },
-            "srs": {
-              "economy": 580,
-              "comfort": 640,
-              "luxury": 700
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 7850,
-              "comfort": 8640,
-              "luxury": 9420
-            },
-            "2": {
-              "economy": 5610,
-              "comfort": 6170,
-              "luxury": 6730
-            },
-            "3": {
-              "economy": 5440,
-              "comfort": 5980,
-              "luxury": 6530
-            },
-            "4": {
-              "economy": 5330,
-              "comfort": 5860,
-              "luxury": 6400
-            },
-            "5": {
-              "economy": 5210,
-              "comfort": 5730,
-              "luxury": 6250
-            },
-            "6-7": {
-              "economy": 5050,
-              "comfort": 5560,
-              "luxury": 6060
-            },
-            "srs": {
-              "economy": 840,
-              "comfort": 920,
-              "luxury": 1010
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 6910,
@@ -13895,9 +11260,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 890
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 7850,
+              "comfort": 8640,
+              "luxury": 9420
+            },
+            "2": {
+              "economy": 5610,
+              "comfort": 6170,
+              "luxury": 6730
+            },
+            "3": {
+              "economy": 5440,
+              "comfort": 5980,
+              "luxury": 6530
+            },
+            "4": {
+              "economy": 5330,
+              "comfort": 5860,
+              "luxury": 6400
+            },
+            "5": {
+              "economy": 5210,
+              "comfort": 5730,
+              "luxury": 6250
+            },
+            "6-7": {
+              "economy": 5050,
+              "comfort": 5560,
+              "luxury": 6060
+            },
+            "srs": {
+              "economy": 840,
+              "comfort": 920,
+              "luxury": 1010
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -13916,8 +11321,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "3-day-samburu-fly-in-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2260,
@@ -13956,88 +11361,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1920,
-              "comfort": 2110,
-              "luxury": 2300
-            },
-            "2": {
-              "economy": 1370,
-              "comfort": 1510,
-              "luxury": 1640
-            },
-            "3": {
-              "economy": 1340,
-              "comfort": 1470,
-              "luxury": 1610
-            },
-            "4": {
-              "economy": 1300,
-              "comfort": 1430,
-              "luxury": 1560
-            },
-            "5": {
-              "economy": 1280,
-              "comfort": 1410,
-              "luxury": 1540
-            },
-            "6-7": {
-              "economy": 1240,
-              "comfort": 1360,
-              "luxury": 1490
-            },
-            "srs": {
-              "economy": 210,
-              "comfort": 230,
-              "luxury": 250
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2830,
-              "comfort": 3110,
-              "luxury": 3400
-            },
-            "2": {
-              "economy": 2020,
-              "comfort": 2220,
-              "luxury": 2420
-            },
-            "3": {
-              "economy": 1960,
-              "comfort": 2160,
-              "luxury": 2350
-            },
-            "4": {
-              "economy": 1920,
-              "comfort": 2110,
-              "luxury": 2300
-            },
-            "5": {
-              "economy": 1870,
-              "comfort": 2060,
-              "luxury": 2240
-            },
-            "6-7": {
-              "economy": 1820,
-              "comfort": 2000,
-              "luxury": 2180
-            },
-            "srs": {
-              "economy": 310,
-              "comfort": 340,
-              "luxury": 370
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2490,
@@ -14075,9 +11400,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 320
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2830,
+              "comfort": 3110,
+              "luxury": 3400
+            },
+            "2": {
+              "economy": 2020,
+              "comfort": 2220,
+              "luxury": 2420
+            },
+            "3": {
+              "economy": 1960,
+              "comfort": 2160,
+              "luxury": 2350
+            },
+            "4": {
+              "economy": 1920,
+              "comfort": 2110,
+              "luxury": 2300
+            },
+            "5": {
+              "economy": 1870,
+              "comfort": 2060,
+              "luxury": 2240
+            },
+            "6-7": {
+              "economy": 1820,
+              "comfort": 2000,
+              "luxury": 2180
+            },
+            "srs": {
+              "economy": 310,
+              "comfort": 340,
+              "luxury": 370
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -14096,8 +11461,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-masai-mara-amboseli-fly-in-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3380,
@@ -14136,88 +11501,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2880,
-              "comfort": 3170,
-              "luxury": 3460
-            },
-            "2": {
-              "economy": 2060,
-              "comfort": 2270,
-              "luxury": 2470
-            },
-            "3": {
-              "economy": 1990,
-              "comfort": 2190,
-              "luxury": 2390
-            },
-            "4": {
-              "economy": 1950,
-              "comfort": 2140,
-              "luxury": 2340
-            },
-            "5": {
-              "economy": 1920,
-              "comfort": 2110,
-              "luxury": 2300
-            },
-            "6-7": {
-              "economy": 1850,
-              "comfort": 2040,
-              "luxury": 2220
-            },
-            "srs": {
-              "economy": 320,
-              "comfort": 350,
-              "luxury": 380
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4230,
-              "comfort": 4650,
-              "luxury": 5080
-            },
-            "2": {
-              "economy": 3020,
-              "comfort": 3320,
-              "luxury": 3620
-            },
-            "3": {
-              "economy": 2940,
-              "comfort": 3230,
-              "luxury": 3530
-            },
-            "4": {
-              "economy": 2870,
-              "comfort": 3160,
-              "luxury": 3440
-            },
-            "5": {
-              "economy": 2810,
-              "comfort": 3090,
-              "luxury": 3370
-            },
-            "6-7": {
-              "economy": 2720,
-              "comfort": 2990,
-              "luxury": 3260
-            },
-            "srs": {
-              "economy": 460,
-              "comfort": 510,
-              "luxury": 550
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3720,
@@ -14255,9 +11540,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 490
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4230,
+              "comfort": 4650,
+              "luxury": 5080
+            },
+            "2": {
+              "economy": 3020,
+              "comfort": 3320,
+              "luxury": 3620
+            },
+            "3": {
+              "economy": 2940,
+              "comfort": 3230,
+              "luxury": 3530
+            },
+            "4": {
+              "economy": 2870,
+              "comfort": 3160,
+              "luxury": 3440
+            },
+            "5": {
+              "economy": 2810,
+              "comfort": 3090,
+              "luxury": 3370
+            },
+            "6-7": {
+              "economy": 2720,
+              "comfort": 2990,
+              "luxury": 3260
+            },
+            "srs": {
+              "economy": 460,
+              "comfort": 510,
+              "luxury": 550
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -14276,8 +11601,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-samburu-masai-mara-fly-in-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4830,
@@ -14316,88 +11641,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4110,
-              "comfort": 4520,
-              "luxury": 4930
-            },
-            "2": {
-              "economy": 2940,
-              "comfort": 3230,
-              "luxury": 3530
-            },
-            "3": {
-              "economy": 2850,
-              "comfort": 3140,
-              "luxury": 3420
-            },
-            "4": {
-              "economy": 2790,
-              "comfort": 3070,
-              "luxury": 3350
-            },
-            "5": {
-              "economy": 2730,
-              "comfort": 3000,
-              "luxury": 3280
-            },
-            "6-7": {
-              "economy": 2640,
-              "comfort": 2900,
-              "luxury": 3170
-            },
-            "srs": {
-              "economy": 450,
-              "comfort": 500,
-              "luxury": 540
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 6050,
-              "comfort": 6660,
-              "luxury": 7260
-            },
-            "2": {
-              "economy": 4320,
-              "comfort": 4750,
-              "luxury": 5180
-            },
-            "3": {
-              "economy": 4180,
-              "comfort": 4600,
-              "luxury": 5020
-            },
-            "4": {
-              "economy": 4100,
-              "comfort": 4510,
-              "luxury": 4920
-            },
-            "5": {
-              "economy": 4020,
-              "comfort": 4420,
-              "luxury": 4820
-            },
-            "6-7": {
-              "economy": 3890,
-              "comfort": 4280,
-              "luxury": 4670
-            },
-            "srs": {
-              "economy": 650,
-              "comfort": 720,
-              "luxury": 780
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 5320,
@@ -14435,9 +11680,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 680
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 6050,
+              "comfort": 6660,
+              "luxury": 7260
+            },
+            "2": {
+              "economy": 4320,
+              "comfort": 4750,
+              "luxury": 5180
+            },
+            "3": {
+              "economy": 4180,
+              "comfort": 4600,
+              "luxury": 5020
+            },
+            "4": {
+              "economy": 4100,
+              "comfort": 4510,
+              "luxury": 4920
+            },
+            "5": {
+              "economy": 4020,
+              "comfort": 4420,
+              "luxury": 4820
+            },
+            "6-7": {
+              "economy": 3890,
+              "comfort": 4280,
+              "luxury": 4670
+            },
+            "srs": {
+              "economy": 650,
+              "comfort": 720,
+              "luxury": 780
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Single supplement applies."
     },
@@ -14490,15 +11775,15 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": null
   },
   "3-day-tsavo-east-west-diani-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1200,
@@ -14537,88 +11822,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1060,
-              "comfort": 1170,
-              "luxury": 1270
-            },
-            "2": {
-              "economy": 730,
-              "comfort": 800,
-              "luxury": 880
-            },
-            "3": {
-              "economy": 640,
-              "comfort": 700,
-              "luxury": 770
-            },
-            "4": {
-              "economy": 590,
-              "comfort": 650,
-              "luxury": 710
-            },
-            "5": {
-              "economy": 560,
-              "comfort": 620,
-              "luxury": 670
-            },
-            "6-7": {
-              "economy": 540,
-              "comfort": 590,
-              "luxury": 650
-            },
-            "srs": {
-              "economy": 50,
-              "comfort": 60,
-              "luxury": 60
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1660,
-              "comfort": 1830,
-              "luxury": 1990
-            },
-            "2": {
-              "economy": 1180,
-              "comfort": 1300,
-              "luxury": 1420
-            },
-            "3": {
-              "economy": 1070,
-              "comfort": 1180,
-              "luxury": 1280
-            },
-            "4": {
-              "economy": 1020,
-              "comfort": 1120,
-              "luxury": 1220
-            },
-            "5": {
-              "economy": 1000,
-              "comfort": 1100,
-              "luxury": 1200
-            },
-            "6-7": {
-              "economy": 960,
-              "comfort": 1060,
-              "luxury": 1150
-            },
-            "srs": {
-              "economy": 90,
-              "comfort": 100,
-              "luxury": 110
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1345,
@@ -14656,9 +11861,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 75
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1660,
+              "comfort": 1830,
+              "luxury": 1990
+            },
+            "2": {
+              "economy": 1180,
+              "comfort": 1300,
+              "luxury": 1420
+            },
+            "3": {
+              "economy": 1070,
+              "comfort": 1180,
+              "luxury": 1280
+            },
+            "4": {
+              "economy": 1020,
+              "comfort": 1120,
+              "luxury": 1220
+            },
+            "5": {
+              "economy": 1000,
+              "comfort": 1100,
+              "luxury": 1200
+            },
+            "6-7": {
+              "economy": 960,
+              "comfort": 1060,
+              "luxury": 1150
+            },
+            "srs": {
+              "economy": 90,
+              "comfort": 100,
+              "luxury": 110
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -14689,8 +11934,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-masai-mara-amboseli-diani-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1645,
@@ -14729,88 +11974,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1450,
-              "comfort": 1600,
-              "luxury": 1740
-            },
-            "2": {
-              "economy": 1010,
-              "comfort": 1110,
-              "luxury": 1210
-            },
-            "3": {
-              "economy": 880,
-              "comfort": 970,
-              "luxury": 1060
-            },
-            "4": {
-              "economy": 820,
-              "comfort": 900,
-              "luxury": 980
-            },
-            "5": {
-              "economy": 790,
-              "comfort": 870,
-              "luxury": 950
-            },
-            "6-7": {
-              "economy": 770,
-              "comfort": 850,
-              "luxury": 920
-            },
-            "srs": {
-              "economy": 100,
-              "comfort": 110,
-              "luxury": 120
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2230,
-              "comfort": 2450,
-              "luxury": 2680
-            },
-            "2": {
-              "economy": 1570,
-              "comfort": 1730,
-              "luxury": 1880
-            },
-            "3": {
-              "economy": 1400,
-              "comfort": 1540,
-              "luxury": 1680
-            },
-            "4": {
-              "economy": 1310,
-              "comfort": 1440,
-              "luxury": 1570
-            },
-            "5": {
-              "economy": 1250,
-              "comfort": 1380,
-              "luxury": 1500
-            },
-            "6-7": {
-              "economy": 1220,
-              "comfort": 1340,
-              "luxury": 1460
-            },
-            "srs": {
-              "economy": 160,
-              "comfort": 180,
-              "luxury": 190
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1840,
@@ -14848,9 +12013,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 150
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2230,
+              "comfort": 2450,
+              "luxury": 2680
+            },
+            "2": {
+              "economy": 1570,
+              "comfort": 1730,
+              "luxury": 1880
+            },
+            "3": {
+              "economy": 1400,
+              "comfort": 1540,
+              "luxury": 1680
+            },
+            "4": {
+              "economy": 1310,
+              "comfort": 1440,
+              "luxury": 1570
+            },
+            "5": {
+              "economy": 1250,
+              "comfort": 1380,
+              "luxury": 1500
+            },
+            "6-7": {
+              "economy": 1220,
+              "comfort": 1340,
+              "luxury": 1460
+            },
+            "srs": {
+              "economy": 160,
+              "comfort": 180,
+              "luxury": 190
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -14912,8 +12117,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-amboseli-tsavo-east-west-diani-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1565,
@@ -14952,88 +12157,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1380,
-              "comfort": 1520,
-              "luxury": 1660
-            },
-            "2": {
-              "economy": 970,
-              "comfort": 1070,
-              "luxury": 1160
-            },
-            "3": {
-              "economy": 840,
-              "comfort": 920,
-              "luxury": 1010
-            },
-            "4": {
-              "economy": 800,
-              "comfort": 880,
-              "luxury": 960
-            },
-            "5": {
-              "economy": 770,
-              "comfort": 850,
-              "luxury": 920
-            },
-            "6-7": {
-              "economy": 740,
-              "comfort": 810,
-              "luxury": 890
-            },
-            "srs": {
-              "economy": 100,
-              "comfort": 110,
-              "luxury": 120
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2070,
-              "comfort": 2280,
-              "luxury": 2480
-            },
-            "2": {
-              "economy": 1380,
-              "comfort": 1520,
-              "luxury": 1660
-            },
-            "3": {
-              "economy": 1270,
-              "comfort": 1400,
-              "luxury": 1520
-            },
-            "4": {
-              "economy": 1220,
-              "comfort": 1340,
-              "luxury": 1460
-            },
-            "5": {
-              "economy": 1150,
-              "comfort": 1260,
-              "luxury": 1380
-            },
-            "6-7": {
-              "economy": 1130,
-              "comfort": 1240,
-              "luxury": 1360
-            },
-            "srs": {
-              "economy": 150,
-              "comfort": 160,
-              "luxury": 180
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1755,
@@ -15071,9 +12196,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 150
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2070,
+              "comfort": 2280,
+              "luxury": 2480
+            },
+            "2": {
+              "economy": 1380,
+              "comfort": 1520,
+              "luxury": 1660
+            },
+            "3": {
+              "economy": 1270,
+              "comfort": 1400,
+              "luxury": 1520
+            },
+            "4": {
+              "economy": 1220,
+              "comfort": 1340,
+              "luxury": 1460
+            },
+            "5": {
+              "economy": 1150,
+              "comfort": 1260,
+              "luxury": 1380
+            },
+            "6-7": {
+              "economy": 1130,
+              "comfort": 1240,
+              "luxury": 1360
+            },
+            "srs": {
+              "economy": 150,
+              "comfort": 160,
+              "luxury": 180
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -15128,8 +12293,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "6-day-kenya-grand-safari-diani": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1960,
@@ -15168,88 +12333,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1730,
-              "comfort": 1900,
-              "luxury": 2080
-            },
-            "2": {
-              "economy": 1220,
-              "comfort": 1340,
-              "luxury": 1460
-            },
-            "3": {
-              "economy": 1070,
-              "comfort": 1180,
-              "luxury": 1280
-            },
-            "4": {
-              "economy": 1020,
-              "comfort": 1120,
-              "luxury": 1220
-            },
-            "5": {
-              "economy": 990,
-              "comfort": 1090,
-              "luxury": 1190
-            },
-            "6-7": {
-              "economy": 950,
-              "comfort": 1040,
-              "luxury": 1140
-            },
-            "srs": {
-              "economy": 120,
-              "comfort": 130,
-              "luxury": 140
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2650,
-              "comfort": 2920,
-              "luxury": 3180
-            },
-            "2": {
-              "economy": 1790,
-              "comfort": 1970,
-              "luxury": 2150
-            },
-            "3": {
-              "economy": 1610,
-              "comfort": 1770,
-              "luxury": 1930
-            },
-            "4": {
-              "economy": 1560,
-              "comfort": 1720,
-              "luxury": 1870
-            },
-            "5": {
-              "economy": 1500,
-              "comfort": 1650,
-              "luxury": 1800
-            },
-            "6-7": {
-              "economy": 1470,
-              "comfort": 1620,
-              "luxury": 1760
-            },
-            "srs": {
-              "economy": 200,
-              "comfort": 220,
-              "luxury": 240
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2200,
@@ -15287,9 +12372,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 180
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2650,
+              "comfort": 2920,
+              "luxury": 3180
+            },
+            "2": {
+              "economy": 1790,
+              "comfort": 1970,
+              "luxury": 2150
+            },
+            "3": {
+              "economy": 1610,
+              "comfort": 1770,
+              "luxury": 1930
+            },
+            "4": {
+              "economy": 1560,
+              "comfort": 1720,
+              "luxury": 1870
+            },
+            "5": {
+              "economy": 1500,
+              "comfort": 1650,
+              "luxury": 1800
+            },
+            "6-7": {
+              "economy": 1470,
+              "comfort": 1620,
+              "luxury": 1760
+            },
+            "srs": {
+              "economy": 200,
+              "comfort": 220,
+              "luxury": 240
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -15364,8 +12489,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "2-day-diani-tsavo-east-west-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1055,
@@ -15404,88 +12529,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 930,
-              "comfort": 1020,
-              "luxury": 1120
-            },
-            "2": {
-              "economy": 490,
-              "comfort": 540,
-              "luxury": 590
-            },
-            "3": {
-              "economy": 440,
-              "comfort": 480,
-              "luxury": 530
-            },
-            "4": {
-              "economy": 420,
-              "comfort": 460,
-              "luxury": 500
-            },
-            "5": {
-              "economy": 390,
-              "comfort": 430,
-              "luxury": 470
-            },
-            "6-7": {
-              "economy": 380,
-              "comfort": 420,
-              "luxury": 460
-            },
-            "srs": {
-              "economy": 40,
-              "comfort": 40,
-              "luxury": 50
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1070,
-              "comfort": 1180,
-              "luxury": 1280
-            },
-            "2": {
-              "economy": 660,
-              "comfort": 730,
-              "luxury": 790
-            },
-            "3": {
-              "economy": 590,
-              "comfort": 650,
-              "luxury": 710
-            },
-            "4": {
-              "economy": 550,
-              "comfort": 600,
-              "luxury": 660
-            },
-            "5": {
-              "economy": 530,
-              "comfort": 580,
-              "luxury": 640
-            },
-            "6-7": {
-              "economy": 510,
-              "comfort": 560,
-              "luxury": 610
-            },
-            "srs": {
-              "economy": 50,
-              "comfort": 60,
-              "luxury": 60
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1180,
@@ -15523,9 +12568,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 65
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1070,
+              "comfort": 1180,
+              "luxury": 1280
+            },
+            "2": {
+              "economy": 660,
+              "comfort": 730,
+              "luxury": 790
+            },
+            "3": {
+              "economy": 590,
+              "comfort": 650,
+              "luxury": 710
+            },
+            "4": {
+              "economy": 550,
+              "comfort": 600,
+              "luxury": 660
+            },
+            "5": {
+              "economy": 530,
+              "comfort": 580,
+              "luxury": 640
+            },
+            "6-7": {
+              "economy": 510,
+              "comfort": 560,
+              "luxury": 610
+            },
+            "srs": {
+              "economy": 50,
+              "comfort": 60,
+              "luxury": 60
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -15590,7 +12675,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -15631,7 +12716,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": {
       "economy": [
@@ -15690,15 +12775,15 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       },
       "currency": "USD",
       "note": "Per person rates in a private 4x4 Land Cruiser with dedicated driver-guide. Maximum 7 passengers per vehicle.",
-      "child_note": "Child rates apply to ages 3-11. Infants under 3 travel free."
+      "child_note": "Child rates apply to ages 3-10. Infants under 3 travel free."
     },
     "accommodations": null
   },
   "3-day-coast-to-nairobi-tsavo-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1380,
@@ -15737,88 +12822,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1190,
-              "comfort": 1310,
-              "luxury": 1430
-            },
-            "2": {
-              "economy": 780,
-              "comfort": 860,
-              "luxury": 940
-            },
-            "3": {
-              "economy": 670,
-              "comfort": 740,
-              "luxury": 800
-            },
-            "4": {
-              "economy": 620,
-              "comfort": 680,
-              "luxury": 740
-            },
-            "5": {
-              "economy": 580,
-              "comfort": 640,
-              "luxury": 700
-            },
-            "6-7": {
-              "economy": 560,
-              "comfort": 620,
-              "luxury": 670
-            },
-            "srs": {
-              "economy": 100,
-              "comfort": 110,
-              "luxury": 120
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1730,
-              "comfort": 1900,
-              "luxury": 2080
-            },
-            "2": {
-              "economy": 1140,
-              "comfort": 1250,
-              "luxury": 1370
-            },
-            "3": {
-              "economy": 980,
-              "comfort": 1080,
-              "luxury": 1180
-            },
-            "4": {
-              "economy": 900,
-              "comfort": 990,
-              "luxury": 1080
-            },
-            "5": {
-              "economy": 850,
-              "comfort": 940,
-              "luxury": 1020
-            },
-            "6-7": {
-              "economy": 810,
-              "comfort": 890,
-              "luxury": 970
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 150,
-              "luxury": 170
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1540,
@@ -15856,9 +12861,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 140
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1730,
+              "comfort": 1900,
+              "luxury": 2080
+            },
+            "2": {
+              "economy": 1140,
+              "comfort": 1250,
+              "luxury": 1370
+            },
+            "3": {
+              "economy": 980,
+              "comfort": 1080,
+              "luxury": 1180
+            },
+            "4": {
+              "economy": 900,
+              "comfort": 990,
+              "luxury": 1080
+            },
+            "5": {
+              "economy": 850,
+              "comfort": 940,
+              "luxury": 1020
+            },
+            "6-7": {
+              "economy": 810,
+              "comfort": 890,
+              "luxury": 970
+            },
+            "srs": {
+              "economy": 140,
+              "comfort": 150,
+              "luxury": 170
+            }
+          }
         }
       },
-      "child_rates": "Children 3-11 years receive 25% discount. Infants under 3 travel free.",
+      "child_rates": "Children 3-10 years receive 25% discount. Infants under 3 travel free.",
       "currency": "USD",
       "note": "Prices are in USD per person sharing. Multi-day private safari with dedicated 4x4 Land Cruiser and professional driver-guide."
     },
@@ -15889,8 +12934,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-coast-to-nairobi-tsavo-amboseli-nakuru": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2530,
@@ -15929,88 +12974,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2170,
-              "comfort": 2390,
-              "luxury": 2600
-            },
-            "2": {
-              "economy": 1430,
-              "comfort": 1570,
-              "luxury": 1720
-            },
-            "3": {
-              "economy": 1230,
-              "comfort": 1350,
-              "luxury": 1480
-            },
-            "4": {
-              "economy": 1130,
-              "comfort": 1240,
-              "luxury": 1360
-            },
-            "5": {
-              "economy": 1070,
-              "comfort": 1180,
-              "luxury": 1280
-            },
-            "6-7": {
-              "economy": 1020,
-              "comfort": 1120,
-              "luxury": 1220
-            },
-            "srs": {
-              "economy": 170,
-              "comfort": 190,
-              "luxury": 200
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3180,
-              "comfort": 3500,
-              "luxury": 3820
-            },
-            "2": {
-              "economy": 2090,
-              "comfort": 2300,
-              "luxury": 2510
-            },
-            "3": {
-              "economy": 1800,
-              "comfort": 1980,
-              "luxury": 2160
-            },
-            "4": {
-              "economy": 1650,
-              "comfort": 1820,
-              "luxury": 1980
-            },
-            "5": {
-              "economy": 1560,
-              "comfort": 1720,
-              "luxury": 1870
-            },
-            "6-7": {
-              "economy": 1490,
-              "comfort": 1640,
-              "luxury": 1790
-            },
-            "srs": {
-              "economy": 250,
-              "comfort": 280,
-              "luxury": 300
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2830,
@@ -16048,9 +13013,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 280
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3180,
+              "comfort": 3500,
+              "luxury": 3820
+            },
+            "2": {
+              "economy": 2090,
+              "comfort": 2300,
+              "luxury": 2510
+            },
+            "3": {
+              "economy": 1800,
+              "comfort": 1980,
+              "luxury": 2160
+            },
+            "4": {
+              "economy": 1650,
+              "comfort": 1820,
+              "luxury": 1980
+            },
+            "5": {
+              "economy": 1560,
+              "comfort": 1720,
+              "luxury": 1870
+            },
+            "6-7": {
+              "economy": 1490,
+              "comfort": 1640,
+              "luxury": 1790
+            },
+            "srs": {
+              "economy": 250,
+              "comfort": 280,
+              "luxury": 300
+            }
+          }
         }
       },
-      "child_rates": "Children 3-11 years receive 25% discount. Infants under 3 travel free.",
+      "child_rates": "Children 3-10 years receive 25% discount. Infants under 3 travel free.",
       "currency": "USD",
       "note": "Prices are in USD per person sharing. Multi-day private safari with dedicated 4x4 Land Cruiser and professional driver-guide."
     },
@@ -16101,8 +13106,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "6-day-coast-to-nairobi-safari-grand-circuit": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3100,
@@ -16141,88 +13146,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2660,
-              "comfort": 2930,
-              "luxury": 3190
-            },
-            "2": {
-              "economy": 1750,
-              "comfort": 1930,
-              "luxury": 2100
-            },
-            "3": {
-              "economy": 1500,
-              "comfort": 1650,
-              "luxury": 1800
-            },
-            "4": {
-              "economy": 1380,
-              "comfort": 1520,
-              "luxury": 1660
-            },
-            "5": {
-              "economy": 1310,
-              "comfort": 1440,
-              "luxury": 1570
-            },
-            "6-7": {
-              "economy": 1250,
-              "comfort": 1380,
-              "luxury": 1500
-            },
-            "srs": {
-              "economy": 210,
-              "comfort": 230,
-              "luxury": 250
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3890,
-              "comfort": 4280,
-              "luxury": 4670
-            },
-            "2": {
-              "economy": 2560,
-              "comfort": 2820,
-              "luxury": 3070
-            },
-            "3": {
-              "economy": 2200,
-              "comfort": 2420,
-              "luxury": 2640
-            },
-            "4": {
-              "economy": 2020,
-              "comfort": 2220,
-              "luxury": 2420
-            },
-            "5": {
-              "economy": 1920,
-              "comfort": 2110,
-              "luxury": 2300
-            },
-            "6-7": {
-              "economy": 1830,
-              "comfort": 2010,
-              "luxury": 2200
-            },
-            "srs": {
-              "economy": 310,
-              "comfort": 340,
-              "luxury": 370
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3470,
@@ -16260,9 +13185,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 340
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3890,
+              "comfort": 4280,
+              "luxury": 4670
+            },
+            "2": {
+              "economy": 2560,
+              "comfort": 2820,
+              "luxury": 3070
+            },
+            "3": {
+              "economy": 2200,
+              "comfort": 2420,
+              "luxury": 2640
+            },
+            "4": {
+              "economy": 2020,
+              "comfort": 2220,
+              "luxury": 2420
+            },
+            "5": {
+              "economy": 1920,
+              "comfort": 2110,
+              "luxury": 2300
+            },
+            "6-7": {
+              "economy": 1830,
+              "comfort": 2010,
+              "luxury": 2200
+            },
+            "srs": {
+              "economy": 310,
+              "comfort": 340,
+              "luxury": 370
+            }
+          }
         }
       },
-      "child_rates": "Children 3-11 years receive 25% discount. Infants under 3 travel free.",
+      "child_rates": "Children 3-10 years receive 25% discount. Infants under 3 travel free.",
       "currency": "USD",
       "note": "Prices are in USD per person sharing. Multi-day private safari with dedicated 4x4 Land Cruiser and professional driver-guide."
     },
@@ -16322,8 +13287,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-coast-to-nairobi-ultimate-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3590,
@@ -16362,88 +13327,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3080,
-              "comfort": 3390,
-              "luxury": 3700
-            },
-            "2": {
-              "economy": 2020,
-              "comfort": 2220,
-              "luxury": 2420
-            },
-            "3": {
-              "economy": 1740,
-              "comfort": 1910,
-              "luxury": 2090
-            },
-            "4": {
-              "economy": 1600,
-              "comfort": 1760,
-              "luxury": 1920
-            },
-            "5": {
-              "economy": 1520,
-              "comfort": 1670,
-              "luxury": 1820
-            },
-            "6-7": {
-              "economy": 1450,
-              "comfort": 1600,
-              "luxury": 1740
-            },
-            "srs": {
-              "economy": 250,
-              "comfort": 280,
-              "luxury": 300
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4510,
-              "comfort": 4960,
-              "luxury": 5410
-            },
-            "2": {
-              "economy": 2960,
-              "comfort": 3260,
-              "luxury": 3550
-            },
-            "3": {
-              "economy": 2550,
-              "comfort": 2800,
-              "luxury": 3060
-            },
-            "4": {
-              "economy": 2340,
-              "comfort": 2570,
-              "luxury": 2810
-            },
-            "5": {
-              "economy": 2220,
-              "comfort": 2440,
-              "luxury": 2660
-            },
-            "6-7": {
-              "economy": 2120,
-              "comfort": 2330,
-              "luxury": 2540
-            },
-            "srs": {
-              "economy": 360,
-              "comfort": 400,
-              "luxury": 430
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4010,
@@ -16481,9 +13366,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 380
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4510,
+              "comfort": 4960,
+              "luxury": 5410
+            },
+            "2": {
+              "economy": 2960,
+              "comfort": 3260,
+              "luxury": 3550
+            },
+            "3": {
+              "economy": 2550,
+              "comfort": 2800,
+              "luxury": 3060
+            },
+            "4": {
+              "economy": 2340,
+              "comfort": 2570,
+              "luxury": 2810
+            },
+            "5": {
+              "economy": 2220,
+              "comfort": 2440,
+              "luxury": 2660
+            },
+            "6-7": {
+              "economy": 2120,
+              "comfort": 2330,
+              "luxury": 2540
+            },
+            "srs": {
+              "economy": 360,
+              "comfort": 400,
+              "luxury": 430
+            }
+          }
         }
       },
-      "child_rates": "Children 3-11 years receive 25% discount. Infants under 3 travel free.",
+      "child_rates": "Children 3-10 years receive 25% discount. Infants under 3 travel free.",
       "currency": "USD",
       "note": "Prices are in USD per person sharing. Multi-day private safari with dedicated 4x4 Land Cruiser and professional driver-guide."
     },
@@ -16563,8 +13488,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "9-day-coast-to-nairobi-grand-wildlife-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4610,
@@ -16603,88 +13528,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3960,
-              "comfort": 4360,
-              "luxury": 4750
-            },
-            "2": {
-              "economy": 2600,
-              "comfort": 2860,
-              "luxury": 3120
-            },
-            "3": {
-              "economy": 2240,
-              "comfort": 2460,
-              "luxury": 2690
-            },
-            "4": {
-              "economy": 2060,
-              "comfort": 2270,
-              "luxury": 2470
-            },
-            "5": {
-              "economy": 1950,
-              "comfort": 2140,
-              "luxury": 2340
-            },
-            "6-7": {
-              "economy": 1860,
-              "comfort": 2050,
-              "luxury": 2230
-            },
-            "srs": {
-              "economy": 320,
-              "comfort": 350,
-              "luxury": 380
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 5790,
-              "comfort": 6370,
-              "luxury": 6950
-            },
-            "2": {
-              "economy": 3810,
-              "comfort": 4190,
-              "luxury": 4570
-            },
-            "3": {
-              "economy": 3280,
-              "comfort": 3610,
-              "luxury": 3940
-            },
-            "4": {
-              "economy": 3010,
-              "comfort": 3310,
-              "luxury": 3610
-            },
-            "5": {
-              "economy": 2850,
-              "comfort": 3140,
-              "luxury": 3420
-            },
-            "6-7": {
-              "economy": 2720,
-              "comfort": 2990,
-              "luxury": 3260
-            },
-            "srs": {
-              "economy": 460,
-              "comfort": 510,
-              "luxury": 550
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 5160,
@@ -16722,9 +13567,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 490
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 5790,
+              "comfort": 6370,
+              "luxury": 6950
+            },
+            "2": {
+              "economy": 3810,
+              "comfort": 4190,
+              "luxury": 4570
+            },
+            "3": {
+              "economy": 3280,
+              "comfort": 3610,
+              "luxury": 3940
+            },
+            "4": {
+              "economy": 3010,
+              "comfort": 3310,
+              "luxury": 3610
+            },
+            "5": {
+              "economy": 2850,
+              "comfort": 3140,
+              "luxury": 3420
+            },
+            "6-7": {
+              "economy": 2720,
+              "comfort": 2990,
+              "luxury": 3260
+            },
+            "srs": {
+              "economy": 460,
+              "comfort": 510,
+              "luxury": 550
+            }
+          }
         }
       },
-      "child_rates": "Children 3-11 years receive 25% discount. Infants under 3 travel free.",
+      "child_rates": "Children 3-10 years receive 25% discount. Infants under 3 travel free.",
       "currency": "USD",
       "note": "Prices are in USD per person sharing. Multi-day private safari with dedicated 4x4 Land Cruiser and professional driver-guide."
     },
@@ -16819,7 +13704,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "min_price": 85,
       "currency": "USD",
       "note": "Per person rate in a shared 4x4 Land Cruiser. Minimum 7 travellers required. Hotel pickup and drop-off included.",
-      "child_note": "Child rates (ages 3-11) available on request. Infants under 3 travel free."
+      "child_note": "Child rates (ages 3-10) available on request. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -16829,7 +13714,7 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "min_price": 120,
       "currency": "USD",
       "note": "Per person rate in a shared 4x4 Land Cruiser. Minimum 7 travellers required. Hotel pickup and drop-off included.",
-      "child_note": "Child rates (ages 3-11) available on request. Infants under 3 travel free."
+      "child_note": "Child rates (ages 3-10) available on request. Infants under 3 travel free."
     },
     "accommodations": null
   },
@@ -16839,26 +13724,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "seasonal": true,
       "seasons": [
         {
-          "name": "Shoulder Season (Dry)",
-          "months": "3 Jan – 31 Mar",
-          "rates": {
-            "economy": 640,
-            "comfort": 700
-          },
-          "srs": 40
-        },
-        {
-          "name": "Green Season (Long Rains)",
-          "months": "1 Apr – 31 May",
-          "rates": {
-            "economy": 420,
-            "comfort": 460
-          },
-          "srs": 40
-        },
-        {
-          "name": "Shoulder Season",
-          "months": "June & 1 Nov – 15 Dec",
+          "name": "Low Season",
+          "months": "6 Jan – 30 Apr",
           "rates": {
             "economy": 460,
             "comfort": 510
@@ -16866,8 +13733,17 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
           "srs": 40
         },
         {
-          "name": "Peak Season (Migration & Festive)",
-          "months": "1 Jul – 31 Oct & 16 Dec – 2 Jan",
+          "name": "High Season",
+          "months": "1 May – 30 Jun & 1 Nov – 19 Dec",
+          "rates": {
+            "economy": 640,
+            "comfort": 700
+          },
+          "srs": 40
+        },
+        {
+          "name": "Peak Season",
+          "months": "1 Jul – 31 Oct, 20 Dec – 5 Jan & Easter",
           "rates": {
             "economy": 520,
             "comfort": 570
@@ -16878,8 +13754,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "duration": 2,
       "currency": "USD",
       "note": "Per person sharing. All rates include shared 4x4 Land Cruiser, professional guide, park fees, accommodation & meals as per itinerary. Pickup from Diani or Mombasa hotels.",
-      "departures": "Daily departures, minimum 2 persons",
-      "child_rates": "Children under 3 years: FREE | Children 3–12 years: 75% of adult rate"
+      "departures": "Subject to availability · minimum 7 travellers · departure confirmed once the final number of citizens, residents and non-residents is confirmed",
+      "child_rates": "Children under 3 years: FREE | Children 3–10 years: 75% of adult rate | Children 11+: Adult rate"
     },
     "accommodations": {
       "economy": [
@@ -16898,26 +13774,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "seasonal": true,
       "seasons": [
         {
-          "name": "Shoulder Season (Dry)",
-          "months": "3 Jan – 31 Mar",
-          "rates": {
-            "economy": 760,
-            "comfort": 840
-          },
-          "srs": 40
-        },
-        {
-          "name": "Green Season (Long Rains)",
-          "months": "1 Apr – 31 May",
-          "rates": {
-            "economy": 620,
-            "comfort": 680
-          },
-          "srs": 40
-        },
-        {
-          "name": "Shoulder Season",
-          "months": "June & 1 Nov – 15 Dec",
+          "name": "Low Season",
+          "months": "6 Jan – 30 Apr",
           "rates": {
             "economy": 680,
             "comfort": 750
@@ -16925,8 +13783,17 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
           "srs": 40
         },
         {
-          "name": "Peak Season (Migration & Festive)",
-          "months": "1 Jul – 31 Oct & 16 Dec – 2 Jan",
+          "name": "High Season",
+          "months": "1 May – 30 Jun & 1 Nov – 19 Dec",
+          "rates": {
+            "economy": 760,
+            "comfort": 840
+          },
+          "srs": 40
+        },
+        {
+          "name": "Peak Season",
+          "months": "1 Jul – 31 Oct, 20 Dec – 5 Jan & Easter",
           "rates": {
             "economy": 760,
             "comfort": 840
@@ -16937,8 +13804,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "duration": 3,
       "currency": "USD",
       "note": "Per person sharing. All rates include shared 4x4 Land Cruiser, professional guide, park fees, accommodation & meals as per itinerary. Pickup from Diani or Mombasa hotels.",
-      "departures": "Daily departures, minimum 2 persons",
-      "child_rates": "Children under 3 years: FREE | Children 3–12 years: 75% of adult rate"
+      "departures": "Subject to availability · minimum 7 travellers · departure confirmed once the final number of citizens, residents and non-residents is confirmed",
+      "child_rates": "Children under 3 years: FREE | Children 3–10 years: 75% of adult rate | Children 11+: Adult rate"
     },
     "accommodations": {
       "economy": [
@@ -16957,15 +13824,15 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       "min_price": 60,
       "currency": "USD",
       "note": "Per person rate. Minimum 7 travellers required. Hotel pickup and drop-off included.",
-      "child_note": "Child rates (ages 3-11) available on request. Infants under 3 travel free."
+      "child_note": "Child rates (ages 3-10) available on request. Infants under 3 travel free."
     },
     "accommodations": null
   },
   "7-day-kenya-uganda-gorilla-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 6490,
@@ -17004,88 +13871,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 5710,
-              "comfort": 6280,
-              "luxury": 6850
-            },
-            "2": {
-              "economy": 3970,
-              "comfort": 4370,
-              "luxury": 4760
-            },
-            "3": {
-              "economy": 3480,
-              "comfort": 3830,
-              "luxury": 4170
-            },
-            "4": {
-              "economy": 3220,
-              "comfort": 3540,
-              "luxury": 3860
-            },
-            "5": {
-              "economy": 3060,
-              "comfort": 3370,
-              "luxury": 3670
-            },
-            "6-7": {
-              "economy": 2940,
-              "comfort": 3230,
-              "luxury": 3530
-            },
-            "srs": {
-              "economy": 100,
-              "comfort": 120,
-              "luxury": 140
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 8580,
-              "comfort": 9440,
-              "luxury": 10300
-            },
-            "2": {
-              "economy": 5970,
-              "comfort": 6570,
-              "luxury": 7160
-            },
-            "3": {
-              "economy": 5230,
-              "comfort": 5750,
-              "luxury": 6270
-            },
-            "4": {
-              "economy": 4840,
-              "comfort": 5320,
-              "luxury": 5810
-            },
-            "5": {
-              "economy": 4600,
-              "comfort": 5060,
-              "luxury": 5520
-            },
-            "6-7": {
-              "economy": 4420,
-              "comfort": 4860,
-              "luxury": 5310
-            },
-            "srs": {
-              "economy": 170,
-              "comfort": 190,
-              "luxury": 210
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 7260,
@@ -17123,9 +13910,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 180
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 8580,
+              "comfort": 9440,
+              "luxury": 10300
+            },
+            "2": {
+              "economy": 5970,
+              "comfort": 6570,
+              "luxury": 7160
+            },
+            "3": {
+              "economy": 5230,
+              "comfort": 5750,
+              "luxury": 6270
+            },
+            "4": {
+              "economy": 4840,
+              "comfort": 5320,
+              "luxury": 5810
+            },
+            "5": {
+              "economy": 4600,
+              "comfort": 5060,
+              "luxury": 5520
+            },
+            "6-7": {
+              "economy": 4420,
+              "comfort": 4860,
+              "luxury": 5310
+            },
+            "srs": {
+              "economy": 170,
+              "comfort": 190,
+              "luxury": 210
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Includes Uganda gorilla trekking permit ($700), Nairobi-Entebbe flight, all park fees, full-board accommodation, and ground transport."
     },
@@ -17147,8 +13974,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "10-day-kenya-uganda-wildlife-grand-circuit": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 9100,
@@ -17187,88 +14014,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 7990,
-              "comfort": 8790,
-              "luxury": 9590
-            },
-            "2": {
-              "economy": 5560,
-              "comfort": 6120,
-              "luxury": 6670
-            },
-            "3": {
-              "economy": 4870,
-              "comfort": 5360,
-              "luxury": 5840
-            },
-            "4": {
-              "economy": 4510,
-              "comfort": 4960,
-              "luxury": 5410
-            },
-            "5": {
-              "economy": 4290,
-              "comfort": 4720,
-              "luxury": 5150
-            },
-            "6-7": {
-              "economy": 4120,
-              "comfort": 4530,
-              "luxury": 4940
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 160,
-              "luxury": 180
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 12050,
-              "comfort": 13260,
-              "luxury": 14460
-            },
-            "2": {
-              "economy": 8380,
-              "comfort": 9220,
-              "luxury": 10060
-            },
-            "3": {
-              "economy": 7340,
-              "comfort": 8070,
-              "luxury": 8810
-            },
-            "4": {
-              "economy": 6790,
-              "comfort": 7470,
-              "luxury": 8150
-            },
-            "5": {
-              "economy": 6460,
-              "comfort": 7100,
-              "luxury": 7750
-            },
-            "6-7": {
-              "economy": 6200,
-              "comfort": 6820,
-              "luxury": 7440
-            },
-            "srs": {
-              "economy": 220,
-              "comfort": 250,
-              "luxury": 280
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 10190,
@@ -17306,9 +14053,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 230
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 12050,
+              "comfort": 13260,
+              "luxury": 14460
+            },
+            "2": {
+              "economy": 8380,
+              "comfort": 9220,
+              "luxury": 10060
+            },
+            "3": {
+              "economy": 7340,
+              "comfort": 8070,
+              "luxury": 8810
+            },
+            "4": {
+              "economy": 6790,
+              "comfort": 7470,
+              "luxury": 8150
+            },
+            "5": {
+              "economy": 6460,
+              "comfort": 7100,
+              "luxury": 7750
+            },
+            "6-7": {
+              "economy": 6200,
+              "comfort": 6820,
+              "luxury": 7440
+            },
+            "srs": {
+              "economy": 220,
+              "comfort": 250,
+              "luxury": 280
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Includes Uganda gorilla permit ($700), Nairobi-Entebbe flight, all park fees, full-board accommodation, and private 4x4 transport in both countries."
     },
@@ -17336,8 +14123,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-uganda-gorilla-express": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4810,
@@ -17376,88 +14163,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4240,
-              "comfort": 4660,
-              "luxury": 5080
-            },
-            "2": {
-              "economy": 2950,
-              "comfort": 3250,
-              "luxury": 3540
-            },
-            "3": {
-              "economy": 2580,
-              "comfort": 2840,
-              "luxury": 3100
-            },
-            "4": {
-              "economy": 2390,
-              "comfort": 2630,
-              "luxury": 2870
-            },
-            "5": {
-              "economy": 2270,
-              "comfort": 2500,
-              "luxury": 2730
-            },
-            "6-7": {
-              "economy": 2180,
-              "comfort": 2400,
-              "luxury": 2620
-            },
-            "srs": {
-              "economy": 80,
-              "comfort": 100,
-              "luxury": 110
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 6370,
-              "comfort": 7010,
-              "luxury": 7640
-            },
-            "2": {
-              "economy": 4430,
-              "comfort": 4870,
-              "luxury": 5310
-            },
-            "3": {
-              "economy": 3880,
-              "comfort": 4270,
-              "luxury": 4660
-            },
-            "4": {
-              "economy": 3590,
-              "comfort": 3950,
-              "luxury": 4310
-            },
-            "5": {
-              "economy": 3420,
-              "comfort": 3760,
-              "luxury": 4100
-            },
-            "6-7": {
-              "economy": 3280,
-              "comfort": 3610,
-              "luxury": 3940
-            },
-            "srs": {
-              "economy": 130,
-              "comfort": 150,
-              "luxury": 170
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 5390,
@@ -17495,9 +14202,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 150
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 6370,
+              "comfort": 7010,
+              "luxury": 7640
+            },
+            "2": {
+              "economy": 4430,
+              "comfort": 4870,
+              "luxury": 5310
+            },
+            "3": {
+              "economy": 3880,
+              "comfort": 4270,
+              "luxury": 4660
+            },
+            "4": {
+              "economy": 3590,
+              "comfort": 3950,
+              "luxury": 4310
+            },
+            "5": {
+              "economy": 3420,
+              "comfort": 3760,
+              "luxury": 4100
+            },
+            "6-7": {
+              "economy": 3280,
+              "comfort": 3610,
+              "luxury": 3940
+            },
+            "srs": {
+              "economy": 130,
+              "comfort": 150,
+              "luxury": 170
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Includes Uganda gorilla permit ($700), Nairobi-Entebbe flight, all park fees, full-board accommodation, and private ground transport."
     },
@@ -17519,8 +14266,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "14-day-ultimate-east-africa-explorer-kenya-uganda": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 13120,
@@ -17559,88 +14306,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 11530,
-              "comfort": 12680,
-              "luxury": 13830
-            },
-            "2": {
-              "economy": 8020,
-              "comfort": 8820,
-              "luxury": 9620
-            },
-            "3": {
-              "economy": 7030,
-              "comfort": 7730,
-              "luxury": 8430
-            },
-            "4": {
-              "economy": 6510,
-              "comfort": 7160,
-              "luxury": 7810
-            },
-            "5": {
-              "economy": 6190,
-              "comfort": 6810,
-              "luxury": 7420
-            },
-            "6-7": {
-              "economy": 5950,
-              "comfort": 6550,
-              "luxury": 7140
-            },
-            "srs": {
-              "economy": 200,
-              "comfort": 230,
-              "luxury": 260
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 17370,
-              "comfort": 19110,
-              "luxury": 20840
-            },
-            "2": {
-              "economy": 12080,
-              "comfort": 13290,
-              "luxury": 14500
-            },
-            "3": {
-              "economy": 10590,
-              "comfort": 11650,
-              "luxury": 12700
-            },
-            "4": {
-              "economy": 9800,
-              "comfort": 10780,
-              "luxury": 11760
-            },
-            "5": {
-              "economy": 9320,
-              "comfort": 10250,
-              "luxury": 11180
-            },
-            "6-7": {
-              "economy": 8950,
-              "comfort": 9850,
-              "luxury": 10740
-            },
-            "srs": {
-              "economy": 310,
-              "comfort": 340,
-              "luxury": 380
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 14690,
@@ -17678,9 +14345,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 320
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 17370,
+              "comfort": 19110,
+              "luxury": 20840
+            },
+            "2": {
+              "economy": 12080,
+              "comfort": 13290,
+              "luxury": 14500
+            },
+            "3": {
+              "economy": 10590,
+              "comfort": 11650,
+              "luxury": 12700
+            },
+            "4": {
+              "economy": 9800,
+              "comfort": 10780,
+              "luxury": 11760
+            },
+            "5": {
+              "economy": 9320,
+              "comfort": 10250,
+              "luxury": 11180
+            },
+            "6-7": {
+              "economy": 8950,
+              "comfort": 9850,
+              "luxury": 10740
+            },
+            "srs": {
+              "economy": 310,
+              "comfort": 340,
+              "luxury": 380
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Includes Uganda gorilla permit ($700), chimpanzee tracking permit, Nairobi-Entebbe flight, all park fees, full-board accommodation, and private 4x4 transport."
     },
@@ -17711,8 +14418,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-kenya-rwanda-gorilla-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 7700,
@@ -17751,88 +14458,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 6780,
-              "comfort": 7460,
-              "luxury": 8130
-            },
-            "2": {
-              "economy": 4710,
-              "comfort": 5180,
-              "luxury": 5650
-            },
-            "3": {
-              "economy": 4130,
-              "comfort": 4540,
-              "luxury": 4950
-            },
-            "4": {
-              "economy": 3820,
-              "comfort": 4200,
-              "luxury": 4580
-            },
-            "5": {
-              "economy": 3630,
-              "comfort": 3990,
-              "luxury": 4350
-            },
-            "6-7": {
-              "economy": 3490,
-              "comfort": 3840,
-              "luxury": 4190
-            },
-            "srs": {
-              "economy": 120,
-              "comfort": 140,
-              "luxury": 160
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 10200,
-              "comfort": 11220,
-              "luxury": 12240
-            },
-            "2": {
-              "economy": 7090,
-              "comfort": 7800,
-              "luxury": 8510
-            },
-            "3": {
-              "economy": 6210,
-              "comfort": 6830,
-              "luxury": 7450
-            },
-            "4": {
-              "economy": 5750,
-              "comfort": 6330,
-              "luxury": 6900
-            },
-            "5": {
-              "economy": 5470,
-              "comfort": 6020,
-              "luxury": 6560
-            },
-            "6-7": {
-              "economy": 5260,
-              "comfort": 5790,
-              "luxury": 6310
-            },
-            "srs": {
-              "economy": 190,
-              "comfort": 220,
-              "luxury": 250
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 8620,
@@ -17870,9 +14497,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 210
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 10200,
+              "comfort": 11220,
+              "luxury": 12240
+            },
+            "2": {
+              "economy": 7090,
+              "comfort": 7800,
+              "luxury": 8510
+            },
+            "3": {
+              "economy": 6210,
+              "comfort": 6830,
+              "luxury": 7450
+            },
+            "4": {
+              "economy": 5750,
+              "comfort": 6330,
+              "luxury": 6900
+            },
+            "5": {
+              "economy": 5470,
+              "comfort": 6020,
+              "luxury": 6560
+            },
+            "6-7": {
+              "economy": 5260,
+              "comfort": 5790,
+              "luxury": 6310
+            },
+            "srs": {
+              "economy": 190,
+              "comfort": 220,
+              "luxury": 250
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Includes Rwanda gorilla trekking permit ($1,500), golden monkey permit, Nairobi-Kigali flight, all park fees, full-board accommodation, and ground transport."
     },
@@ -17894,8 +14561,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "9-day-kenya-rwanda-wildlife-culture": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 10640,
@@ -17934,88 +14601,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 9360,
-              "comfort": 10300,
-              "luxury": 11230
-            },
-            "2": {
-              "economy": 6510,
-              "comfort": 7160,
-              "luxury": 7810
-            },
-            "3": {
-              "economy": 5700,
-              "comfort": 6270,
-              "luxury": 6840
-            },
-            "4": {
-              "economy": 5280,
-              "comfort": 5810,
-              "luxury": 6330
-            },
-            "5": {
-              "economy": 5020,
-              "comfort": 5520,
-              "luxury": 6020
-            },
-            "6-7": {
-              "economy": 4830,
-              "comfort": 5310,
-              "luxury": 5790
-            },
-            "srs": {
-              "economy": 160,
-              "comfort": 180,
-              "luxury": 200
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 14100,
-              "comfort": 15510,
-              "luxury": 16920
-            },
-            "2": {
-              "economy": 9810,
-              "comfort": 10790,
-              "luxury": 11770
-            },
-            "3": {
-              "economy": 8590,
-              "comfort": 9450,
-              "luxury": 10310
-            },
-            "4": {
-              "economy": 7950,
-              "comfort": 8750,
-              "luxury": 9540
-            },
-            "5": {
-              "economy": 7560,
-              "comfort": 8320,
-              "luxury": 9070
-            },
-            "6-7": {
-              "economy": 7270,
-              "comfort": 8000,
-              "luxury": 8720
-            },
-            "srs": {
-              "economy": 260,
-              "comfort": 290,
-              "luxury": 320
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 11910,
@@ -18053,9 +14640,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 270
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 14100,
+              "comfort": 15510,
+              "luxury": 16920
+            },
+            "2": {
+              "economy": 9810,
+              "comfort": 10790,
+              "luxury": 11770
+            },
+            "3": {
+              "economy": 8590,
+              "comfort": 9450,
+              "luxury": 10310
+            },
+            "4": {
+              "economy": 7950,
+              "comfort": 8750,
+              "luxury": 9540
+            },
+            "5": {
+              "economy": 7560,
+              "comfort": 8320,
+              "luxury": 9070
+            },
+            "6-7": {
+              "economy": 7270,
+              "comfort": 8000,
+              "luxury": 8720
+            },
+            "srs": {
+              "economy": 260,
+              "comfort": 290,
+              "luxury": 320
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Includes Rwanda gorilla permit ($1,500), Nairobi-Kigali flight, Akagera park fees, Kigali city tour, full-board accommodation, and private 4x4 transport."
     },
@@ -18083,8 +14710,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-rwanda-gorilla-golden-monkey": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 6210,
@@ -18123,88 +14750,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 5460,
-              "comfort": 6010,
-              "luxury": 6550
-            },
-            "2": {
-              "economy": 3800,
-              "comfort": 4180,
-              "luxury": 4560
-            },
-            "3": {
-              "economy": 3330,
-              "comfort": 3660,
-              "luxury": 3990
-            },
-            "4": {
-              "economy": 3080,
-              "comfort": 3390,
-              "luxury": 3700
-            },
-            "5": {
-              "economy": 2930,
-              "comfort": 3220,
-              "luxury": 3510
-            },
-            "6-7": {
-              "economy": 2820,
-              "comfort": 3100,
-              "luxury": 3380
-            },
-            "srs": {
-              "economy": 90,
-              "comfort": 110,
-              "luxury": 130
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 8220,
-              "comfort": 9040,
-              "luxury": 9860
-            },
-            "2": {
-              "economy": 5720,
-              "comfort": 6290,
-              "luxury": 6860
-            },
-            "3": {
-              "economy": 5010,
-              "comfort": 5510,
-              "luxury": 6010
-            },
-            "4": {
-              "economy": 4640,
-              "comfort": 5100,
-              "luxury": 5560
-            },
-            "5": {
-              "economy": 4410,
-              "comfort": 4850,
-              "luxury": 5290
-            },
-            "6-7": {
-              "economy": 4240,
-              "comfort": 4660,
-              "luxury": 5080
-            },
-            "srs": {
-              "economy": 150,
-              "comfort": 180,
-              "luxury": 210
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 6950,
@@ -18242,9 +14789,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 180
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 8220,
+              "comfort": 9040,
+              "luxury": 9860
+            },
+            "2": {
+              "economy": 5720,
+              "comfort": 6290,
+              "luxury": 6860
+            },
+            "3": {
+              "economy": 5010,
+              "comfort": 5510,
+              "luxury": 6010
+            },
+            "4": {
+              "economy": 4640,
+              "comfort": 5100,
+              "luxury": 5560
+            },
+            "5": {
+              "economy": 4410,
+              "comfort": 4850,
+              "luxury": 5290
+            },
+            "6-7": {
+              "economy": 4240,
+              "comfort": 4660,
+              "luxury": 5080
+            },
+            "srs": {
+              "economy": 150,
+              "comfort": 180,
+              "luxury": 210
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Includes Rwanda gorilla trekking permit ($1,500), golden monkey permit ($100), Nairobi-Kigali flight, all park fees, full-board accommodation, and ground transport."
     },
@@ -18263,8 +14850,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "12-day-grand-kenya-rwanda-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 14430,
@@ -18303,88 +14890,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 12680,
-              "comfort": 13950,
-              "luxury": 15220
-            },
-            "2": {
-              "economy": 8820,
-              "comfort": 9700,
-              "luxury": 10580
-            },
-            "3": {
-              "economy": 7730,
-              "comfort": 8500,
-              "luxury": 9270
-            },
-            "4": {
-              "economy": 7160,
-              "comfort": 7880,
-              "luxury": 8590
-            },
-            "5": {
-              "economy": 6810,
-              "comfort": 7490,
-              "luxury": 8170
-            },
-            "6-7": {
-              "economy": 6540,
-              "comfort": 7190,
-              "luxury": 7850
-            },
-            "srs": {
-              "economy": 220,
-              "comfort": 250,
-              "luxury": 280
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 19110,
-              "comfort": 21020,
-              "luxury": 22930
-            },
-            "2": {
-              "economy": 13290,
-              "comfort": 14620,
-              "luxury": 15950
-            },
-            "3": {
-              "economy": 11640,
-              "comfort": 12800,
-              "luxury": 13970
-            },
-            "4": {
-              "economy": 10780,
-              "comfort": 11860,
-              "luxury": 12930
-            },
-            "5": {
-              "economy": 10250,
-              "comfort": 11280,
-              "luxury": 12300
-            },
-            "6-7": {
-              "economy": 9850,
-              "comfort": 10840,
-              "luxury": 11820
-            },
-            "srs": {
-              "economy": 340,
-              "comfort": 380,
-              "luxury": 420
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 16160,
@@ -18422,9 +14929,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 360
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 19110,
+              "comfort": 21020,
+              "luxury": 22930
+            },
+            "2": {
+              "economy": 13290,
+              "comfort": 14620,
+              "luxury": 15950
+            },
+            "3": {
+              "economy": 11640,
+              "comfort": 12800,
+              "luxury": 13970
+            },
+            "4": {
+              "economy": 10780,
+              "comfort": 11860,
+              "luxury": 12930
+            },
+            "5": {
+              "economy": 10250,
+              "comfort": 11280,
+              "luxury": 12300
+            },
+            "6-7": {
+              "economy": 9850,
+              "comfort": 10840,
+              "luxury": 11820
+            },
+            "srs": {
+              "economy": 340,
+              "comfort": 380,
+              "luxury": 420
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Includes Rwanda gorilla permit ($1,500), chimpanzee tracking permit, Nairobi-Kigali flight, all park fees, full-board accommodation, and private 4x4 transport in both countries."
     },
@@ -18455,8 +15002,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "9-day-kenya-tanzania-safari-highlights": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3740,
@@ -18490,78 +15037,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3190,
-              "comfort": 4180,
-              "luxury": 6050
-            },
-            "2": {
-              "economy": 2200,
-              "comfort": 2860,
-              "luxury": 4180
-            },
-            "3": {
-              "economy": 1980,
-              "comfort": 2640,
-              "luxury": 3850
-            },
-            "4": {
-              "economy": 1870,
-              "comfort": 2530,
-              "luxury": 3630
-            },
-            "5": {
-              "economy": 1760,
-              "comfort": 2420,
-              "luxury": 3410
-            },
-            "6": {
-              "economy": 1650,
-              "comfort": 2310,
-              "luxury": 3300
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4290,
-              "comfort": 5720,
-              "luxury": 8250
-            },
-            "2": {
-              "economy": 2920,
-              "comfort": 3960,
-              "luxury": 5720
-            },
-            "3": {
-              "economy": 2640,
-              "comfort": 3520,
-              "luxury": 5170
-            },
-            "4": {
-              "economy": 2530,
-              "comfort": 3300,
-              "luxury": 4840
-            },
-            "5": {
-              "economy": 2420,
-              "comfort": 3190,
-              "luxury": 4620
-            },
-            "6": {
-              "economy": 2310,
-              "comfort": 3080,
-              "luxury": 4400
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4055,
@@ -18594,9 +15071,44 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 4195
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4290,
+              "comfort": 5720,
+              "luxury": 8250
+            },
+            "2": {
+              "economy": 2920,
+              "comfort": 3960,
+              "luxury": 5720
+            },
+            "3": {
+              "economy": 2640,
+              "comfort": 3520,
+              "luxury": 5170
+            },
+            "4": {
+              "economy": 2530,
+              "comfort": 3300,
+              "luxury": 4840
+            },
+            "5": {
+              "economy": 2420,
+              "comfort": 3190,
+              "luxury": 4620
+            },
+            "6": {
+              "economy": 2310,
+              "comfort": 3080,
+              "luxury": 4400
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Tanzania park fees included. Ngorongoro crater fee included. Cross-border transfer included"
     },
@@ -18615,8 +15127,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "8-day-kenya-tanzania-migration-special": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3520,
@@ -18650,78 +15162,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2970,
-              "comfort": 3960,
-              "luxury": 5720
-            },
-            "2": {
-              "economy": 2090,
-              "comfort": 2750,
-              "luxury": 3960
-            },
-            "3": {
-              "economy": 1870,
-              "comfort": 2530,
-              "luxury": 3630
-            },
-            "4": {
-              "economy": 1760,
-              "comfort": 2420,
-              "luxury": 3410
-            },
-            "5": {
-              "economy": 1650,
-              "comfort": 2310,
-              "luxury": 3190
-            },
-            "6": {
-              "economy": 1540,
-              "comfort": 2200,
-              "luxury": 3080
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4070,
-              "comfort": 5500,
-              "luxury": 7920
-            },
-            "2": {
-              "economy": 2750,
-              "comfort": 3740,
-              "luxury": 5500
-            },
-            "3": {
-              "economy": 2530,
-              "comfort": 3410,
-              "luxury": 4950
-            },
-            "4": {
-              "economy": 2420,
-              "comfort": 3190,
-              "luxury": 4620
-            },
-            "5": {
-              "economy": 2310,
-              "comfort": 3080,
-              "luxury": 4400
-            },
-            "6": {
-              "economy": 2200,
-              "comfort": 2920,
-              "luxury": 4180
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3775,
@@ -18754,9 +15196,44 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 3915
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4070,
+              "comfort": 5500,
+              "luxury": 7920
+            },
+            "2": {
+              "economy": 2750,
+              "comfort": 3740,
+              "luxury": 5500
+            },
+            "3": {
+              "economy": 2530,
+              "comfort": 3410,
+              "luxury": 4950
+            },
+            "4": {
+              "economy": 2420,
+              "comfort": 3190,
+              "luxury": 4620
+            },
+            "5": {
+              "economy": 2310,
+              "comfort": 3080,
+              "luxury": 4400
+            },
+            "6": {
+              "economy": 2200,
+              "comfort": 2920,
+              "luxury": 4180
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Tanzania park fees included. Migration viewing guaranteed Jul-Oct. Mara-Serengeti border transfer included"
     },
@@ -18775,8 +15252,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "10-day-kenya-tanzania-family-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3960,
@@ -18810,78 +15287,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3410,
-              "comfort": 4510,
-              "luxury": 6490
-            },
-            "2": {
-              "economy": 2310,
-              "comfort": 3080,
-              "luxury": 4510
-            },
-            "3": {
-              "economy": 2090,
-              "comfort": 2750,
-              "luxury": 4070
-            },
-            "4": {
-              "economy": 1980,
-              "comfort": 2640,
-              "luxury": 3850
-            },
-            "5": {
-              "economy": 1870,
-              "comfort": 2530,
-              "luxury": 3630
-            },
-            "6": {
-              "economy": 1760,
-              "comfort": 2420,
-              "luxury": 3410
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4620,
-              "comfort": 6160,
-              "luxury": 8910
-            },
-            "2": {
-              "economy": 3190,
-              "comfort": 4180,
-              "luxury": 6160
-            },
-            "3": {
-              "economy": 2860,
-              "comfort": 3850,
-              "luxury": 5610
-            },
-            "4": {
-              "economy": 2640,
-              "comfort": 3520,
-              "luxury": 5170
-            },
-            "5": {
-              "economy": 2530,
-              "comfort": 3300,
-              "luxury": 4950
-            },
-            "6": {
-              "economy": 2420,
-              "comfort": 3190,
-              "luxury": 4730
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4330,
@@ -18914,9 +15321,44 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 4330
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4620,
+              "comfort": 6160,
+              "luxury": 8910
+            },
+            "2": {
+              "economy": 3190,
+              "comfort": 4180,
+              "luxury": 6160
+            },
+            "3": {
+              "economy": 2860,
+              "comfort": 3850,
+              "luxury": 5610
+            },
+            "4": {
+              "economy": 2640,
+              "comfort": 3520,
+              "luxury": 5170
+            },
+            "5": {
+              "economy": 2530,
+              "comfort": 3300,
+              "luxury": 4950
+            },
+            "6": {
+              "economy": 2420,
+              "comfort": 3190,
+              "luxury": 4730
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Tanzania park fees included. Ngorongoro crater fee included. Child-friendly lodges selected. Children under 5 stay free at select properties"
     },
@@ -18935,8 +15377,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "12-day-kenya-tanzania-luxury-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 5940,
@@ -18970,78 +15412,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 5060,
-              "comfort": 6600,
-              "luxury": 9900
-            },
-            "2": {
-              "economy": 3520,
-              "comfort": 4510,
-              "luxury": 6820
-            },
-            "3": {
-              "economy": 3080,
-              "comfort": 4070,
-              "luxury": 6160
-            },
-            "4": {
-              "economy": 2860,
-              "comfort": 3850,
-              "luxury": 5830
-            },
-            "5": {
-              "economy": 2750,
-              "comfort": 3630,
-              "luxury": 5500
-            },
-            "6": {
-              "economy": 2640,
-              "comfort": 3520,
-              "luxury": 5280
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 6820,
-              "comfort": 8910,
-              "luxury": 13420
-            },
-            "2": {
-              "economy": 4730,
-              "comfort": 6160,
-              "luxury": 9240
-            },
-            "3": {
-              "economy": 4180,
-              "comfort": 5610,
-              "luxury": 8360
-            },
-            "4": {
-              "economy": 3960,
-              "comfort": 5280,
-              "luxury": 7920
-            },
-            "5": {
-              "economy": 3740,
-              "comfort": 4950,
-              "luxury": 7480
-            },
-            "6": {
-              "economy": 3520,
-              "comfort": 4730,
-              "luxury": 7150
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 6430,
@@ -19074,9 +15446,44 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 6710
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 6820,
+              "comfort": 8910,
+              "luxury": 13420
+            },
+            "2": {
+              "economy": 4730,
+              "comfort": 6160,
+              "luxury": 9240
+            },
+            "3": {
+              "economy": 4180,
+              "comfort": 5610,
+              "luxury": 8360
+            },
+            "4": {
+              "economy": 3960,
+              "comfort": 5280,
+              "luxury": 7920
+            },
+            "5": {
+              "economy": 3740,
+              "comfort": 4950,
+              "luxury": 7480
+            },
+            "6": {
+              "economy": 3520,
+              "comfort": 4730,
+              "luxury": 7150
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Tanzania park fees included. Ngorongoro crater fee included. Five-star luxury lodges & tented camps. Internal flights included where applicable. Private vehicle throughout"
     },
@@ -19095,8 +15502,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "10-day-kenya-tanzania-photography-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4180,
@@ -19130,78 +15537,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3520,
-              "comfort": 4730,
-              "luxury": 6820
-            },
-            "2": {
-              "economy": 2420,
-              "comfort": 3300,
-              "luxury": 4730
-            },
-            "3": {
-              "economy": 2200,
-              "comfort": 2970,
-              "luxury": 4290
-            },
-            "4": {
-              "economy": 2090,
-              "comfort": 2750,
-              "luxury": 3960
-            },
-            "5": {
-              "economy": 1980,
-              "comfort": 2640,
-              "luxury": 3740
-            },
-            "6": {
-              "economy": 1870,
-              "comfort": 2530,
-              "luxury": 3630
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4840,
-              "comfort": 6380,
-              "luxury": 9240
-            },
-            "2": {
-              "economy": 3300,
-              "comfort": 4400,
-              "luxury": 6380
-            },
-            "3": {
-              "economy": 2970,
-              "comfort": 4070,
-              "luxury": 5830
-            },
-            "4": {
-              "economy": 2750,
-              "comfort": 3740,
-              "luxury": 5500
-            },
-            "5": {
-              "economy": 2640,
-              "comfort": 3520,
-              "luxury": 5170
-            },
-            "6": {
-              "economy": 2530,
-              "comfort": 3410,
-              "luxury": 4950
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4470,
@@ -19234,9 +15571,44 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 4610
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4840,
+              "comfort": 6380,
+              "luxury": 9240
+            },
+            "2": {
+              "economy": 3300,
+              "comfort": 4400,
+              "luxury": 6380
+            },
+            "3": {
+              "economy": 2970,
+              "comfort": 4070,
+              "luxury": 5830
+            },
+            "4": {
+              "economy": 2750,
+              "comfort": 3740,
+              "luxury": 5500
+            },
+            "5": {
+              "economy": 2640,
+              "comfort": 3520,
+              "luxury": 5170
+            },
+            "6": {
+              "economy": 2530,
+              "comfort": 3410,
+              "luxury": 4950
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Tanzania park fees included. Ngorongoro crater fee included. Photography-optimized vehicles with dust covers. Extended game drives for golden hour shooting"
     },
@@ -19255,8 +15627,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "9-day-kenya-tanzania-honeymoon-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3850,
@@ -19290,78 +15662,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3300,
-              "comfort": 4290,
-              "luxury": 6380
-            },
-            "2": {
-              "economy": 2310,
-              "comfort": 2970,
-              "luxury": 4400
-            },
-            "3": {
-              "economy": 2090,
-              "comfort": 2750,
-              "luxury": 3960
-            },
-            "4": {
-              "economy": 1980,
-              "comfort": 2530,
-              "luxury": 3740
-            },
-            "5": {
-              "economy": 1870,
-              "comfort": 2420,
-              "luxury": 3520
-            },
-            "6": {
-              "economy": 1760,
-              "comfort": 2310,
-              "luxury": 3410
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4400,
-              "comfort": 5830,
-              "luxury": 8580
-            },
-            "2": {
-              "economy": 3080,
-              "comfort": 4070,
-              "luxury": 5940
-            },
-            "3": {
-              "economy": 2750,
-              "comfort": 3630,
-              "luxury": 5390
-            },
-            "4": {
-              "economy": 2640,
-              "comfort": 3410,
-              "luxury": 5060
-            },
-            "5": {
-              "economy": 2530,
-              "comfort": 3300,
-              "luxury": 4840
-            },
-            "6": {
-              "economy": 2420,
-              "comfort": 3190,
-              "luxury": 4620
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4195,
@@ -19394,9 +15696,44 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 4330
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4400,
+              "comfort": 5830,
+              "luxury": 8580
+            },
+            "2": {
+              "economy": 3080,
+              "comfort": 4070,
+              "luxury": 5940
+            },
+            "3": {
+              "economy": 2750,
+              "comfort": 3630,
+              "luxury": 5390
+            },
+            "4": {
+              "economy": 2640,
+              "comfort": 3410,
+              "luxury": 5060
+            },
+            "5": {
+              "economy": 2530,
+              "comfort": 3300,
+              "luxury": 4840
+            },
+            "6": {
+              "economy": 2420,
+              "comfort": 3190,
+              "luxury": 4620
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Tanzania park fees included. Ngorongoro crater fee included. Romantic lodge upgrades included. Complimentary bush dinner for couples"
     },
@@ -19415,8 +15752,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-kenya-tanzania-budget-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2640,
@@ -19450,78 +15787,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2200,
-              "comfort": 2970,
-              "luxury": 4290
-            },
-            "2": {
-              "economy": 1540,
-              "comfort": 2090,
-              "luxury": 2970
-            },
-            "3": {
-              "economy": 1430,
-              "comfort": 1870,
-              "luxury": 2750
-            },
-            "4": {
-              "economy": 1320,
-              "comfort": 1760,
-              "luxury": 2530
-            },
-            "5": {
-              "economy": 1210,
-              "comfort": 1650,
-              "luxury": 2420
-            },
-            "6": {
-              "economy": 1100,
-              "comfort": 1540,
-              "luxury": 2310
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3080,
-              "comfort": 4070,
-              "luxury": 5940
-            },
-            "2": {
-              "economy": 2090,
-              "comfort": 2860,
-              "luxury": 4070
-            },
-            "3": {
-              "economy": 1870,
-              "comfort": 2530,
-              "luxury": 3630
-            },
-            "4": {
-              "economy": 1760,
-              "comfort": 2420,
-              "luxury": 3410
-            },
-            "5": {
-              "economy": 1650,
-              "comfort": 2310,
-              "luxury": 3300
-            },
-            "6": {
-              "economy": 1540,
-              "comfort": 2200,
-              "luxury": 3080
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2795,
@@ -19554,9 +15821,44 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 2935
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3080,
+              "comfort": 4070,
+              "luxury": 5940
+            },
+            "2": {
+              "economy": 2090,
+              "comfort": 2860,
+              "luxury": 4070
+            },
+            "3": {
+              "economy": 1870,
+              "comfort": 2530,
+              "luxury": 3630
+            },
+            "4": {
+              "economy": 1760,
+              "comfort": 2420,
+              "luxury": 3410
+            },
+            "5": {
+              "economy": 1650,
+              "comfort": 2310,
+              "luxury": 3300
+            },
+            "6": {
+              "economy": 1540,
+              "comfort": 2200,
+              "luxury": 3080
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Tanzania park fees included. Budget-friendly accommodations with great value. Shared vehicle option available for further savings"
     },
@@ -19575,8 +15877,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "15-day-kenya-tanzania-zanzibar-grand-tour": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 6380,
@@ -19610,78 +15912,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 5500,
-              "comfort": 7260,
-              "luxury": 10560
-            },
-            "2": {
-              "economy": 3740,
-              "comfort": 4950,
-              "luxury": 7260
-            },
-            "3": {
-              "economy": 3410,
-              "comfort": 4510,
-              "luxury": 6600
-            },
-            "4": {
-              "economy": 3190,
-              "comfort": 4290,
-              "luxury": 6270
-            },
-            "5": {
-              "economy": 2970,
-              "comfort": 4070,
-              "luxury": 5940
-            },
-            "6": {
-              "economy": 2860,
-              "comfort": 3850,
-              "luxury": 5610
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 7370,
-              "comfort": 9790,
-              "luxury": 14410
-            },
-            "2": {
-              "economy": 5060,
-              "comfort": 6820,
-              "luxury": 9900
-            },
-            "3": {
-              "economy": 4510,
-              "comfort": 6160,
-              "luxury": 8910
-            },
-            "4": {
-              "economy": 4290,
-              "comfort": 5720,
-              "luxury": 8360
-            },
-            "5": {
-              "economy": 4070,
-              "comfort": 5500,
-              "luxury": 7920
-            },
-            "6": {
-              "economy": 3850,
-              "comfort": 5170,
-              "luxury": 7590
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 6990,
@@ -19714,9 +15946,44 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 7125
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 7370,
+              "comfort": 9790,
+              "luxury": 14410
+            },
+            "2": {
+              "economy": 5060,
+              "comfort": 6820,
+              "luxury": 9900
+            },
+            "3": {
+              "economy": 4510,
+              "comfort": 6160,
+              "luxury": 8910
+            },
+            "4": {
+              "economy": 4290,
+              "comfort": 5720,
+              "luxury": 8360
+            },
+            "5": {
+              "economy": 4070,
+              "comfort": 5500,
+              "luxury": 7920
+            },
+            "6": {
+              "economy": 3850,
+              "comfort": 5170,
+              "luxury": 7590
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room. Tanzania park fees included. Ngorongoro crater fee included. Zanzibar transfers & domestic flight included. 3 nights Zanzibar beach resort included. Stone Town tour included"
     },
@@ -19735,8 +16002,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-masai-mara-flight-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2100,
@@ -19775,88 +16042,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1850,
-              "comfort": 2040,
-              "luxury": 2225
-            },
-            "2": {
-              "economy": 1280,
-              "comfort": 1405,
-              "luxury": 1535
-            },
-            "3": {
-              "economy": 1130,
-              "comfort": 1240,
-              "luxury": 1355
-            },
-            "4": {
-              "economy": 1060,
-              "comfort": 1165,
-              "luxury": 1270
-            },
-            "5": {
-              "economy": 1015,
-              "comfort": 1115,
-              "luxury": 1215
-            },
-            "6-7": {
-              "economy": 990,
-              "comfort": 1085,
-              "luxury": 1185
-            },
-            "srs": {
-              "economy": 130,
-              "comfort": 145,
-              "luxury": 160
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2835,
-              "comfort": 3118,
-              "luxury": 3402
-            },
-            "2": {
-              "economy": 1957,
-              "comfort": 2152,
-              "luxury": 2348
-            },
-            "3": {
-              "economy": 1728,
-              "comfort": 1900,
-              "luxury": 2073
-            },
-            "4": {
-              "economy": 1620,
-              "comfort": 1782,
-              "luxury": 1944
-            },
-            "5": {
-              "economy": 1552,
-              "comfort": 1707,
-              "luxury": 1862
-            },
-            "6-7": {
-              "economy": 1512,
-              "comfort": 1663,
-              "luxury": 1814
-            },
-            "srs": {
-              "economy": 202,
-              "comfort": 222,
-              "luxury": 242
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2415,
@@ -19894,9 +16081,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 206
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2835,
+              "comfort": 3118,
+              "luxury": 3402
+            },
+            "2": {
+              "economy": 1957,
+              "comfort": 2152,
+              "luxury": 2348
+            },
+            "3": {
+              "economy": 1728,
+              "comfort": 1900,
+              "luxury": 2073
+            },
+            "4": {
+              "economy": 1620,
+              "comfort": 1782,
+              "luxury": 1944
+            },
+            "5": {
+              "economy": 1552,
+              "comfort": 1707,
+              "luxury": 1862
+            },
+            "6-7": {
+              "economy": 1512,
+              "comfort": 1663,
+              "luxury": 1814
+            },
+            "srs": {
+              "economy": 202,
+              "comfort": 222,
+              "luxury": 242
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 70% of adult rate | Children 12+: Full adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 70% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Rates are per person. Bush flight costs are included in all rates. Rates vary by accommodation tier selected. Single room supplement (SRS) applies per night."
     },
@@ -19935,8 +16162,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-mara-amboseli-flight-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2650,
@@ -19975,88 +16202,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2340,
-              "comfort": 2570,
-              "luxury": 2805
-            },
-            "2": {
-              "economy": 1630,
-              "comfort": 1795,
-              "luxury": 1960
-            },
-            "3": {
-              "economy": 1440,
-              "comfort": 1580,
-              "luxury": 1725
-            },
-            "4": {
-              "economy": 1350,
-              "comfort": 1485,
-              "luxury": 1620
-            },
-            "5": {
-              "economy": 1295,
-              "comfort": 1425,
-              "luxury": 1555
-            },
-            "6-7": {
-              "economy": 1255,
-              "comfort": 1380,
-              "luxury": 1505
-            },
-            "srs": {
-              "economy": 150,
-              "comfort": 165,
-              "luxury": 180
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3577,
-              "comfort": 3934,
-              "luxury": 4292
-            },
-            "2": {
-              "economy": 2497,
-              "comfort": 2746,
-              "luxury": 2996
-            },
-            "3": {
-              "economy": 2200,
-              "comfort": 2420,
-              "luxury": 2640
-            },
-            "4": {
-              "economy": 2065,
-              "comfort": 2271,
-              "luxury": 2478
-            },
-            "5": {
-              "economy": 1984,
-              "comfort": 2182,
-              "luxury": 2380
-            },
-            "6-7": {
-              "economy": 1917,
-              "comfort": 2108,
-              "luxury": 2300
-            },
-            "srs": {
-              "economy": 229,
-              "comfort": 251,
-              "luxury": 274
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3047,
@@ -20094,9 +16241,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 234
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3577,
+              "comfort": 3934,
+              "luxury": 4292
+            },
+            "2": {
+              "economy": 2497,
+              "comfort": 2746,
+              "luxury": 2996
+            },
+            "3": {
+              "economy": 2200,
+              "comfort": 2420,
+              "luxury": 2640
+            },
+            "4": {
+              "economy": 2065,
+              "comfort": 2271,
+              "luxury": 2478
+            },
+            "5": {
+              "economy": 1984,
+              "comfort": 2182,
+              "luxury": 2380
+            },
+            "6-7": {
+              "economy": 1917,
+              "comfort": 2108,
+              "luxury": 2300
+            },
+            "srs": {
+              "economy": 229,
+              "comfort": 251,
+              "luxury": 274
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 70% of adult rate | Children 12+: Full adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 70% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Rates are per person. Bush flight costs are included in all rates. Rates vary by accommodation tier selected. Single room supplement (SRS) applies per night."
     },
@@ -20135,8 +16322,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-kenya-luxury-flight-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3800,
@@ -20175,88 +16362,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3350,
-              "comfort": 3685,
-              "luxury": 4020
-            },
-            "2": {
-              "economy": 2340,
-              "comfort": 2570,
-              "luxury": 2805
-            },
-            "3": {
-              "economy": 2075,
-              "comfort": 2280,
-              "luxury": 2490
-            },
-            "4": {
-              "economy": 1940,
-              "comfort": 2135,
-              "luxury": 2330
-            },
-            "5": {
-              "economy": 1850,
-              "comfort": 2040,
-              "luxury": 2225
-            },
-            "6-7": {
-              "economy": 1810,
-              "comfort": 1990,
-              "luxury": 2170
-            },
-            "srs": {
-              "economy": 195,
-              "comfort": 215,
-              "luxury": 235
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 5130,
-              "comfort": 5643,
-              "luxury": 6156
-            },
-            "2": {
-              "economy": 3577,
-              "comfort": 3934,
-              "luxury": 4292
-            },
-            "3": {
-              "economy": 3172,
-              "comfort": 3489,
-              "luxury": 3806
-            },
-            "4": {
-              "economy": 2970,
-              "comfort": 3267,
-              "luxury": 3564
-            },
-            "5": {
-              "economy": 2835,
-              "comfort": 3118,
-              "luxury": 3402
-            },
-            "6-7": {
-              "economy": 2767,
-              "comfort": 3043,
-              "luxury": 3320
-            },
-            "srs": {
-              "economy": 297,
-              "comfort": 326,
-              "luxury": 356
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4370,
@@ -20294,9 +16401,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 302
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 5130,
+              "comfort": 5643,
+              "luxury": 6156
+            },
+            "2": {
+              "economy": 3577,
+              "comfort": 3934,
+              "luxury": 4292
+            },
+            "3": {
+              "economy": 3172,
+              "comfort": 3489,
+              "luxury": 3806
+            },
+            "4": {
+              "economy": 2970,
+              "comfort": 3267,
+              "luxury": 3564
+            },
+            "5": {
+              "economy": 2835,
+              "comfort": 3118,
+              "luxury": 3402
+            },
+            "6-7": {
+              "economy": 2767,
+              "comfort": 3043,
+              "luxury": 3320
+            },
+            "srs": {
+              "economy": 297,
+              "comfort": 326,
+              "luxury": 356
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 70% of adult rate | Children 12+: Full adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 70% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Rates are per person. Bush flight costs are included in all rates. Rates vary by accommodation tier selected. Single room supplement (SRS) applies per night."
     },
@@ -20335,8 +16482,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-lamu-beach-and-bush-flight-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2350,
@@ -20375,88 +16522,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2075,
-              "comfort": 2280,
-              "luxury": 2490
-            },
-            "2": {
-              "economy": 1455,
-              "comfort": 1600,
-              "luxury": 1745
-            },
-            "3": {
-              "economy": 1280,
-              "comfort": 1405,
-              "luxury": 1535
-            },
-            "4": {
-              "economy": 1200,
-              "comfort": 1320,
-              "luxury": 1440
-            },
-            "5": {
-              "economy": 1145,
-              "comfort": 1260,
-              "luxury": 1375
-            },
-            "6-7": {
-              "economy": 1110,
-              "comfort": 1225,
-              "luxury": 1335
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 155,
-              "luxury": 170
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3172,
-              "comfort": 3489,
-              "luxury": 3806
-            },
-            "2": {
-              "economy": 2227,
-              "comfort": 2449,
-              "luxury": 2672
-            },
-            "3": {
-              "economy": 1957,
-              "comfort": 2152,
-              "luxury": 2348
-            },
-            "4": {
-              "economy": 1836,
-              "comfort": 2019,
-              "luxury": 2203
-            },
-            "5": {
-              "economy": 1755,
-              "comfort": 1930,
-              "luxury": 2106
-            },
-            "6-7": {
-              "economy": 1701,
-              "comfort": 1871,
-              "luxury": 2041
-            },
-            "srs": {
-              "economy": 216,
-              "comfort": 237,
-              "luxury": 259
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2702,
@@ -20494,9 +16561,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 220
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3172,
+              "comfort": 3489,
+              "luxury": 3806
+            },
+            "2": {
+              "economy": 2227,
+              "comfort": 2449,
+              "luxury": 2672
+            },
+            "3": {
+              "economy": 1957,
+              "comfort": 2152,
+              "luxury": 2348
+            },
+            "4": {
+              "economy": 1836,
+              "comfort": 2019,
+              "luxury": 2203
+            },
+            "5": {
+              "economy": 1755,
+              "comfort": 1930,
+              "luxury": 2106
+            },
+            "6-7": {
+              "economy": 1701,
+              "comfort": 1871,
+              "luxury": 2041
+            },
+            "srs": {
+              "economy": 216,
+              "comfort": 237,
+              "luxury": 259
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 70% of adult rate | Children 12+: Full adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 70% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Rates are per person. Bush flight costs are included in all rates. Rates vary by accommodation tier selected. Single room supplement (SRS) applies per night."
     },
@@ -20535,8 +16642,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-laikipia-conservancy-fly-in-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2800,
@@ -20575,88 +16682,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2470,
-              "comfort": 2715,
-              "luxury": 2965
-            },
-            "2": {
-              "economy": 1720,
-              "comfort": 1890,
-              "luxury": 2065
-            },
-            "3": {
-              "economy": 1515,
-              "comfort": 1670,
-              "luxury": 1820
-            },
-            "4": {
-              "economy": 1420,
-              "comfort": 1560,
-              "luxury": 1705
-            },
-            "5": {
-              "economy": 1360,
-              "comfort": 1495,
-              "luxury": 1630
-            },
-            "6-7": {
-              "economy": 1325,
-              "comfort": 1455,
-              "luxury": 1590
-            },
-            "srs": {
-              "economy": 160,
-              "comfort": 175,
-              "luxury": 190
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3780,
-              "comfort": 4158,
-              "luxury": 4536
-            },
-            "2": {
-              "economy": 2632,
-              "comfort": 2895,
-              "luxury": 3158
-            },
-            "3": {
-              "economy": 2322,
-              "comfort": 2554,
-              "luxury": 2786
-            },
-            "4": {
-              "economy": 2173,
-              "comfort": 2390,
-              "luxury": 2607
-            },
-            "5": {
-              "economy": 2079,
-              "comfort": 2286,
-              "luxury": 2494
-            },
-            "6-7": {
-              "economy": 2025,
-              "comfort": 2227,
-              "luxury": 2430
-            },
-            "srs": {
-              "economy": 243,
-              "comfort": 267,
-              "luxury": 291
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3219,
@@ -20694,9 +16721,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 247
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3780,
+              "comfort": 4158,
+              "luxury": 4536
+            },
+            "2": {
+              "economy": 2632,
+              "comfort": 2895,
+              "luxury": 3158
+            },
+            "3": {
+              "economy": 2322,
+              "comfort": 2554,
+              "luxury": 2786
+            },
+            "4": {
+              "economy": 2173,
+              "comfort": 2390,
+              "luxury": 2607
+            },
+            "5": {
+              "economy": 2079,
+              "comfort": 2286,
+              "luxury": 2494
+            },
+            "6-7": {
+              "economy": 2025,
+              "comfort": 2227,
+              "luxury": 2430
+            },
+            "srs": {
+              "economy": 243,
+              "comfort": 267,
+              "luxury": 291
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 70% of adult rate | Children 12+: Full adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 70% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Rates are per person. Bush flight costs are included in all rates. Rates vary by accommodation tier selected. Single room supplement (SRS) applies per night."
     },
@@ -20735,8 +16802,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-masai-mara-migration-fly-in-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3100,
@@ -20775,88 +16842,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2735,
-              "comfort": 3010,
-              "luxury": 3280
-            },
-            "2": {
-              "economy": 1895,
-              "comfort": 2085,
-              "luxury": 2275
-            },
-            "3": {
-              "economy": 1675,
-              "comfort": 1845,
-              "luxury": 2010
-            },
-            "4": {
-              "economy": 1570,
-              "comfort": 1725,
-              "luxury": 1885
-            },
-            "5": {
-              "economy": 1500,
-              "comfort": 1650,
-              "luxury": 1800
-            },
-            "6-7": {
-              "economy": 1455,
-              "comfort": 1600,
-              "luxury": 1745
-            },
-            "srs": {
-              "economy": 170,
-              "comfort": 185,
-              "luxury": 200
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4185,
-              "comfort": 4603,
-              "luxury": 5022
-            },
-            "2": {
-              "economy": 2902,
-              "comfort": 3192,
-              "luxury": 3482
-            },
-            "3": {
-              "economy": 2565,
-              "comfort": 2821,
-              "luxury": 3078
-            },
-            "4": {
-              "economy": 2403,
-              "comfort": 2643,
-              "luxury": 2883
-            },
-            "5": {
-              "economy": 2295,
-              "comfort": 2524,
-              "luxury": 2754
-            },
-            "6-7": {
-              "economy": 2227,
-              "comfort": 2449,
-              "luxury": 2672
-            },
-            "srs": {
-              "economy": 256,
-              "comfort": 281,
-              "luxury": 307
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3564,
@@ -20894,9 +16881,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 261
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4185,
+              "comfort": 4603,
+              "luxury": 5022
+            },
+            "2": {
+              "economy": 2902,
+              "comfort": 3192,
+              "luxury": 3482
+            },
+            "3": {
+              "economy": 2565,
+              "comfort": 2821,
+              "luxury": 3078
+            },
+            "4": {
+              "economy": 2403,
+              "comfort": 2643,
+              "luxury": 2883
+            },
+            "5": {
+              "economy": 2295,
+              "comfort": 2524,
+              "luxury": 2754
+            },
+            "6-7": {
+              "economy": 2227,
+              "comfort": 2449,
+              "luxury": 2672
+            },
+            "srs": {
+              "economy": 256,
+              "comfort": 281,
+              "luxury": 307
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 70% of adult rate | Children 12+: Full adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 70% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Rates are per person. Bush flight costs are included in all rates. Rates vary by accommodation tier selected. Single room supplement (SRS) applies per night."
     },
@@ -20935,8 +16962,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-amboseli-tsavo-fly-in-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2750,
@@ -20975,88 +17002,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2425,
-              "comfort": 2670,
-              "luxury": 2910
-            },
-            "2": {
-              "economy": 1695,
-              "comfort": 1865,
-              "luxury": 2030
-            },
-            "3": {
-              "economy": 1490,
-              "comfort": 1640,
-              "luxury": 1790
-            },
-            "4": {
-              "economy": 1405,
-              "comfort": 1545,
-              "luxury": 1685
-            },
-            "5": {
-              "economy": 1340,
-              "comfort": 1475,
-              "luxury": 1610
-            },
-            "6-7": {
-              "economy": 1295,
-              "comfort": 1425,
-              "luxury": 1555
-            },
-            "srs": {
-              "economy": 155,
-              "comfort": 170,
-              "luxury": 185
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3712,
-              "comfort": 4083,
-              "luxury": 4454
-            },
-            "2": {
-              "economy": 2592,
-              "comfort": 2851,
-              "luxury": 3110
-            },
-            "3": {
-              "economy": 2281,
-              "comfort": 2509,
-              "luxury": 2737
-            },
-            "4": {
-              "economy": 2146,
-              "comfort": 2360,
-              "luxury": 2575
-            },
-            "5": {
-              "economy": 2052,
-              "comfort": 2257,
-              "luxury": 2462
-            },
-            "6-7": {
-              "economy": 1984,
-              "comfort": 2182,
-              "luxury": 2380
-            },
-            "srs": {
-              "economy": 236,
-              "comfort": 259,
-              "luxury": 283
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3162,
@@ -21094,9 +17041,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 241
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3712,
+              "comfort": 4083,
+              "luxury": 4454
+            },
+            "2": {
+              "economy": 2592,
+              "comfort": 2851,
+              "luxury": 3110
+            },
+            "3": {
+              "economy": 2281,
+              "comfort": 2509,
+              "luxury": 2737
+            },
+            "4": {
+              "economy": 2146,
+              "comfort": 2360,
+              "luxury": 2575
+            },
+            "5": {
+              "economy": 2052,
+              "comfort": 2257,
+              "luxury": 2462
+            },
+            "6-7": {
+              "economy": 1984,
+              "comfort": 2182,
+              "luxury": 2380
+            },
+            "srs": {
+              "economy": 236,
+              "comfort": 259,
+              "luxury": 283
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 70% of adult rate | Children 12+: Full adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 70% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Rates are per person. Bush flight costs are included in all rates. Rates vary by accommodation tier selected. Single room supplement (SRS) applies per night."
     },
@@ -21135,8 +17122,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "6-day-samburu-mara-grand-fly-in-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3500,
@@ -21175,88 +17162,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3085,
-              "comfort": 3395,
-              "luxury": 3705
-            },
-            "2": {
-              "economy": 2160,
-              "comfort": 2375,
-              "luxury": 2595
-            },
-            "3": {
-              "economy": 1905,
-              "comfort": 2095,
-              "luxury": 2285
-            },
-            "4": {
-              "economy": 1790,
-              "comfort": 1970,
-              "luxury": 2150
-            },
-            "5": {
-              "economy": 1710,
-              "comfort": 1880,
-              "luxury": 2055
-            },
-            "6-7": {
-              "economy": 1660,
-              "comfort": 1825,
-              "luxury": 1990
-            },
-            "srs": {
-              "economy": 175,
-              "comfort": 195,
-              "luxury": 210
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4725,
-              "comfort": 5197,
-              "luxury": 5670
-            },
-            "2": {
-              "economy": 3307,
-              "comfort": 3637,
-              "luxury": 3968
-            },
-            "3": {
-              "economy": 2916,
-              "comfort": 3207,
-              "luxury": 3499
-            },
-            "4": {
-              "economy": 2740,
-              "comfort": 3014,
-              "luxury": 3288
-            },
-            "5": {
-              "economy": 2619,
-              "comfort": 2880,
-              "luxury": 3142
-            },
-            "6-7": {
-              "economy": 2538,
-              "comfort": 2791,
-              "luxury": 3045
-            },
-            "srs": {
-              "economy": 270,
-              "comfort": 297,
-              "luxury": 324
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4024,
@@ -21294,9 +17201,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 274
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4725,
+              "comfort": 5197,
+              "luxury": 5670
+            },
+            "2": {
+              "economy": 3307,
+              "comfort": 3637,
+              "luxury": 3968
+            },
+            "3": {
+              "economy": 2916,
+              "comfort": 3207,
+              "luxury": 3499
+            },
+            "4": {
+              "economy": 2740,
+              "comfort": 3014,
+              "luxury": 3288
+            },
+            "5": {
+              "economy": 2619,
+              "comfort": 2880,
+              "luxury": 3142
+            },
+            "6-7": {
+              "economy": 2538,
+              "comfort": 2791,
+              "luxury": 3045
+            },
+            "srs": {
+              "economy": 270,
+              "comfort": 297,
+              "luxury": 324
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 70% of adult rate | Children 12+: Full adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 70% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Rates are per person. Bush flight costs are included in all rates. Rates vary by accommodation tier selected. Single room supplement (SRS) applies per night."
     },
@@ -21335,8 +17282,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-kenya-fly-in-family-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3750,
@@ -21375,88 +17322,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3310,
-              "comfort": 3640,
-              "luxury": 3970
-            },
-            "2": {
-              "economy": 2295,
-              "comfort": 2525,
-              "luxury": 2750
-            },
-            "3": {
-              "economy": 2030,
-              "comfort": 2230,
-              "luxury": 2435
-            },
-            "4": {
-              "economy": 1905,
-              "comfort": 2095,
-              "luxury": 2285
-            },
-            "5": {
-              "economy": 1815,
-              "comfort": 2000,
-              "luxury": 2180
-            },
-            "6-7": {
-              "economy": 1765,
-              "comfort": 1940,
-              "luxury": 2115
-            },
-            "srs": {
-              "economy": 185,
-              "comfort": 205,
-              "luxury": 220
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 5062,
-              "comfort": 5568,
-              "luxury": 6074
-            },
-            "2": {
-              "economy": 3510,
-              "comfort": 3861,
-              "luxury": 4212
-            },
-            "3": {
-              "economy": 3105,
-              "comfort": 3415,
-              "luxury": 3726
-            },
-            "4": {
-              "economy": 2916,
-              "comfort": 3207,
-              "luxury": 3499
-            },
-            "5": {
-              "economy": 2781,
-              "comfort": 3059,
-              "luxury": 3337
-            },
-            "6-7": {
-              "economy": 2700,
-              "comfort": 2970,
-              "luxury": 3240
-            },
-            "srs": {
-              "economy": 283,
-              "comfort": 311,
-              "luxury": 339
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4312,
@@ -21494,9 +17361,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 289
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 5062,
+              "comfort": 5568,
+              "luxury": 6074
+            },
+            "2": {
+              "economy": 3510,
+              "comfort": 3861,
+              "luxury": 4212
+            },
+            "3": {
+              "economy": 3105,
+              "comfort": 3415,
+              "luxury": 3726
+            },
+            "4": {
+              "economy": 2916,
+              "comfort": 3207,
+              "luxury": 3499
+            },
+            "5": {
+              "economy": 2781,
+              "comfort": 3059,
+              "luxury": 3337
+            },
+            "6-7": {
+              "economy": 2700,
+              "comfort": 2970,
+              "luxury": 3240
+            },
+            "srs": {
+              "economy": 283,
+              "comfort": 311,
+              "luxury": 339
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 70% of adult rate | Children 12+: Full adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 70% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Rates are per person. Bush flight costs are included in all rates. Rates vary by accommodation tier selected. Single room supplement (SRS) applies per night."
     },
@@ -21535,8 +17442,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "8-day-ultimate-kenya-fly-in-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4900,
@@ -21575,88 +17482,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4320,
-              "comfort": 4755,
-              "luxury": 5185
-            },
-            "2": {
-              "economy": 3000,
-              "comfort": 3300,
-              "luxury": 3600
-            },
-            "3": {
-              "economy": 2645,
-              "comfort": 2910,
-              "luxury": 3175
-            },
-            "4": {
-              "economy": 2490,
-              "comfort": 2735,
-              "luxury": 2985
-            },
-            "5": {
-              "economy": 2380,
-              "comfort": 2620,
-              "luxury": 2860
-            },
-            "6-7": {
-              "economy": 2310,
-              "comfort": 2540,
-              "luxury": 2775
-            },
-            "srs": {
-              "economy": 220,
-              "comfort": 245,
-              "luxury": 265
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 6615,
-              "comfort": 7276,
-              "luxury": 7938
-            },
-            "2": {
-              "economy": 4590,
-              "comfort": 5049,
-              "luxury": 5508
-            },
-            "3": {
-              "economy": 4050,
-              "comfort": 4455,
-              "luxury": 4860
-            },
-            "4": {
-              "economy": 3807,
-              "comfort": 4187,
-              "luxury": 4568
-            },
-            "5": {
-              "economy": 3645,
-              "comfort": 4009,
-              "luxury": 4374
-            },
-            "6-7": {
-              "economy": 3537,
-              "comfort": 3890,
-              "luxury": 4244
-            },
-            "srs": {
-              "economy": 337,
-              "comfort": 370,
-              "luxury": 404
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 5635,
@@ -21694,9 +17521,49 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "luxury": 344
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 6615,
+              "comfort": 7276,
+              "luxury": 7938
+            },
+            "2": {
+              "economy": 4590,
+              "comfort": 5049,
+              "luxury": 5508
+            },
+            "3": {
+              "economy": 4050,
+              "comfort": 4455,
+              "luxury": 4860
+            },
+            "4": {
+              "economy": 3807,
+              "comfort": 4187,
+              "luxury": 4568
+            },
+            "5": {
+              "economy": 3645,
+              "comfort": 4009,
+              "luxury": 4374
+            },
+            "6-7": {
+              "economy": 3537,
+              "comfort": 3890,
+              "luxury": 4244
+            },
+            "srs": {
+              "economy": 337,
+              "comfort": 370,
+              "luxury": 404
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 70% of adult rate | Children 12+: Full adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 70% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Rates are per person. Bush flight costs are included in all rates. Rates vary by accommodation tier selected. Single room supplement (SRS) applies per night."
     },
@@ -21735,8 +17602,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "8-day-kenya-tanzania-wildlife-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4820,
@@ -21782,102 +17649,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4380,
-              "comfort": 4820,
-              "luxury": 5300,
-              "superior_luxury": 6630
-            },
-            "2": {
-              "economy": 2740,
-              "comfort": 3010,
-              "luxury": 3320,
-              "superior_luxury": 4140
-            },
-            "3": {
-              "economy": 2580,
-              "comfort": 2830,
-              "luxury": 3120,
-              "superior_luxury": 3900
-            },
-            "4": {
-              "economy": 2490,
-              "comfort": 2740,
-              "luxury": 3020,
-              "superior_luxury": 3770
-            },
-            "5": {
-              "economy": 2440,
-              "comfort": 2680,
-              "luxury": 2950,
-              "superior_luxury": 3690
-            },
-            "6-7": {
-              "economy": 2360,
-              "comfort": 2590,
-              "luxury": 2850,
-              "superior_luxury": 3560
-            },
-            "srs": {
-              "economy": 280,
-              "comfort": 360,
-              "luxury": 440,
-              "superior_luxury": 560
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 6360,
-              "comfort": 6990,
-              "luxury": 7690,
-              "superior_luxury": 9610
-            },
-            "2": {
-              "economy": 3970,
-              "comfort": 4370,
-              "luxury": 4810,
-              "superior_luxury": 6010
-            },
-            "3": {
-              "economy": 3730,
-              "comfort": 4110,
-              "luxury": 4520,
-              "superior_luxury": 5650
-            },
-            "4": {
-              "economy": 3620,
-              "comfort": 3980,
-              "luxury": 4370,
-              "superior_luxury": 5470
-            },
-            "5": {
-              "economy": 3540,
-              "comfort": 3890,
-              "luxury": 4280,
-              "superior_luxury": 5350
-            },
-            "6-7": {
-              "economy": 3420,
-              "comfort": 3760,
-              "luxury": 4130,
-              "superior_luxury": 5170
-            },
-            "srs": {
-              "economy": 410,
-              "comfort": 520,
-              "luxury": 640,
-              "superior_luxury": 810
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 5480,
@@ -21922,9 +17695,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 700
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 6360,
+              "comfort": 6990,
+              "luxury": 7690,
+              "superior_luxury": 9610
+            },
+            "2": {
+              "economy": 3970,
+              "comfort": 4370,
+              "luxury": 4810,
+              "superior_luxury": 6010
+            },
+            "3": {
+              "economy": 3730,
+              "comfort": 4110,
+              "luxury": 4520,
+              "superior_luxury": 5650
+            },
+            "4": {
+              "economy": 3620,
+              "comfort": 3980,
+              "luxury": 4370,
+              "superior_luxury": 5470
+            },
+            "5": {
+              "economy": 3540,
+              "comfort": 3890,
+              "luxury": 4280,
+              "superior_luxury": 5350
+            },
+            "6-7": {
+              "economy": 3420,
+              "comfort": 3760,
+              "luxury": 4130,
+              "superior_luxury": 5170
+            },
+            "srs": {
+              "economy": 410,
+              "comfort": 520,
+              "luxury": 640,
+              "superior_luxury": 810
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -21958,8 +17778,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "6-day-beach-to-nairobi-grand-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2200,
@@ -22005,102 +17825,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2000,
-              "comfort": 2200,
-              "luxury": 2420,
-              "superior_luxury": 3030
-            },
-            "2": {
-              "economy": 1250,
-              "comfort": 1380,
-              "luxury": 1510,
-              "superior_luxury": 1890
-            },
-            "3": {
-              "economy": 1180,
-              "comfort": 1290,
-              "luxury": 1420,
-              "superior_luxury": 1780
-            },
-            "4": {
-              "economy": 1140,
-              "comfort": 1250,
-              "luxury": 1380,
-              "superior_luxury": 1720
-            },
-            "5": {
-              "economy": 1110,
-              "comfort": 1220,
-              "luxury": 1350,
-              "superior_luxury": 1680
-            },
-            "6-7": {
-              "economy": 1080,
-              "comfort": 1180,
-              "luxury": 1300,
-              "superior_luxury": 1630
-            },
-            "srs": {
-              "economy": 210,
-              "comfort": 270,
-              "luxury": 330,
-              "superior_luxury": 420
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2900,
-              "comfort": 3190,
-              "luxury": 3510,
-              "superior_luxury": 4390
-            },
-            "2": {
-              "economy": 1810,
-              "comfort": 1990,
-              "luxury": 2190,
-              "superior_luxury": 2740
-            },
-            "3": {
-              "economy": 1700,
-              "comfort": 1870,
-              "luxury": 2060,
-              "superior_luxury": 2580
-            },
-            "4": {
-              "economy": 1650,
-              "comfort": 1810,
-              "luxury": 2000,
-              "superior_luxury": 2490
-            },
-            "5": {
-              "economy": 1610,
-              "comfort": 1770,
-              "luxury": 1950,
-              "superior_luxury": 2440
-            },
-            "6-7": {
-              "economy": 1560,
-              "comfort": 1710,
-              "luxury": 1890,
-              "superior_luxury": 2360
-            },
-            "srs": {
-              "economy": 300,
-              "comfort": 390,
-              "luxury": 480,
-              "superior_luxury": 610
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2500,
@@ -22145,9 +17871,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 530
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2900,
+              "comfort": 3190,
+              "luxury": 3510,
+              "superior_luxury": 4390
+            },
+            "2": {
+              "economy": 1810,
+              "comfort": 1990,
+              "luxury": 2190,
+              "superior_luxury": 2740
+            },
+            "3": {
+              "economy": 1700,
+              "comfort": 1870,
+              "luxury": 2060,
+              "superior_luxury": 2580
+            },
+            "4": {
+              "economy": 1650,
+              "comfort": 1810,
+              "luxury": 2000,
+              "superior_luxury": 2490
+            },
+            "5": {
+              "economy": 1610,
+              "comfort": 1770,
+              "luxury": 1950,
+              "superior_luxury": 2440
+            },
+            "6-7": {
+              "economy": 1560,
+              "comfort": 1710,
+              "luxury": 1890,
+              "superior_luxury": 2360
+            },
+            "srs": {
+              "economy": 300,
+              "comfort": 390,
+              "luxury": 480,
+              "superior_luxury": 610
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -22188,8 +17961,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-coast-to-mara-nairobi-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2730,
@@ -22235,102 +18008,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2480,
-              "comfort": 2730,
-              "luxury": 3000,
-              "superior_luxury": 3750
-            },
-            "2": {
-              "economy": 1550,
-              "comfort": 1710,
-              "luxury": 1880,
-              "superior_luxury": 2340
-            },
-            "3": {
-              "economy": 1460,
-              "comfort": 1600,
-              "luxury": 1760,
-              "superior_luxury": 2200
-            },
-            "4": {
-              "economy": 1410,
-              "comfort": 1550,
-              "luxury": 1710,
-              "superior_luxury": 2130
-            },
-            "5": {
-              "economy": 1380,
-              "comfort": 1520,
-              "luxury": 1670,
-              "superior_luxury": 2090
-            },
-            "6-7": {
-              "economy": 1330,
-              "comfort": 1470,
-              "luxury": 1610,
-              "superior_luxury": 2020
-            },
-            "srs": {
-              "economy": 250,
-              "comfort": 320,
-              "luxury": 390,
-              "superior_luxury": 490
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3600,
-              "comfort": 3960,
-              "luxury": 4350,
-              "superior_luxury": 5440
-            },
-            "2": {
-              "economy": 2250,
-              "comfort": 2470,
-              "luxury": 2720,
-              "superior_luxury": 3400
-            },
-            "3": {
-              "economy": 2110,
-              "comfort": 2320,
-              "luxury": 2560,
-              "superior_luxury": 3200
-            },
-            "4": {
-              "economy": 2050,
-              "comfort": 2250,
-              "luxury": 2470,
-              "superior_luxury": 3090
-            },
-            "5": {
-              "economy": 2000,
-              "comfort": 2200,
-              "luxury": 2420,
-              "superior_luxury": 3030
-            },
-            "6-7": {
-              "economy": 1930,
-              "comfort": 2130,
-              "luxury": 2340,
-              "superior_luxury": 2920
-            },
-            "srs": {
-              "economy": 360,
-              "comfort": 460,
-              "luxury": 560,
-              "superior_luxury": 710
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3100,
@@ -22375,9 +18054,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 610
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3600,
+              "comfort": 3960,
+              "luxury": 4350,
+              "superior_luxury": 5440
+            },
+            "2": {
+              "economy": 2250,
+              "comfort": 2470,
+              "luxury": 2720,
+              "superior_luxury": 3400
+            },
+            "3": {
+              "economy": 2110,
+              "comfort": 2320,
+              "luxury": 2560,
+              "superior_luxury": 3200
+            },
+            "4": {
+              "economy": 2050,
+              "comfort": 2250,
+              "luxury": 2470,
+              "superior_luxury": 3090
+            },
+            "5": {
+              "economy": 2000,
+              "comfort": 2200,
+              "luxury": 2420,
+              "superior_luxury": 3030
+            },
+            "6-7": {
+              "economy": 1930,
+              "comfort": 2130,
+              "luxury": 2340,
+              "superior_luxury": 2920
+            },
+            "srs": {
+              "economy": 360,
+              "comfort": 460,
+              "luxury": 560,
+              "superior_luxury": 710
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -22418,8 +18144,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "9-day-ultimate-coast-to-nairobi-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3520,
@@ -22465,102 +18191,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3200,
-              "comfort": 3520,
-              "luxury": 3870,
-              "superior_luxury": 4840
-            },
-            "2": {
-              "economy": 2000,
-              "comfort": 2200,
-              "luxury": 2420,
-              "superior_luxury": 3030
-            },
-            "3": {
-              "economy": 1880,
-              "comfort": 2070,
-              "luxury": 2270,
-              "superior_luxury": 2840
-            },
-            "4": {
-              "economy": 1820,
-              "comfort": 2000,
-              "luxury": 2200,
-              "superior_luxury": 2750
-            },
-            "5": {
-              "economy": 1780,
-              "comfort": 1960,
-              "luxury": 2150,
-              "superior_luxury": 2690
-            },
-            "6-7": {
-              "economy": 1720,
-              "comfort": 1890,
-              "luxury": 2080,
-              "superior_luxury": 2600
-            },
-            "srs": {
-              "economy": 320,
-              "comfort": 410,
-              "luxury": 500,
-              "superior_luxury": 630
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4640,
-              "comfort": 5100,
-              "luxury": 5610,
-              "superior_luxury": 7020
-            },
-            "2": {
-              "economy": 2900,
-              "comfort": 3190,
-              "luxury": 3510,
-              "superior_luxury": 4390
-            },
-            "3": {
-              "economy": 2730,
-              "comfort": 3000,
-              "luxury": 3300,
-              "superior_luxury": 4120
-            },
-            "4": {
-              "economy": 2640,
-              "comfort": 2900,
-              "luxury": 3190,
-              "superior_luxury": 3990
-            },
-            "5": {
-              "economy": 2580,
-              "comfort": 2840,
-              "luxury": 3120,
-              "superior_luxury": 3900
-            },
-            "6-7": {
-              "economy": 2490,
-              "comfort": 2740,
-              "luxury": 3020,
-              "superior_luxury": 3770
-            },
-            "srs": {
-              "economy": 460,
-              "comfort": 590,
-              "luxury": 720,
-              "superior_luxury": 910
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4000,
@@ -22605,9 +18237,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 790
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4640,
+              "comfort": 5100,
+              "luxury": 5610,
+              "superior_luxury": 7020
+            },
+            "2": {
+              "economy": 2900,
+              "comfort": 3190,
+              "luxury": 3510,
+              "superior_luxury": 4390
+            },
+            "3": {
+              "economy": 2730,
+              "comfort": 3000,
+              "luxury": 3300,
+              "superior_luxury": 4120
+            },
+            "4": {
+              "economy": 2640,
+              "comfort": 2900,
+              "luxury": 3190,
+              "superior_luxury": 3990
+            },
+            "5": {
+              "economy": 2580,
+              "comfort": 2840,
+              "luxury": 3120,
+              "superior_luxury": 3900
+            },
+            "6-7": {
+              "economy": 2490,
+              "comfort": 2740,
+              "luxury": 3020,
+              "superior_luxury": 3770
+            },
+            "srs": {
+              "economy": 460,
+              "comfort": 590,
+              "luxury": 720,
+              "superior_luxury": 910
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -22648,8 +18327,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-masai-mara-group-safari-mombasa": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1130,
@@ -22695,102 +18374,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1020,
-              "comfort": 1130,
-              "luxury": 1240,
-              "superior_luxury": 1550
-            },
-            "2": {
-              "economy": 640,
-              "comfort": 700,
-              "luxury": 770,
-              "superior_luxury": 970
-            },
-            "3": {
-              "economy": 600,
-              "comfort": 660,
-              "luxury": 730,
-              "superior_luxury": 910
-            },
-            "4": {
-              "economy": 580,
-              "comfort": 640,
-              "luxury": 700,
-              "superior_luxury": 880
-            },
-            "5": {
-              "economy": 570,
-              "comfort": 630,
-              "luxury": 690,
-              "superior_luxury": 860
-            },
-            "6-7": {
-              "economy": 550,
-              "comfort": 610,
-              "luxury": 670,
-              "superior_luxury": 830
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 180,
-              "luxury": 220,
-              "superior_luxury": 280
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1480,
-              "comfort": 1630,
-              "luxury": 1800,
-              "superior_luxury": 2250
-            },
-            "2": {
-              "economy": 930,
-              "comfort": 1020,
-              "luxury": 1120,
-              "superior_luxury": 1400
-            },
-            "3": {
-              "economy": 870,
-              "comfort": 960,
-              "luxury": 1060,
-              "superior_luxury": 1320
-            },
-            "4": {
-              "economy": 840,
-              "comfort": 930,
-              "luxury": 1020,
-              "superior_luxury": 1280
-            },
-            "5": {
-              "economy": 830,
-              "comfort": 910,
-              "luxury": 1000,
-              "superior_luxury": 1250
-            },
-            "6-7": {
-              "economy": 800,
-              "comfort": 880,
-              "luxury": 970,
-              "superior_luxury": 1210
-            },
-            "srs": {
-              "economy": 200,
-              "comfort": 260,
-              "luxury": 320,
-              "superior_luxury": 410
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1280,
@@ -22835,9 +18420,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 350
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1480,
+              "comfort": 1630,
+              "luxury": 1800,
+              "superior_luxury": 2250
+            },
+            "2": {
+              "economy": 930,
+              "comfort": 1020,
+              "luxury": 1120,
+              "superior_luxury": 1400
+            },
+            "3": {
+              "economy": 870,
+              "comfort": 960,
+              "luxury": 1060,
+              "superior_luxury": 1320
+            },
+            "4": {
+              "economy": 840,
+              "comfort": 930,
+              "luxury": 1020,
+              "superior_luxury": 1280
+            },
+            "5": {
+              "economy": 830,
+              "comfort": 910,
+              "luxury": 1000,
+              "superior_luxury": 1250
+            },
+            "6-7": {
+              "economy": 800,
+              "comfort": 880,
+              "luxury": 970,
+              "superior_luxury": 1210
+            },
+            "srs": {
+              "economy": 200,
+              "comfort": 260,
+              "luxury": 320,
+              "superior_luxury": 410
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -22867,8 +18499,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "2-day-ngorongoro-crater-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1090,
@@ -22914,102 +18546,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 990,
-              "comfort": 1090,
-              "luxury": 1200,
-              "superior_luxury": 1500
-            },
-            "2": {
-              "economy": 620,
-              "comfort": 680,
-              "luxury": 750,
-              "superior_luxury": 940
-            },
-            "3": {
-              "economy": 580,
-              "comfort": 640,
-              "luxury": 710,
-              "superior_luxury": 880
-            },
-            "4": {
-              "economy": 560,
-              "comfort": 620,
-              "luxury": 680,
-              "superior_luxury": 850
-            },
-            "5": {
-              "economy": 550,
-              "comfort": 610,
-              "luxury": 670,
-              "superior_luxury": 830
-            },
-            "6-7": {
-              "economy": 530,
-              "comfort": 590,
-              "luxury": 650,
-              "superior_luxury": 810
-            },
-            "srs": {
-              "economy": 70,
-              "comfort": 90,
-              "luxury": 110,
-              "superior_luxury": 140
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1440,
-              "comfort": 1580,
-              "luxury": 1740,
-              "superior_luxury": 2180
-            },
-            "2": {
-              "economy": 900,
-              "comfort": 990,
-              "luxury": 1090,
-              "superior_luxury": 1360
-            },
-            "3": {
-              "economy": 850,
-              "comfort": 930,
-              "luxury": 1020,
-              "superior_luxury": 1280
-            },
-            "4": {
-              "economy": 820,
-              "comfort": 900,
-              "luxury": 990,
-              "superior_luxury": 1240
-            },
-            "5": {
-              "economy": 800,
-              "comfort": 880,
-              "luxury": 970,
-              "superior_luxury": 1210
-            },
-            "6-7": {
-              "economy": 770,
-              "comfort": 850,
-              "luxury": 940,
-              "superior_luxury": 1170
-            },
-            "srs": {
-              "economy": 100,
-              "comfort": 130,
-              "luxury": 160,
-              "superior_luxury": 200
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1240,
@@ -23054,9 +18592,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 180
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1440,
+              "comfort": 1580,
+              "luxury": 1740,
+              "superior_luxury": 2180
+            },
+            "2": {
+              "economy": 900,
+              "comfort": 990,
+              "luxury": 1090,
+              "superior_luxury": 1360
+            },
+            "3": {
+              "economy": 850,
+              "comfort": 930,
+              "luxury": 1020,
+              "superior_luxury": 1280
+            },
+            "4": {
+              "economy": 820,
+              "comfort": 900,
+              "luxury": 990,
+              "superior_luxury": 1240
+            },
+            "5": {
+              "economy": 800,
+              "comfort": 880,
+              "luxury": 970,
+              "superior_luxury": 1210
+            },
+            "6-7": {
+              "economy": 770,
+              "comfort": 850,
+              "luxury": 940,
+              "superior_luxury": 1170
+            },
+            "srs": {
+              "economy": 100,
+              "comfort": 130,
+              "luxury": 160,
+              "superior_luxury": 200
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -23086,8 +18671,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "3-day-serengeti-fly-in-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2290,
@@ -23133,102 +18718,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2080,
-              "comfort": 2290,
-              "luxury": 2520,
-              "superior_luxury": 3150
-            },
-            "2": {
-              "economy": 1300,
-              "comfort": 1430,
-              "luxury": 1570,
-              "superior_luxury": 1970
-            },
-            "3": {
-              "economy": 1220,
-              "comfort": 1340,
-              "luxury": 1480,
-              "superior_luxury": 1850
-            },
-            "4": {
-              "economy": 1180,
-              "comfort": 1300,
-              "luxury": 1430,
-              "superior_luxury": 1790
-            },
-            "5": {
-              "economy": 1160,
-              "comfort": 1270,
-              "luxury": 1400,
-              "superior_luxury": 1750
-            },
-            "6-7": {
-              "economy": 1120,
-              "comfort": 1230,
-              "luxury": 1350,
-              "superior_luxury": 1690
-            },
-            "srs": {
-              "economy": 110,
-              "comfort": 140,
-              "luxury": 170,
-              "superior_luxury": 210
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3020,
-              "comfort": 3320,
-              "luxury": 3650,
-              "superior_luxury": 4560
-            },
-            "2": {
-              "economy": 1890,
-              "comfort": 2070,
-              "luxury": 2280,
-              "superior_luxury": 2850
-            },
-            "3": {
-              "economy": 1770,
-              "comfort": 1950,
-              "luxury": 2140,
-              "superior_luxury": 2680
-            },
-            "4": {
-              "economy": 1720,
-              "comfort": 1890,
-              "luxury": 2080,
-              "superior_luxury": 2590
-            },
-            "5": {
-              "economy": 1680,
-              "comfort": 1850,
-              "luxury": 2030,
-              "superior_luxury": 2540
-            },
-            "6-7": {
-              "economy": 1620,
-              "comfort": 1780,
-              "luxury": 1960,
-              "superior_luxury": 2450
-            },
-            "srs": {
-              "economy": 150,
-              "comfort": 200,
-              "luxury": 240,
-              "superior_luxury": 300
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2600,
@@ -23273,9 +18764,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 260
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3020,
+              "comfort": 3320,
+              "luxury": 3650,
+              "superior_luxury": 4560
+            },
+            "2": {
+              "economy": 1890,
+              "comfort": 2070,
+              "luxury": 2280,
+              "superior_luxury": 2850
+            },
+            "3": {
+              "economy": 1770,
+              "comfort": 1950,
+              "luxury": 2140,
+              "superior_luxury": 2680
+            },
+            "4": {
+              "economy": 1720,
+              "comfort": 1890,
+              "luxury": 2080,
+              "superior_luxury": 2590
+            },
+            "5": {
+              "economy": 1680,
+              "comfort": 1850,
+              "luxury": 2030,
+              "superior_luxury": 2540
+            },
+            "6-7": {
+              "economy": 1620,
+              "comfort": 1780,
+              "luxury": 1960,
+              "superior_luxury": 2450
+            },
+            "srs": {
+              "economy": 150,
+              "comfort": 200,
+              "luxury": 240,
+              "superior_luxury": 300
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -23305,8 +18843,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-tarangire-serengeti-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2020,
@@ -23352,102 +18890,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1840,
-              "comfort": 2020,
-              "luxury": 2230,
-              "superior_luxury": 2780
-            },
-            "2": {
-              "economy": 1150,
-              "comfort": 1270,
-              "luxury": 1390,
-              "superior_luxury": 1740
-            },
-            "3": {
-              "economy": 1080,
-              "comfort": 1190,
-              "luxury": 1310,
-              "superior_luxury": 1640
-            },
-            "4": {
-              "economy": 1050,
-              "comfort": 1150,
-              "luxury": 1270,
-              "superior_luxury": 1580
-            },
-            "5": {
-              "economy": 1020,
-              "comfort": 1130,
-              "luxury": 1240,
-              "superior_luxury": 1550
-            },
-            "6-7": {
-              "economy": 990,
-              "comfort": 1090,
-              "luxury": 1200,
-              "superior_luxury": 1500
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 180,
-              "luxury": 220,
-              "superior_luxury": 280
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2670,
-              "comfort": 2930,
-              "luxury": 3230,
-              "superior_luxury": 4040
-            },
-            "2": {
-              "economy": 1670,
-              "comfort": 1830,
-              "luxury": 2020,
-              "superior_luxury": 2520
-            },
-            "3": {
-              "economy": 1570,
-              "comfort": 1720,
-              "luxury": 1900,
-              "superior_luxury": 2370
-            },
-            "4": {
-              "economy": 1520,
-              "comfort": 1670,
-              "luxury": 1840,
-              "superior_luxury": 2300
-            },
-            "5": {
-              "economy": 1480,
-              "comfort": 1630,
-              "luxury": 1800,
-              "superior_luxury": 2240
-            },
-            "6-7": {
-              "economy": 1430,
-              "comfort": 1580,
-              "luxury": 1740,
-              "superior_luxury": 2170
-            },
-            "srs": {
-              "economy": 200,
-              "comfort": 260,
-              "luxury": 320,
-              "superior_luxury": 410
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2300,
@@ -23492,9 +18936,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 350
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2670,
+              "comfort": 2930,
+              "luxury": 3230,
+              "superior_luxury": 4040
+            },
+            "2": {
+              "economy": 1670,
+              "comfort": 1830,
+              "luxury": 2020,
+              "superior_luxury": 2520
+            },
+            "3": {
+              "economy": 1570,
+              "comfort": 1720,
+              "luxury": 1900,
+              "superior_luxury": 2370
+            },
+            "4": {
+              "economy": 1520,
+              "comfort": 1670,
+              "luxury": 1840,
+              "superior_luxury": 2300
+            },
+            "5": {
+              "economy": 1480,
+              "comfort": 1630,
+              "luxury": 1800,
+              "superior_luxury": 2240
+            },
+            "6-7": {
+              "economy": 1430,
+              "comfort": 1580,
+              "luxury": 1740,
+              "superior_luxury": 2170
+            },
+            "srs": {
+              "economy": 200,
+              "comfort": 260,
+              "luxury": 320,
+              "superior_luxury": 410
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -23524,8 +19015,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-serengeti-migration-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2760,
@@ -23571,102 +19062,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2510,
-              "comfort": 2760,
-              "luxury": 3040,
-              "superior_luxury": 3800
-            },
-            "2": {
-              "economy": 1570,
-              "comfort": 1730,
-              "luxury": 1900,
-              "superior_luxury": 2370
-            },
-            "3": {
-              "economy": 1480,
-              "comfort": 1620,
-              "luxury": 1790,
-              "superior_luxury": 2230
-            },
-            "4": {
-              "economy": 1430,
-              "comfort": 1570,
-              "luxury": 1730,
-              "superior_luxury": 2160
-            },
-            "5": {
-              "economy": 1400,
-              "comfort": 1540,
-              "luxury": 1690,
-              "superior_luxury": 2110
-            },
-            "6-7": {
-              "economy": 1350,
-              "comfort": 1490,
-              "luxury": 1630,
-              "superior_luxury": 2040
-            },
-            "srs": {
-              "economy": 180,
-              "comfort": 230,
-              "luxury": 280,
-              "superior_luxury": 350
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3640,
-              "comfort": 4010,
-              "luxury": 4410,
-              "superior_luxury": 5510
-            },
-            "2": {
-              "economy": 2280,
-              "comfort": 2500,
-              "luxury": 2750,
-              "superior_luxury": 3440
-            },
-            "3": {
-              "economy": 2140,
-              "comfort": 2350,
-              "luxury": 2590,
-              "superior_luxury": 3240
-            },
-            "4": {
-              "economy": 2070,
-              "comfort": 2280,
-              "luxury": 2510,
-              "superior_luxury": 3130
-            },
-            "5": {
-              "economy": 2030,
-              "comfort": 2230,
-              "luxury": 2450,
-              "superior_luxury": 3060
-            },
-            "6-7": {
-              "economy": 1960,
-              "comfort": 2150,
-              "luxury": 2370,
-              "superior_luxury": 2960
-            },
-            "srs": {
-              "economy": 250,
-              "comfort": 330,
-              "luxury": 400,
-              "superior_luxury": 510
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3140,
@@ -23711,9 +19108,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 440
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3640,
+              "comfort": 4010,
+              "luxury": 4410,
+              "superior_luxury": 5510
+            },
+            "2": {
+              "economy": 2280,
+              "comfort": 2500,
+              "luxury": 2750,
+              "superior_luxury": 3440
+            },
+            "3": {
+              "economy": 2140,
+              "comfort": 2350,
+              "luxury": 2590,
+              "superior_luxury": 3240
+            },
+            "4": {
+              "economy": 2070,
+              "comfort": 2280,
+              "luxury": 2510,
+              "superior_luxury": 3130
+            },
+            "5": {
+              "economy": 2030,
+              "comfort": 2230,
+              "luxury": 2450,
+              "superior_luxury": 3060
+            },
+            "6-7": {
+              "economy": 1960,
+              "comfort": 2150,
+              "luxury": 2370,
+              "superior_luxury": 2960
+            },
+            "srs": {
+              "economy": 250,
+              "comfort": 330,
+              "luxury": 400,
+              "superior_luxury": 510
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -23743,8 +19187,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "6-day-tanzania-luxury-lodge-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3610,
@@ -23790,102 +19234,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3280,
-              "comfort": 3610,
-              "luxury": 3970,
-              "superior_luxury": 4960
-            },
-            "2": {
-              "economy": 2050,
-              "comfort": 2260,
-              "luxury": 2480,
-              "superior_luxury": 3100
-            },
-            "3": {
-              "economy": 1930,
-              "comfort": 2120,
-              "luxury": 2330,
-              "superior_luxury": 2910
-            },
-            "4": {
-              "economy": 1870,
-              "comfort": 2050,
-              "luxury": 2260,
-              "superior_luxury": 2820
-            },
-            "5": {
-              "economy": 1820,
-              "comfort": 2010,
-              "luxury": 2210,
-              "superior_luxury": 2760
-            },
-            "6-7": {
-              "economy": 1760,
-              "comfort": 1940,
-              "luxury": 2130,
-              "superior_luxury": 2670
-            },
-            "srs": {
-              "economy": 210,
-              "comfort": 270,
-              "luxury": 330,
-              "superior_luxury": 420
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4760,
-              "comfort": 5230,
-              "luxury": 5750,
-              "superior_luxury": 7190
-            },
-            "2": {
-              "economy": 2970,
-              "comfort": 3270,
-              "luxury": 3600,
-              "superior_luxury": 4500
-            },
-            "3": {
-              "economy": 2790,
-              "comfort": 3070,
-              "luxury": 3380,
-              "superior_luxury": 4230
-            },
-            "4": {
-              "economy": 2700,
-              "comfort": 2980,
-              "luxury": 3270,
-              "superior_luxury": 4090
-            },
-            "5": {
-              "economy": 2650,
-              "comfort": 2910,
-              "luxury": 3200,
-              "superior_luxury": 4000
-            },
-            "6-7": {
-              "economy": 2560,
-              "comfort": 2810,
-              "luxury": 3090,
-              "superior_luxury": 3870
-            },
-            "srs": {
-              "economy": 300,
-              "comfort": 390,
-              "luxury": 480,
-              "superior_luxury": 610
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4100,
@@ -23930,9 +19280,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 530
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4760,
+              "comfort": 5230,
+              "luxury": 5750,
+              "superior_luxury": 7190
+            },
+            "2": {
+              "economy": 2970,
+              "comfort": 3270,
+              "luxury": 3600,
+              "superior_luxury": 4500
+            },
+            "3": {
+              "economy": 2790,
+              "comfort": 3070,
+              "luxury": 3380,
+              "superior_luxury": 4230
+            },
+            "4": {
+              "economy": 2700,
+              "comfort": 2980,
+              "luxury": 3270,
+              "superior_luxury": 4090
+            },
+            "5": {
+              "economy": 2650,
+              "comfort": 2910,
+              "luxury": 3200,
+              "superior_luxury": 4000
+            },
+            "6-7": {
+              "economy": 2560,
+              "comfort": 2810,
+              "luxury": 3090,
+              "superior_luxury": 3870
+            },
+            "srs": {
+              "economy": 300,
+              "comfort": 390,
+              "luxury": 480,
+              "superior_luxury": 610
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -23965,8 +19362,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "8-day-tanzania-photography-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4580,
@@ -24012,102 +19409,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4160,
-              "comfort": 4580,
-              "luxury": 5030,
-              "superior_luxury": 6290
-            },
-            "2": {
-              "economy": 2600,
-              "comfort": 2860,
-              "luxury": 3150,
-              "superior_luxury": 3930
-            },
-            "3": {
-              "economy": 2440,
-              "comfort": 2690,
-              "luxury": 2960,
-              "superior_luxury": 3700
-            },
-            "4": {
-              "economy": 2370,
-              "comfort": 2600,
-              "luxury": 2860,
-              "superior_luxury": 3580
-            },
-            "5": {
-              "economy": 2310,
-              "comfort": 2550,
-              "luxury": 2800,
-              "superior_luxury": 3500
-            },
-            "6-7": {
-              "economy": 2240,
-              "comfort": 2460,
-              "luxury": 2710,
-              "superior_luxury": 3380
-            },
-            "srs": {
-              "economy": 280,
-              "comfort": 360,
-              "luxury": 440,
-              "superior_luxury": 560
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 6030,
-              "comfort": 6640,
-              "luxury": 7300,
-              "superior_luxury": 9120
-            },
-            "2": {
-              "economy": 3770,
-              "comfort": 4150,
-              "luxury": 4560,
-              "superior_luxury": 5700
-            },
-            "3": {
-              "economy": 3540,
-              "comfort": 3900,
-              "luxury": 4290,
-              "superior_luxury": 5360
-            },
-            "4": {
-              "economy": 3430,
-              "comfort": 3770,
-              "luxury": 4150,
-              "superior_luxury": 5190
-            },
-            "5": {
-              "economy": 3360,
-              "comfort": 3690,
-              "luxury": 4060,
-              "superior_luxury": 5070
-            },
-            "6-7": {
-              "economy": 3240,
-              "comfort": 3570,
-              "luxury": 3920,
-              "superior_luxury": 4900
-            },
-            "srs": {
-              "economy": 410,
-              "comfort": 520,
-              "luxury": 640,
-              "superior_luxury": 810
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 5200,
@@ -24152,9 +19455,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 700
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 6030,
+              "comfort": 6640,
+              "luxury": 7300,
+              "superior_luxury": 9120
+            },
+            "2": {
+              "economy": 3770,
+              "comfort": 4150,
+              "luxury": 4560,
+              "superior_luxury": 5700
+            },
+            "3": {
+              "economy": 3540,
+              "comfort": 3900,
+              "luxury": 4290,
+              "superior_luxury": 5360
+            },
+            "4": {
+              "economy": 3430,
+              "comfort": 3770,
+              "luxury": 4150,
+              "superior_luxury": 5190
+            },
+            "5": {
+              "economy": 3360,
+              "comfort": 3690,
+              "luxury": 4060,
+              "superior_luxury": 5070
+            },
+            "6-7": {
+              "economy": 3240,
+              "comfort": 3570,
+              "luxury": 3920,
+              "superior_luxury": 4900
+            },
+            "srs": {
+              "economy": 410,
+              "comfort": 520,
+              "luxury": 640,
+              "superior_luxury": 810
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -24187,8 +19537,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "10-day-tanzania-safari-and-zanzibar-beach": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3870,
@@ -24234,102 +19584,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3520,
-              "comfort": 3870,
-              "luxury": 4260,
-              "superior_luxury": 5320
-            },
-            "2": {
-              "economy": 2200,
-              "comfort": 2420,
-              "luxury": 2660,
-              "superior_luxury": 3330
-            },
-            "3": {
-              "economy": 2070,
-              "comfort": 2270,
-              "luxury": 2500,
-              "superior_luxury": 3130
-            },
-            "4": {
-              "economy": 2000,
-              "comfort": 2200,
-              "luxury": 2420,
-              "superior_luxury": 3030
-            },
-            "5": {
-              "economy": 1960,
-              "comfort": 2150,
-              "luxury": 2370,
-              "superior_luxury": 2960
-            },
-            "6-7": {
-              "economy": 1890,
-              "comfort": 2080,
-              "luxury": 2290,
-              "superior_luxury": 2860
-            },
-            "srs": {
-              "economy": 250,
-              "comfort": 320,
-              "luxury": 390,
-              "superior_luxury": 490
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 5100,
-              "comfort": 5610,
-              "luxury": 6180,
-              "superior_luxury": 7720
-            },
-            "2": {
-              "economy": 3190,
-              "comfort": 3510,
-              "luxury": 3860,
-              "superior_luxury": 4820
-            },
-            "3": {
-              "economy": 3000,
-              "comfort": 3300,
-              "luxury": 3630,
-              "superior_luxury": 4540
-            },
-            "4": {
-              "economy": 2900,
-              "comfort": 3190,
-              "luxury": 3510,
-              "superior_luxury": 4390
-            },
-            "5": {
-              "economy": 2840,
-              "comfort": 3120,
-              "luxury": 3440,
-              "superior_luxury": 4290
-            },
-            "6-7": {
-              "economy": 2740,
-              "comfort": 3020,
-              "luxury": 3320,
-              "superior_luxury": 4150
-            },
-            "srs": {
-              "economy": 360,
-              "comfort": 460,
-              "luxury": 560,
-              "superior_luxury": 710
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 4400,
@@ -24374,9 +19630,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 610
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 5100,
+              "comfort": 5610,
+              "luxury": 6180,
+              "superior_luxury": 7720
+            },
+            "2": {
+              "economy": 3190,
+              "comfort": 3510,
+              "luxury": 3860,
+              "superior_luxury": 4820
+            },
+            "3": {
+              "economy": 3000,
+              "comfort": 3300,
+              "luxury": 3630,
+              "superior_luxury": 4540
+            },
+            "4": {
+              "economy": 2900,
+              "comfort": 3190,
+              "luxury": 3510,
+              "superior_luxury": 4390
+            },
+            "5": {
+              "economy": 2840,
+              "comfort": 3120,
+              "luxury": 3440,
+              "superior_luxury": 4290
+            },
+            "6-7": {
+              "economy": 2740,
+              "comfort": 3020,
+              "luxury": 3320,
+              "superior_luxury": 4150
+            },
+            "srs": {
+              "economy": 360,
+              "comfort": 460,
+              "luxury": 560,
+              "superior_luxury": 710
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -24410,8 +19713,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "12-day-tanzania-grand-expedition": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 6160,
@@ -24457,102 +19760,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 5600,
-              "comfort": 6160,
-              "luxury": 6780,
-              "superior_luxury": 8470
-            },
-            "2": {
-              "economy": 3500,
-              "comfort": 3850,
-              "luxury": 4240,
-              "superior_luxury": 5290
-            },
-            "3": {
-              "economy": 3290,
-              "comfort": 3620,
-              "luxury": 3980,
-              "superior_luxury": 4980
-            },
-            "4": {
-              "economy": 3190,
-              "comfort": 3500,
-              "luxury": 3850,
-              "superior_luxury": 4820
-            },
-            "5": {
-              "economy": 3120,
-              "comfort": 3430,
-              "luxury": 3770,
-              "superior_luxury": 4710
-            },
-            "6-7": {
-              "economy": 3010,
-              "comfort": 3310,
-              "luxury": 3640,
-              "superior_luxury": 4550
-            },
-            "srs": {
-              "economy": 390,
-              "comfort": 500,
-              "luxury": 610,
-              "superior_luxury": 770
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 8120,
-              "comfort": 8930,
-              "luxury": 9830,
-              "superior_luxury": 12280
-            },
-            "2": {
-              "economy": 5080,
-              "comfort": 5580,
-              "luxury": 6140,
-              "superior_luxury": 7680
-            },
-            "3": {
-              "economy": 4770,
-              "comfort": 5250,
-              "luxury": 5770,
-              "superior_luxury": 7220
-            },
-            "4": {
-              "economy": 4620,
-              "comfort": 5080,
-              "luxury": 5590,
-              "superior_luxury": 6990
-            },
-            "5": {
-              "economy": 4520,
-              "comfort": 4970,
-              "luxury": 5470,
-              "superior_luxury": 6830
-            },
-            "6-7": {
-              "economy": 4360,
-              "comfort": 4800,
-              "luxury": 5280,
-              "superior_luxury": 6600
-            },
-            "srs": {
-              "economy": 560,
-              "comfort": 720,
-              "luxury": 880,
-              "superior_luxury": 1120
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 7000,
@@ -24597,9 +19806,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 960
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 8120,
+              "comfort": 8930,
+              "luxury": 9830,
+              "superior_luxury": 12280
+            },
+            "2": {
+              "economy": 5080,
+              "comfort": 5580,
+              "luxury": 6140,
+              "superior_luxury": 7680
+            },
+            "3": {
+              "economy": 4770,
+              "comfort": 5250,
+              "luxury": 5770,
+              "superior_luxury": 7220
+            },
+            "4": {
+              "economy": 4620,
+              "comfort": 5080,
+              "luxury": 5590,
+              "superior_luxury": 6990
+            },
+            "5": {
+              "economy": 4520,
+              "comfort": 4970,
+              "luxury": 5470,
+              "superior_luxury": 6830
+            },
+            "6-7": {
+              "economy": 4360,
+              "comfort": 4800,
+              "luxury": 5280,
+              "superior_luxury": 6600
+            },
+            "srs": {
+              "economy": 560,
+              "comfort": 720,
+              "luxury": 880,
+              "superior_luxury": 1120
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -24633,8 +19889,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "14-day-ultimate-tanzania-safari-and-zanzibar": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 6600,
@@ -24680,102 +19936,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 6000,
-              "comfort": 6600,
-              "luxury": 7260,
-              "superior_luxury": 9080
-            },
-            "2": {
-              "economy": 3750,
-              "comfort": 4130,
-              "luxury": 4540,
-              "superior_luxury": 5670
-            },
-            "3": {
-              "economy": 3530,
-              "comfort": 3880,
-              "luxury": 4270,
-              "superior_luxury": 5330
-            },
-            "4": {
-              "economy": 3410,
-              "comfort": 3750,
-              "luxury": 4130,
-              "superior_luxury": 5160
-            },
-            "5": {
-              "economy": 3340,
-              "comfort": 3670,
-              "luxury": 4040,
-              "superior_luxury": 5050
-            },
-            "6-7": {
-              "economy": 3230,
-              "comfort": 3550,
-              "luxury": 3900,
-              "superior_luxury": 4880
-            },
-            "srs": {
-              "economy": 390,
-              "comfort": 500,
-              "luxury": 610,
-              "superior_luxury": 770
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 8700,
-              "comfort": 9570,
-              "luxury": 10530,
-              "superior_luxury": 13160
-            },
-            "2": {
-              "economy": 5440,
-              "comfort": 5980,
-              "luxury": 6580,
-              "superior_luxury": 8220
-            },
-            "3": {
-              "economy": 5110,
-              "comfort": 5620,
-              "luxury": 6180,
-              "superior_luxury": 7730
-            },
-            "4": {
-              "economy": 4950,
-              "comfort": 5440,
-              "luxury": 5990,
-              "superior_luxury": 7480
-            },
-            "5": {
-              "economy": 4840,
-              "comfort": 5320,
-              "luxury": 5860,
-              "superior_luxury": 7320
-            },
-            "6-7": {
-              "economy": 4680,
-              "comfort": 5140,
-              "luxury": 5660,
-              "superior_luxury": 7070
-            },
-            "srs": {
-              "economy": 560,
-              "comfort": 720,
-              "luxury": 880,
-              "superior_luxury": 1120
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 7500,
@@ -24820,9 +19982,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 960
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 8700,
+              "comfort": 9570,
+              "luxury": 10530,
+              "superior_luxury": 13160
+            },
+            "2": {
+              "economy": 5440,
+              "comfort": 5980,
+              "luxury": 6580,
+              "superior_luxury": 8220
+            },
+            "3": {
+              "economy": 5110,
+              "comfort": 5620,
+              "luxury": 6180,
+              "superior_luxury": 7730
+            },
+            "4": {
+              "economy": 4950,
+              "comfort": 5440,
+              "luxury": 5990,
+              "superior_luxury": 7480
+            },
+            "5": {
+              "economy": 4840,
+              "comfort": 5320,
+              "luxury": 5860,
+              "superior_luxury": 7320
+            },
+            "6-7": {
+              "economy": 4680,
+              "comfort": 5140,
+              "luxury": 5660,
+              "superior_luxury": 7070
+            },
+            "srs": {
+              "economy": 560,
+              "comfort": 720,
+              "luxury": 880,
+              "superior_luxury": 1120
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -24856,8 +20065,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-ngorongoro-and-manyara-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2020,
@@ -24903,102 +20112,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1840,
-              "comfort": 2020,
-              "luxury": 2230,
-              "superior_luxury": 2780
-            },
-            "2": {
-              "economy": 1150,
-              "comfort": 1270,
-              "luxury": 1390,
-              "superior_luxury": 1740
-            },
-            "3": {
-              "economy": 1080,
-              "comfort": 1190,
-              "luxury": 1310,
-              "superior_luxury": 1640
-            },
-            "4": {
-              "economy": 1050,
-              "comfort": 1150,
-              "luxury": 1270,
-              "superior_luxury": 1580
-            },
-            "5": {
-              "economy": 1020,
-              "comfort": 1130,
-              "luxury": 1240,
-              "superior_luxury": 1550
-            },
-            "6-7": {
-              "economy": 990,
-              "comfort": 1090,
-              "luxury": 1200,
-              "superior_luxury": 1500
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 180,
-              "luxury": 220,
-              "superior_luxury": 280
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2670,
-              "comfort": 2930,
-              "luxury": 3230,
-              "superior_luxury": 4040
-            },
-            "2": {
-              "economy": 1670,
-              "comfort": 1830,
-              "luxury": 2020,
-              "superior_luxury": 2520
-            },
-            "3": {
-              "economy": 1570,
-              "comfort": 1720,
-              "luxury": 1900,
-              "superior_luxury": 2370
-            },
-            "4": {
-              "economy": 1520,
-              "comfort": 1670,
-              "luxury": 1840,
-              "superior_luxury": 2300
-            },
-            "5": {
-              "economy": 1480,
-              "comfort": 1630,
-              "luxury": 1800,
-              "superior_luxury": 2240
-            },
-            "6-7": {
-              "economy": 1430,
-              "comfort": 1580,
-              "luxury": 1740,
-              "superior_luxury": 2170
-            },
-            "srs": {
-              "economy": 200,
-              "comfort": 260,
-              "luxury": 320,
-              "superior_luxury": 410
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2300,
@@ -25043,9 +20158,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 350
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2670,
+              "comfort": 2930,
+              "luxury": 3230,
+              "superior_luxury": 4040
+            },
+            "2": {
+              "economy": 1670,
+              "comfort": 1830,
+              "luxury": 2020,
+              "superior_luxury": 2520
+            },
+            "3": {
+              "economy": 1570,
+              "comfort": 1720,
+              "luxury": 1900,
+              "superior_luxury": 2370
+            },
+            "4": {
+              "economy": 1520,
+              "comfort": 1670,
+              "luxury": 1840,
+              "superior_luxury": 2300
+            },
+            "5": {
+              "economy": 1480,
+              "comfort": 1630,
+              "luxury": 1800,
+              "superior_luxury": 2240
+            },
+            "6-7": {
+              "economy": 1430,
+              "comfort": 1580,
+              "luxury": 1740,
+              "superior_luxury": 2170
+            },
+            "srs": {
+              "economy": 200,
+              "comfort": 260,
+              "luxury": 320,
+              "superior_luxury": 410
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -25075,8 +20237,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "6-day-tanzania-family-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3170,
@@ -25122,102 +20284,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2880,
-              "comfort": 3170,
-              "luxury": 3480,
-              "superior_luxury": 4360
-            },
-            "2": {
-              "economy": 1800,
-              "comfort": 1980,
-              "luxury": 2180,
-              "superior_luxury": 2720
-            },
-            "3": {
-              "economy": 1690,
-              "comfort": 1860,
-              "luxury": 2050,
-              "superior_luxury": 2560
-            },
-            "4": {
-              "economy": 1640,
-              "comfort": 1800,
-              "luxury": 1980,
-              "superior_luxury": 2480
-            },
-            "5": {
-              "economy": 1600,
-              "comfort": 1760,
-              "luxury": 1940,
-              "superior_luxury": 2420
-            },
-            "6-7": {
-              "economy": 1550,
-              "comfort": 1700,
-              "luxury": 1870,
-              "superior_luxury": 2340
-            },
-            "srs": {
-              "economy": 210,
-              "comfort": 270,
-              "luxury": 330,
-              "superior_luxury": 420
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4180,
-              "comfort": 4590,
-              "luxury": 5050,
-              "superior_luxury": 6320
-            },
-            "2": {
-              "economy": 2610,
-              "comfort": 2870,
-              "luxury": 3160,
-              "superior_luxury": 3950
-            },
-            "3": {
-              "economy": 2450,
-              "comfort": 2700,
-              "luxury": 2970,
-              "superior_luxury": 3710
-            },
-            "4": {
-              "economy": 2380,
-              "comfort": 2610,
-              "luxury": 2870,
-              "superior_luxury": 3590
-            },
-            "5": {
-              "economy": 2320,
-              "comfort": 2560,
-              "luxury": 2810,
-              "superior_luxury": 3510
-            },
-            "6-7": {
-              "economy": 2240,
-              "comfort": 2470,
-              "luxury": 2720,
-              "superior_luxury": 3390
-            },
-            "srs": {
-              "economy": 300,
-              "comfort": 390,
-              "luxury": 480,
-              "superior_luxury": 610
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3600,
@@ -25262,9 +20330,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 530
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4180,
+              "comfort": 4590,
+              "luxury": 5050,
+              "superior_luxury": 6320
+            },
+            "2": {
+              "economy": 2610,
+              "comfort": 2870,
+              "luxury": 3160,
+              "superior_luxury": 3950
+            },
+            "3": {
+              "economy": 2450,
+              "comfort": 2700,
+              "luxury": 2970,
+              "superior_luxury": 3710
+            },
+            "4": {
+              "economy": 2380,
+              "comfort": 2610,
+              "luxury": 2870,
+              "superior_luxury": 3590
+            },
+            "5": {
+              "economy": 2320,
+              "comfort": 2560,
+              "luxury": 2810,
+              "superior_luxury": 3510
+            },
+            "6-7": {
+              "economy": 2240,
+              "comfort": 2470,
+              "luxury": 2720,
+              "superior_luxury": 3390
+            },
+            "srs": {
+              "economy": 300,
+              "comfort": 390,
+              "luxury": 480,
+              "superior_luxury": 610
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -25294,8 +20409,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-tanzania-honeymoon-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 3340,
@@ -25341,102 +20456,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 3040,
-              "comfort": 3340,
-              "luxury": 3680,
-              "superior_luxury": 4600
-            },
-            "2": {
-              "economy": 1900,
-              "comfort": 2090,
-              "luxury": 2300,
-              "superior_luxury": 2870
-            },
-            "3": {
-              "economy": 1790,
-              "comfort": 1960,
-              "luxury": 2160,
-              "superior_luxury": 2700
-            },
-            "4": {
-              "economy": 1730,
-              "comfort": 1900,
-              "luxury": 2090,
-              "superior_luxury": 2620
-            },
-            "5": {
-              "economy": 1690,
-              "comfort": 1860,
-              "luxury": 2050,
-              "superior_luxury": 2560
-            },
-            "6-7": {
-              "economy": 1630,
-              "comfort": 1800,
-              "luxury": 1980,
-              "superior_luxury": 2470
-            },
-            "srs": {
-              "economy": 180,
-              "comfort": 230,
-              "luxury": 280,
-              "superior_luxury": 350
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 4410,
-              "comfort": 4850,
-              "luxury": 5330,
-              "superior_luxury": 6670
-            },
-            "2": {
-              "economy": 2760,
-              "comfort": 3030,
-              "luxury": 3330,
-              "superior_luxury": 4170
-            },
-            "3": {
-              "economy": 2590,
-              "comfort": 2850,
-              "luxury": 3130,
-              "superior_luxury": 3920
-            },
-            "4": {
-              "economy": 2510,
-              "comfort": 2760,
-              "luxury": 3030,
-              "superior_luxury": 3790
-            },
-            "5": {
-              "economy": 2450,
-              "comfort": 2700,
-              "luxury": 2970,
-              "superior_luxury": 3710
-            },
-            "6-7": {
-              "economy": 2370,
-              "comfort": 2610,
-              "luxury": 2870,
-              "superior_luxury": 3580
-            },
-            "srs": {
-              "economy": 250,
-              "comfort": 330,
-              "luxury": 400,
-              "superior_luxury": 510
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3800,
@@ -25481,9 +20502,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 440
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 4410,
+              "comfort": 4850,
+              "luxury": 5330,
+              "superior_luxury": 6670
+            },
+            "2": {
+              "economy": 2760,
+              "comfort": 3030,
+              "luxury": 3330,
+              "superior_luxury": 4170
+            },
+            "3": {
+              "economy": 2590,
+              "comfort": 2850,
+              "luxury": 3130,
+              "superior_luxury": 3920
+            },
+            "4": {
+              "economy": 2510,
+              "comfort": 2760,
+              "luxury": 3030,
+              "superior_luxury": 3790
+            },
+            "5": {
+              "economy": 2450,
+              "comfort": 2700,
+              "luxury": 2970,
+              "superior_luxury": 3710
+            },
+            "6-7": {
+              "economy": 2370,
+              "comfort": 2610,
+              "luxury": 2870,
+              "superior_luxury": 3580
+            },
+            "srs": {
+              "economy": 250,
+              "comfort": 330,
+              "luxury": 400,
+              "superior_luxury": 510
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -25513,8 +20581,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-serengeti-calving-season-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2380,
@@ -25560,102 +20628,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2160,
-              "comfort": 2380,
-              "luxury": 2610,
-              "superior_luxury": 3270
-            },
-            "2": {
-              "economy": 1350,
-              "comfort": 1490,
-              "luxury": 1630,
-              "superior_luxury": 2040
-            },
-            "3": {
-              "economy": 1270,
-              "comfort": 1400,
-              "luxury": 1540,
-              "superior_luxury": 1920
-            },
-            "4": {
-              "economy": 1230,
-              "comfort": 1350,
-              "luxury": 1490,
-              "superior_luxury": 1860
-            },
-            "5": {
-              "economy": 1200,
-              "comfort": 1320,
-              "luxury": 1450,
-              "superior_luxury": 1820
-            },
-            "6-7": {
-              "economy": 1160,
-              "comfort": 1280,
-              "luxury": 1400,
-              "superior_luxury": 1760
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 180,
-              "luxury": 220,
-              "superior_luxury": 280
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3130,
-              "comfort": 3450,
-              "luxury": 3790,
-              "superior_luxury": 4740
-            },
-            "2": {
-              "economy": 1960,
-              "comfort": 2150,
-              "luxury": 2370,
-              "superior_luxury": 2960
-            },
-            "3": {
-              "economy": 1840,
-              "comfort": 2020,
-              "luxury": 2230,
-              "superior_luxury": 2780
-            },
-            "4": {
-              "economy": 1780,
-              "comfort": 1960,
-              "luxury": 2160,
-              "superior_luxury": 2690
-            },
-            "5": {
-              "economy": 1740,
-              "comfort": 1920,
-              "luxury": 2110,
-              "superior_luxury": 2640
-            },
-            "6-7": {
-              "economy": 1680,
-              "comfort": 1850,
-              "luxury": 2040,
-              "superior_luxury": 2550
-            },
-            "srs": {
-              "economy": 200,
-              "comfort": 260,
-              "luxury": 320,
-              "superior_luxury": 410
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2700,
@@ -25700,9 +20674,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 350
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3130,
+              "comfort": 3450,
+              "luxury": 3790,
+              "superior_luxury": 4740
+            },
+            "2": {
+              "economy": 1960,
+              "comfort": 2150,
+              "luxury": 2370,
+              "superior_luxury": 2960
+            },
+            "3": {
+              "economy": 1840,
+              "comfort": 2020,
+              "luxury": 2230,
+              "superior_luxury": 2780
+            },
+            "4": {
+              "economy": 1780,
+              "comfort": 1960,
+              "luxury": 2160,
+              "superior_luxury": 2690
+            },
+            "5": {
+              "economy": 1740,
+              "comfort": 1920,
+              "luxury": 2110,
+              "superior_luxury": 2640
+            },
+            "6-7": {
+              "economy": 1680,
+              "comfort": 1850,
+              "luxury": 2040,
+              "superior_luxury": 2550
+            },
+            "srs": {
+              "economy": 200,
+              "comfort": 260,
+              "luxury": 320,
+              "superior_luxury": 410
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -25732,8 +20753,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-masai-mara-to-serengeti-migration-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 4750,
@@ -25779,102 +20800,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 4320,
-              "comfort": 4750,
-              "luxury": 5230,
-              "superior_luxury": 6530
-            },
-            "2": {
-              "economy": 2700,
-              "comfort": 2970,
-              "luxury": 3270,
-              "superior_luxury": 4080
-            },
-            "3": {
-              "economy": 2540,
-              "comfort": 2790,
-              "luxury": 3070,
-              "superior_luxury": 3840
-            },
-            "4": {
-              "economy": 2460,
-              "comfort": 2700,
-              "luxury": 2970,
-              "superior_luxury": 3720
-            },
-            "5": {
-              "economy": 2400,
-              "comfort": 2640,
-              "luxury": 2910,
-              "superior_luxury": 3630
-            },
-            "6-7": {
-              "economy": 2320,
-              "comfort": 2550,
-              "luxury": 2810,
-              "superior_luxury": 3510
-            },
-            "srs": {
-              "economy": 250,
-              "comfort": 320,
-              "luxury": 390,
-              "superior_luxury": 490
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 6260,
-              "comfort": 6890,
-              "luxury": 7580,
-              "superior_luxury": 9470
-            },
-            "2": {
-              "economy": 3920,
-              "comfort": 4310,
-              "luxury": 4740,
-              "superior_luxury": 5920
-            },
-            "3": {
-              "economy": 3680,
-              "comfort": 4050,
-              "luxury": 4450,
-              "superior_luxury": 5570
-            },
-            "4": {
-              "economy": 3560,
-              "comfort": 3920,
-              "luxury": 4310,
-              "superior_luxury": 5390
-            },
-            "5": {
-              "economy": 3480,
-              "comfort": 3830,
-              "luxury": 4220,
-              "superior_luxury": 5270
-            },
-            "6-7": {
-              "economy": 3370,
-              "comfort": 3700,
-              "luxury": 4070,
-              "superior_luxury": 5090
-            },
-            "srs": {
-              "economy": 360,
-              "comfort": 460,
-              "luxury": 560,
-              "superior_luxury": 710
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 5400,
@@ -25919,9 +20846,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 610
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 6260,
+              "comfort": 6890,
+              "luxury": 7580,
+              "superior_luxury": 9470
+            },
+            "2": {
+              "economy": 3920,
+              "comfort": 4310,
+              "luxury": 4740,
+              "superior_luxury": 5920
+            },
+            "3": {
+              "economy": 3680,
+              "comfort": 4050,
+              "luxury": 4450,
+              "superior_luxury": 5570
+            },
+            "4": {
+              "economy": 3560,
+              "comfort": 3920,
+              "luxury": 4310,
+              "superior_luxury": 5390
+            },
+            "5": {
+              "economy": 3480,
+              "comfort": 3830,
+              "luxury": 4220,
+              "superior_luxury": 5270
+            },
+            "6-7": {
+              "economy": 3370,
+              "comfort": 3700,
+              "luxury": 4070,
+              "superior_luxury": 5090
+            },
+            "srs": {
+              "economy": 360,
+              "comfort": 460,
+              "luxury": 560,
+              "superior_luxury": 710
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -25955,8 +20929,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "11-day-east-africa-explorer": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 7740,
@@ -26002,102 +20976,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 7040,
-              "comfort": 7740,
-              "luxury": 8520,
-              "superior_luxury": 10650
-            },
-            "2": {
-              "economy": 4400,
-              "comfort": 4840,
-              "luxury": 5320,
-              "superior_luxury": 6660
-            },
-            "3": {
-              "economy": 4140,
-              "comfort": 4550,
-              "luxury": 5000,
-              "superior_luxury": 6260
-            },
-            "4": {
-              "economy": 4000,
-              "comfort": 4400,
-              "luxury": 4840,
-              "superior_luxury": 6060
-            },
-            "5": {
-              "economy": 3920,
-              "comfort": 4310,
-              "luxury": 4740,
-              "superior_luxury": 5920
-            },
-            "6-7": {
-              "economy": 3780,
-              "comfort": 4160,
-              "luxury": 4580,
-              "superior_luxury": 5720
-            },
-            "srs": {
-              "economy": 390,
-              "comfort": 500,
-              "luxury": 610,
-              "superior_luxury": 770
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 10210,
-              "comfort": 11230,
-              "luxury": 12350,
-              "superior_luxury": 15440
-            },
-            "2": {
-              "economy": 6380,
-              "comfort": 7020,
-              "luxury": 7720,
-              "superior_luxury": 9650
-            },
-            "3": {
-              "economy": 6000,
-              "comfort": 6600,
-              "luxury": 7260,
-              "superior_luxury": 9070
-            },
-            "4": {
-              "economy": 5810,
-              "comfort": 6390,
-              "luxury": 7030,
-              "superior_luxury": 8780
-            },
-            "5": {
-              "economy": 5680,
-              "comfort": 6250,
-              "luxury": 6870,
-              "superior_luxury": 8590
-            },
-            "6-7": {
-              "economy": 5490,
-              "comfort": 6040,
-              "luxury": 6640,
-              "superior_luxury": 8300
-            },
-            "srs": {
-              "economy": 560,
-              "comfort": 720,
-              "luxury": 880,
-              "superior_luxury": 1120
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 8800,
@@ -26142,9 +21022,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 960
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 10210,
+              "comfort": 11230,
+              "luxury": 12350,
+              "superior_luxury": 15440
+            },
+            "2": {
+              "economy": 6380,
+              "comfort": 7020,
+              "luxury": 7720,
+              "superior_luxury": 9650
+            },
+            "3": {
+              "economy": 6000,
+              "comfort": 6600,
+              "luxury": 7260,
+              "superior_luxury": 9070
+            },
+            "4": {
+              "economy": 5810,
+              "comfort": 6390,
+              "luxury": 7030,
+              "superior_luxury": 8780
+            },
+            "5": {
+              "economy": 5680,
+              "comfort": 6250,
+              "luxury": 6870,
+              "superior_luxury": 8590
+            },
+            "6-7": {
+              "economy": 5490,
+              "comfort": 6040,
+              "luxury": 6640,
+              "superior_luxury": 8300
+            },
+            "srs": {
+              "economy": 560,
+              "comfort": 720,
+              "luxury": 880,
+              "superior_luxury": 1120
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -26182,8 +21109,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "14-day-ultimate-east-africa-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 9860,
@@ -26229,102 +21156,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 8960,
-              "comfort": 9860,
-              "luxury": 10840,
-              "superior_luxury": 13550
-            },
-            "2": {
-              "economy": 5600,
-              "comfort": 6160,
-              "luxury": 6780,
-              "superior_luxury": 8470
-            },
-            "3": {
-              "economy": 5260,
-              "comfort": 5790,
-              "luxury": 6370,
-              "superior_luxury": 7960
-            },
-            "4": {
-              "economy": 5100,
-              "comfort": 5610,
-              "luxury": 6170,
-              "superior_luxury": 7710
-            },
-            "5": {
-              "economy": 4980,
-              "comfort": 5480,
-              "luxury": 6030,
-              "superior_luxury": 7540
-            },
-            "6-7": {
-              "economy": 4820,
-              "comfort": 5300,
-              "luxury": 5830,
-              "superior_luxury": 7280
-            },
-            "srs": {
-              "economy": 490,
-              "comfort": 630,
-              "luxury": 770,
-              "superior_luxury": 980
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 12990,
-              "comfort": 14290,
-              "luxury": 15720,
-              "superior_luxury": 19650
-            },
-            "2": {
-              "economy": 8120,
-              "comfort": 8930,
-              "luxury": 9830,
-              "superior_luxury": 12280
-            },
-            "3": {
-              "economy": 7630,
-              "comfort": 8400,
-              "luxury": 9240,
-              "superior_luxury": 11540
-            },
-            "4": {
-              "economy": 7390,
-              "comfort": 8130,
-              "luxury": 8940,
-              "superior_luxury": 11180
-            },
-            "5": {
-              "economy": 7230,
-              "comfort": 7950,
-              "luxury": 8740,
-              "superior_luxury": 10930
-            },
-            "6-7": {
-              "economy": 6980,
-              "comfort": 7680,
-              "luxury": 8450,
-              "superior_luxury": 10560
-            },
-            "srs": {
-              "economy": 710,
-              "comfort": 910,
-              "luxury": 1120,
-              "superior_luxury": 1420
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 11200,
@@ -26369,9 +21202,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 1230
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 12990,
+              "comfort": 14290,
+              "luxury": 15720,
+              "superior_luxury": 19650
+            },
+            "2": {
+              "economy": 8120,
+              "comfort": 8930,
+              "luxury": 9830,
+              "superior_luxury": 12280
+            },
+            "3": {
+              "economy": 7630,
+              "comfort": 8400,
+              "luxury": 9240,
+              "superior_luxury": 11540
+            },
+            "4": {
+              "economy": 7390,
+              "comfort": 8130,
+              "luxury": 8940,
+              "superior_luxury": 11180
+            },
+            "5": {
+              "economy": 7230,
+              "comfort": 7950,
+              "luxury": 8740,
+              "superior_luxury": 10930
+            },
+            "6-7": {
+              "economy": 6980,
+              "comfort": 7680,
+              "luxury": 8450,
+              "superior_luxury": 10560
+            },
+            "srs": {
+              "economy": 710,
+              "comfort": 910,
+              "luxury": 1120,
+              "superior_luxury": 1420
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -26409,8 +21289,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "15-day-kenya-tanzania-grand-safari-tour": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 10560,
@@ -26456,102 +21336,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 9600,
-              "comfort": 10560,
-              "luxury": 11620,
-              "superior_luxury": 14520
-            },
-            "2": {
-              "economy": 6000,
-              "comfort": 6600,
-              "luxury": 7260,
-              "superior_luxury": 9080
-            },
-            "3": {
-              "economy": 5640,
-              "comfort": 6200,
-              "luxury": 6820,
-              "superior_luxury": 8530
-            },
-            "4": {
-              "economy": 5460,
-              "comfort": 6010,
-              "luxury": 6610,
-              "superior_luxury": 8260
-            },
-            "5": {
-              "economy": 5340,
-              "comfort": 5870,
-              "luxury": 6460,
-              "superior_luxury": 8080
-            },
-            "6-7": {
-              "economy": 5160,
-              "comfort": 5680,
-              "luxury": 6240,
-              "superior_luxury": 7800
-            },
-            "srs": {
-              "economy": 530,
-              "comfort": 680,
-              "luxury": 830,
-              "superior_luxury": 1050
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 13920,
-              "comfort": 15310,
-              "luxury": 16840,
-              "superior_luxury": 21050
-            },
-            "2": {
-              "economy": 8700,
-              "comfort": 9570,
-              "luxury": 10530,
-              "superior_luxury": 13160
-            },
-            "3": {
-              "economy": 8180,
-              "comfort": 9000,
-              "luxury": 9900,
-              "superior_luxury": 12370
-            },
-            "4": {
-              "economy": 7920,
-              "comfort": 8710,
-              "luxury": 9580,
-              "superior_luxury": 11970
-            },
-            "5": {
-              "economy": 7740,
-              "comfort": 8520,
-              "luxury": 9370,
-              "superior_luxury": 11710
-            },
-            "6-7": {
-              "economy": 7480,
-              "comfort": 8230,
-              "luxury": 9050,
-              "superior_luxury": 11320
-            },
-            "srs": {
-              "economy": 760,
-              "comfort": 980,
-              "luxury": 1200,
-              "superior_luxury": 1520
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 12000,
@@ -26596,9 +21382,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 1310
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 13920,
+              "comfort": 15310,
+              "luxury": 16840,
+              "superior_luxury": 21050
+            },
+            "2": {
+              "economy": 8700,
+              "comfort": 9570,
+              "luxury": 10530,
+              "superior_luxury": 13160
+            },
+            "3": {
+              "economy": 8180,
+              "comfort": 9000,
+              "luxury": 9900,
+              "superior_luxury": 12370
+            },
+            "4": {
+              "economy": 7920,
+              "comfort": 8710,
+              "luxury": 9580,
+              "superior_luxury": 11970
+            },
+            "5": {
+              "economy": 7740,
+              "comfort": 8520,
+              "luxury": 9370,
+              "superior_luxury": 11710
+            },
+            "6-7": {
+              "economy": 7480,
+              "comfort": 8230,
+              "luxury": 9050,
+              "superior_luxury": 11320
+            },
+            "srs": {
+              "economy": 760,
+              "comfort": 980,
+              "luxury": 1200,
+              "superior_luxury": 1520
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -26636,8 +21469,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "ol-pejeta-rhino-safari-to-diani-beach": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1140,
@@ -26683,102 +21516,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1040,
-              "comfort": 1140,
-              "luxury": 1260,
-              "superior_luxury": 1570
-            },
-            "2": {
-              "economy": 650,
-              "comfort": 720,
-              "luxury": 790,
-              "superior_luxury": 980
-            },
-            "3": {
-              "economy": 610,
-              "comfort": 670,
-              "luxury": 740,
-              "superior_luxury": 920
-            },
-            "4": {
-              "economy": 590,
-              "comfort": 650,
-              "luxury": 720,
-              "superior_luxury": 890
-            },
-            "5": {
-              "economy": 580,
-              "comfort": 640,
-              "luxury": 700,
-              "superior_luxury": 870
-            },
-            "6-7": {
-              "economy": 560,
-              "comfort": 610,
-              "luxury": 680,
-              "superior_luxury": 850
-            },
-            "srs": {
-              "economy": 110,
-              "comfort": 140,
-              "luxury": 170,
-              "superior_luxury": 210
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1510,
-              "comfort": 1660,
-              "luxury": 1820,
-              "superior_luxury": 2280
-            },
-            "2": {
-              "economy": 940,
-              "comfort": 1040,
-              "luxury": 1140,
-              "superior_luxury": 1430
-            },
-            "3": {
-              "economy": 890,
-              "comfort": 970,
-              "luxury": 1070,
-              "superior_luxury": 1340
-            },
-            "4": {
-              "economy": 860,
-              "comfort": 940,
-              "luxury": 1040,
-              "superior_luxury": 1300
-            },
-            "5": {
-              "economy": 840,
-              "comfort": 920,
-              "luxury": 1010,
-              "superior_luxury": 1270
-            },
-            "6-7": {
-              "economy": 810,
-              "comfort": 890,
-              "luxury": 980,
-              "superior_luxury": 1230
-            },
-            "srs": {
-              "economy": 150,
-              "comfort": 200,
-              "luxury": 240,
-              "superior_luxury": 300
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1300,
@@ -26823,9 +21562,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 260
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1510,
+              "comfort": 1660,
+              "luxury": 1820,
+              "superior_luxury": 2280
+            },
+            "2": {
+              "economy": 940,
+              "comfort": 1040,
+              "luxury": 1140,
+              "superior_luxury": 1430
+            },
+            "3": {
+              "economy": 890,
+              "comfort": 970,
+              "luxury": 1070,
+              "superior_luxury": 1340
+            },
+            "4": {
+              "economy": 860,
+              "comfort": 940,
+              "luxury": 1040,
+              "superior_luxury": 1300
+            },
+            "5": {
+              "economy": 840,
+              "comfort": 920,
+              "luxury": 1010,
+              "superior_luxury": 1270
+            },
+            "6-7": {
+              "economy": 810,
+              "comfort": 890,
+              "luxury": 980,
+              "superior_luxury": 1230
+            },
+            "srs": {
+              "economy": 150,
+              "comfort": 200,
+              "luxury": 240,
+              "superior_luxury": 300
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -26855,8 +21641,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "samburu-safari-to-diani-beach": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1320,
@@ -26902,102 +21688,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1200,
-              "comfort": 1320,
-              "luxury": 1450,
-              "superior_luxury": 1820
-            },
-            "2": {
-              "economy": 750,
-              "comfort": 830,
-              "luxury": 910,
-              "superior_luxury": 1130
-            },
-            "3": {
-              "economy": 710,
-              "comfort": 780,
-              "luxury": 850,
-              "superior_luxury": 1070
-            },
-            "4": {
-              "economy": 680,
-              "comfort": 750,
-              "luxury": 830,
-              "superior_luxury": 1030
-            },
-            "5": {
-              "economy": 670,
-              "comfort": 730,
-              "luxury": 810,
-              "superior_luxury": 1010
-            },
-            "6-7": {
-              "economy": 650,
-              "comfort": 710,
-              "luxury": 780,
-              "superior_luxury": 980
-            },
-            "srs": {
-              "economy": 110,
-              "comfort": 140,
-              "luxury": 170,
-              "superior_luxury": 210
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1740,
-              "comfort": 1910,
-              "luxury": 2110,
-              "superior_luxury": 2630
-            },
-            "2": {
-              "economy": 1090,
-              "comfort": 1200,
-              "luxury": 1320,
-              "superior_luxury": 1640
-            },
-            "3": {
-              "economy": 1020,
-              "comfort": 1120,
-              "luxury": 1240,
-              "superior_luxury": 1550
-            },
-            "4": {
-              "economy": 990,
-              "comfort": 1090,
-              "luxury": 1200,
-              "superior_luxury": 1500
-            },
-            "5": {
-              "economy": 970,
-              "comfort": 1060,
-              "luxury": 1170,
-              "superior_luxury": 1460
-            },
-            "6-7": {
-              "economy": 940,
-              "comfort": 1030,
-              "luxury": 1130,
-              "superior_luxury": 1410
-            },
-            "srs": {
-              "economy": 150,
-              "comfort": 200,
-              "luxury": 240,
-              "superior_luxury": 300
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1500,
@@ -27042,9 +21734,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 260
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1740,
+              "comfort": 1910,
+              "luxury": 2110,
+              "superior_luxury": 2630
+            },
+            "2": {
+              "economy": 1090,
+              "comfort": 1200,
+              "luxury": 1320,
+              "superior_luxury": 1640
+            },
+            "3": {
+              "economy": 1020,
+              "comfort": 1120,
+              "luxury": 1240,
+              "superior_luxury": 1550
+            },
+            "4": {
+              "economy": 990,
+              "comfort": 1090,
+              "luxury": 1200,
+              "superior_luxury": 1500
+            },
+            "5": {
+              "economy": 970,
+              "comfort": 1060,
+              "luxury": 1170,
+              "superior_luxury": 1460
+            },
+            "6-7": {
+              "economy": 940,
+              "comfort": 1030,
+              "luxury": 1130,
+              "superior_luxury": 1410
+            },
+            "srs": {
+              "economy": 150,
+              "comfort": 200,
+              "luxury": 240,
+              "superior_luxury": 300
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -27074,8 +21813,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "aberdares-rainforest-safari-to-diani-beach": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1060,
@@ -27121,102 +21860,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 960,
-              "comfort": 1060,
-              "luxury": 1160,
-              "superior_luxury": 1450
-            },
-            "2": {
-              "economy": 600,
-              "comfort": 660,
-              "luxury": 730,
-              "superior_luxury": 910
-            },
-            "3": {
-              "economy": 560,
-              "comfort": 620,
-              "luxury": 680,
-              "superior_luxury": 850
-            },
-            "4": {
-              "economy": 550,
-              "comfort": 600,
-              "luxury": 660,
-              "superior_luxury": 830
-            },
-            "5": {
-              "economy": 530,
-              "comfort": 590,
-              "luxury": 650,
-              "superior_luxury": 810
-            },
-            "6-7": {
-              "economy": 520,
-              "comfort": 570,
-              "luxury": 620,
-              "superior_luxury": 780
-            },
-            "srs": {
-              "economy": 110,
-              "comfort": 140,
-              "luxury": 170,
-              "superior_luxury": 210
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1390,
-              "comfort": 1530,
-              "luxury": 1680,
-              "superior_luxury": 2110
-            },
-            "2": {
-              "economy": 870,
-              "comfort": 960,
-              "luxury": 1050,
-              "superior_luxury": 1320
-            },
-            "3": {
-              "economy": 820,
-              "comfort": 900,
-              "luxury": 990,
-              "superior_luxury": 1240
-            },
-            "4": {
-              "economy": 790,
-              "comfort": 870,
-              "luxury": 960,
-              "superior_luxury": 1200
-            },
-            "5": {
-              "economy": 770,
-              "comfort": 850,
-              "luxury": 940,
-              "superior_luxury": 1170
-            },
-            "6-7": {
-              "economy": 750,
-              "comfort": 820,
-              "luxury": 910,
-              "superior_luxury": 1130
-            },
-            "srs": {
-              "economy": 150,
-              "comfort": 200,
-              "luxury": 240,
-              "superior_luxury": 300
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1200,
@@ -27261,9 +21906,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 260
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1390,
+              "comfort": 1530,
+              "luxury": 1680,
+              "superior_luxury": 2110
+            },
+            "2": {
+              "economy": 870,
+              "comfort": 960,
+              "luxury": 1050,
+              "superior_luxury": 1320
+            },
+            "3": {
+              "economy": 820,
+              "comfort": 900,
+              "luxury": 990,
+              "superior_luxury": 1240
+            },
+            "4": {
+              "economy": 790,
+              "comfort": 870,
+              "luxury": 960,
+              "superior_luxury": 1200
+            },
+            "5": {
+              "economy": 770,
+              "comfort": 850,
+              "luxury": 940,
+              "superior_luxury": 1170
+            },
+            "6-7": {
+              "economy": 750,
+              "comfort": 820,
+              "luxury": 910,
+              "superior_luxury": 1130
+            },
+            "srs": {
+              "economy": 150,
+              "comfort": 200,
+              "luxury": 240,
+              "superior_luxury": 300
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -27293,8 +21985,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "meru-national-park-safari-to-diani-beach": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1410,
@@ -27340,102 +22032,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1280,
-              "comfort": 1410,
-              "luxury": 1550,
-              "superior_luxury": 1940
-            },
-            "2": {
-              "economy": 800,
-              "comfort": 880,
-              "luxury": 970,
-              "superior_luxury": 1210
-            },
-            "3": {
-              "economy": 750,
-              "comfort": 830,
-              "luxury": 910,
-              "superior_luxury": 1140
-            },
-            "4": {
-              "economy": 730,
-              "comfort": 800,
-              "luxury": 880,
-              "superior_luxury": 1100
-            },
-            "5": {
-              "economy": 710,
-              "comfort": 780,
-              "luxury": 860,
-              "superior_luxury": 1080
-            },
-            "6-7": {
-              "economy": 690,
-              "comfort": 760,
-              "luxury": 830,
-              "superior_luxury": 1040
-            },
-            "srs": {
-              "economy": 110,
-              "comfort": 140,
-              "luxury": 170,
-              "superior_luxury": 210
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1860,
-              "comfort": 2040,
-              "luxury": 2250,
-              "superior_luxury": 2810
-            },
-            "2": {
-              "economy": 1160,
-              "comfort": 1280,
-              "luxury": 1400,
-              "superior_luxury": 1750
-            },
-            "3": {
-              "economy": 1090,
-              "comfort": 1200,
-              "luxury": 1320,
-              "superior_luxury": 1650
-            },
-            "4": {
-              "economy": 1060,
-              "comfort": 1160,
-              "luxury": 1280,
-              "superior_luxury": 1600
-            },
-            "5": {
-              "economy": 1030,
-              "comfort": 1140,
-              "luxury": 1250,
-              "superior_luxury": 1560
-            },
-            "6-7": {
-              "economy": 1000,
-              "comfort": 1100,
-              "luxury": 1210,
-              "superior_luxury": 1510
-            },
-            "srs": {
-              "economy": 150,
-              "comfort": 200,
-              "luxury": 240,
-              "superior_luxury": 300
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1600,
@@ -27480,9 +22078,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 260
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1860,
+              "comfort": 2040,
+              "luxury": 2250,
+              "superior_luxury": 2810
+            },
+            "2": {
+              "economy": 1160,
+              "comfort": 1280,
+              "luxury": 1400,
+              "superior_luxury": 1750
+            },
+            "3": {
+              "economy": 1090,
+              "comfort": 1200,
+              "luxury": 1320,
+              "superior_luxury": 1650
+            },
+            "4": {
+              "economy": 1060,
+              "comfort": 1160,
+              "luxury": 1280,
+              "superior_luxury": 1600
+            },
+            "5": {
+              "economy": 1030,
+              "comfort": 1140,
+              "luxury": 1250,
+              "superior_luxury": 1560
+            },
+            "6-7": {
+              "economy": 1000,
+              "comfort": 1100,
+              "luxury": 1210,
+              "superior_luxury": 1510
+            },
+            "srs": {
+              "economy": 150,
+              "comfort": 200,
+              "luxury": 240,
+              "superior_luxury": 300
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -27512,8 +22157,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "samburu-ol-pejeta-safari-to-diani-beach": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1580,
@@ -27559,102 +22204,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1440,
-              "comfort": 1580,
-              "luxury": 1740,
-              "superior_luxury": 2180
-            },
-            "2": {
-              "economy": 900,
-              "comfort": 990,
-              "luxury": 1090,
-              "superior_luxury": 1360
-            },
-            "3": {
-              "economy": 850,
-              "comfort": 930,
-              "luxury": 1020,
-              "superior_luxury": 1280
-            },
-            "4": {
-              "economy": 820,
-              "comfort": 900,
-              "luxury": 990,
-              "superior_luxury": 1240
-            },
-            "5": {
-              "economy": 800,
-              "comfort": 880,
-              "luxury": 970,
-              "superior_luxury": 1210
-            },
-            "6-7": {
-              "economy": 770,
-              "comfort": 850,
-              "luxury": 940,
-              "superior_luxury": 1170
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 180,
-              "luxury": 220,
-              "superior_luxury": 280
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2090,
-              "comfort": 2300,
-              "luxury": 2530,
-              "superior_luxury": 3160
-            },
-            "2": {
-              "economy": 1310,
-              "comfort": 1440,
-              "luxury": 1580,
-              "superior_luxury": 1970
-            },
-            "3": {
-              "economy": 1230,
-              "comfort": 1350,
-              "luxury": 1480,
-              "superior_luxury": 1860
-            },
-            "4": {
-              "economy": 1190,
-              "comfort": 1310,
-              "luxury": 1440,
-              "superior_luxury": 1800
-            },
-            "5": {
-              "economy": 1160,
-              "comfort": 1280,
-              "luxury": 1410,
-              "superior_luxury": 1760
-            },
-            "6-7": {
-              "economy": 1120,
-              "comfort": 1230,
-              "luxury": 1360,
-              "superior_luxury": 1700
-            },
-            "srs": {
-              "economy": 200,
-              "comfort": 260,
-              "luxury": 320,
-              "superior_luxury": 410
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1800,
@@ -27699,9 +22250,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 350
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2090,
+              "comfort": 2300,
+              "luxury": 2530,
+              "superior_luxury": 3160
+            },
+            "2": {
+              "economy": 1310,
+              "comfort": 1440,
+              "luxury": 1580,
+              "superior_luxury": 1970
+            },
+            "3": {
+              "economy": 1230,
+              "comfort": 1350,
+              "luxury": 1480,
+              "superior_luxury": 1860
+            },
+            "4": {
+              "economy": 1190,
+              "comfort": 1310,
+              "luxury": 1440,
+              "superior_luxury": 1800
+            },
+            "5": {
+              "economy": 1160,
+              "comfort": 1280,
+              "luxury": 1410,
+              "superior_luxury": 1760
+            },
+            "6-7": {
+              "economy": 1120,
+              "comfort": 1230,
+              "luxury": 1360,
+              "superior_luxury": 1700
+            },
+            "srs": {
+              "economy": 200,
+              "comfort": 260,
+              "luxury": 320,
+              "superior_luxury": 410
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -27731,8 +22329,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "northern-kenya-grand-safari-to-diani-beach": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2550,
@@ -27778,102 +22376,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2320,
-              "comfort": 2550,
-              "luxury": 2810,
-              "superior_luxury": 3510
-            },
-            "2": {
-              "economy": 1450,
-              "comfort": 1600,
-              "luxury": 1750,
-              "superior_luxury": 2190
-            },
-            "3": {
-              "economy": 1360,
-              "comfort": 1500,
-              "luxury": 1650,
-              "superior_luxury": 2060
-            },
-            "4": {
-              "economy": 1320,
-              "comfort": 1450,
-              "luxury": 1600,
-              "superior_luxury": 2000
-            },
-            "5": {
-              "economy": 1290,
-              "comfort": 1420,
-              "luxury": 1560,
-              "superior_luxury": 1950
-            },
-            "6-7": {
-              "economy": 1250,
-              "comfort": 1370,
-              "luxury": 1510,
-              "superior_luxury": 1890
-            },
-            "srs": {
-              "economy": 210,
-              "comfort": 270,
-              "luxury": 330,
-              "superior_luxury": 420
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3360,
-              "comfort": 3700,
-              "luxury": 4070,
-              "superior_luxury": 5090
-            },
-            "2": {
-              "economy": 2100,
-              "comfort": 2310,
-              "luxury": 2540,
-              "superior_luxury": 3180
-            },
-            "3": {
-              "economy": 1980,
-              "comfort": 2170,
-              "luxury": 2390,
-              "superior_luxury": 2990
-            },
-            "4": {
-              "economy": 1910,
-              "comfort": 2100,
-              "luxury": 2320,
-              "superior_luxury": 2890
-            },
-            "5": {
-              "economy": 1870,
-              "comfort": 2060,
-              "luxury": 2260,
-              "superior_luxury": 2830
-            },
-            "6-7": {
-              "economy": 1810,
-              "comfort": 1990,
-              "luxury": 2190,
-              "superior_luxury": 2730
-            },
-            "srs": {
-              "economy": 300,
-              "comfort": 390,
-              "luxury": 480,
-              "superior_luxury": 610
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2900,
@@ -27918,9 +22422,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 530
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3360,
+              "comfort": 3700,
+              "luxury": 4070,
+              "superior_luxury": 5090
+            },
+            "2": {
+              "economy": 2100,
+              "comfort": 2310,
+              "luxury": 2540,
+              "superior_luxury": 3180
+            },
+            "3": {
+              "economy": 1980,
+              "comfort": 2170,
+              "luxury": 2390,
+              "superior_luxury": 2990
+            },
+            "4": {
+              "economy": 1910,
+              "comfort": 2100,
+              "luxury": 2320,
+              "superior_luxury": 2890
+            },
+            "5": {
+              "economy": 1870,
+              "comfort": 2060,
+              "luxury": 2260,
+              "superior_luxury": 2830
+            },
+            "6-7": {
+              "economy": 1810,
+              "comfort": 1990,
+              "luxury": 2190,
+              "superior_luxury": 2730
+            },
+            "srs": {
+              "economy": 300,
+              "comfort": 390,
+              "luxury": 480,
+              "superior_luxury": 610
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -27954,8 +22505,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "3-day-samburu-wildlife-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1140,
@@ -28001,102 +22552,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1040,
-              "comfort": 1140,
-              "luxury": 1260,
-              "superior_luxury": 1570
-            },
-            "2": {
-              "economy": 650,
-              "comfort": 720,
-              "luxury": 790,
-              "superior_luxury": 980
-            },
-            "3": {
-              "economy": 610,
-              "comfort": 670,
-              "luxury": 740,
-              "superior_luxury": 920
-            },
-            "4": {
-              "economy": 590,
-              "comfort": 650,
-              "luxury": 720,
-              "superior_luxury": 890
-            },
-            "5": {
-              "economy": 580,
-              "comfort": 640,
-              "luxury": 700,
-              "superior_luxury": 870
-            },
-            "6-7": {
-              "economy": 560,
-              "comfort": 610,
-              "luxury": 680,
-              "superior_luxury": 850
-            },
-            "srs": {
-              "economy": 110,
-              "comfort": 140,
-              "luxury": 170,
-              "superior_luxury": 210
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1510,
-              "comfort": 1660,
-              "luxury": 1820,
-              "superior_luxury": 2280
-            },
-            "2": {
-              "economy": 940,
-              "comfort": 1040,
-              "luxury": 1140,
-              "superior_luxury": 1430
-            },
-            "3": {
-              "economy": 890,
-              "comfort": 970,
-              "luxury": 1070,
-              "superior_luxury": 1340
-            },
-            "4": {
-              "economy": 860,
-              "comfort": 940,
-              "luxury": 1040,
-              "superior_luxury": 1300
-            },
-            "5": {
-              "economy": 840,
-              "comfort": 920,
-              "luxury": 1010,
-              "superior_luxury": 1270
-            },
-            "6-7": {
-              "economy": 810,
-              "comfort": 890,
-              "luxury": 980,
-              "superior_luxury": 1230
-            },
-            "srs": {
-              "economy": 150,
-              "comfort": 200,
-              "luxury": 240,
-              "superior_luxury": 300
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1300,
@@ -28141,9 +22598,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 260
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1510,
+              "comfort": 1660,
+              "luxury": 1820,
+              "superior_luxury": 2280
+            },
+            "2": {
+              "economy": 940,
+              "comfort": 1040,
+              "luxury": 1140,
+              "superior_luxury": 1430
+            },
+            "3": {
+              "economy": 890,
+              "comfort": 970,
+              "luxury": 1070,
+              "superior_luxury": 1340
+            },
+            "4": {
+              "economy": 860,
+              "comfort": 940,
+              "luxury": 1040,
+              "superior_luxury": 1300
+            },
+            "5": {
+              "economy": 840,
+              "comfort": 920,
+              "luxury": 1010,
+              "superior_luxury": 1270
+            },
+            "6-7": {
+              "economy": 810,
+              "comfort": 890,
+              "luxury": 980,
+              "superior_luxury": 1230
+            },
+            "srs": {
+              "economy": 150,
+              "comfort": 200,
+              "luxury": 240,
+              "superior_luxury": 300
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -28173,8 +22677,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "3-day-ol-pejeta-conservancy-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1090,
@@ -28220,102 +22724,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 990,
-              "comfort": 1090,
-              "luxury": 1200,
-              "superior_luxury": 1500
-            },
-            "2": {
-              "economy": 620,
-              "comfort": 680,
-              "luxury": 750,
-              "superior_luxury": 940
-            },
-            "3": {
-              "economy": 580,
-              "comfort": 640,
-              "luxury": 710,
-              "superior_luxury": 880
-            },
-            "4": {
-              "economy": 560,
-              "comfort": 620,
-              "luxury": 680,
-              "superior_luxury": 850
-            },
-            "5": {
-              "economy": 550,
-              "comfort": 610,
-              "luxury": 670,
-              "superior_luxury": 830
-            },
-            "6-7": {
-              "economy": 530,
-              "comfort": 590,
-              "luxury": 650,
-              "superior_luxury": 810
-            },
-            "srs": {
-              "economy": 110,
-              "comfort": 140,
-              "luxury": 170,
-              "superior_luxury": 210
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1440,
-              "comfort": 1580,
-              "luxury": 1740,
-              "superior_luxury": 2180
-            },
-            "2": {
-              "economy": 900,
-              "comfort": 990,
-              "luxury": 1090,
-              "superior_luxury": 1360
-            },
-            "3": {
-              "economy": 850,
-              "comfort": 930,
-              "luxury": 1020,
-              "superior_luxury": 1280
-            },
-            "4": {
-              "economy": 820,
-              "comfort": 900,
-              "luxury": 990,
-              "superior_luxury": 1240
-            },
-            "5": {
-              "economy": 800,
-              "comfort": 880,
-              "luxury": 970,
-              "superior_luxury": 1210
-            },
-            "6-7": {
-              "economy": 770,
-              "comfort": 850,
-              "luxury": 940,
-              "superior_luxury": 1170
-            },
-            "srs": {
-              "economy": 150,
-              "comfort": 200,
-              "luxury": 240,
-              "superior_luxury": 300
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1240,
@@ -28360,9 +22770,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 260
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1440,
+              "comfort": 1580,
+              "luxury": 1740,
+              "superior_luxury": 2180
+            },
+            "2": {
+              "economy": 900,
+              "comfort": 990,
+              "luxury": 1090,
+              "superior_luxury": 1360
+            },
+            "3": {
+              "economy": 850,
+              "comfort": 930,
+              "luxury": 1020,
+              "superior_luxury": 1280
+            },
+            "4": {
+              "economy": 820,
+              "comfort": 900,
+              "luxury": 990,
+              "superior_luxury": 1240
+            },
+            "5": {
+              "economy": 800,
+              "comfort": 880,
+              "luxury": 970,
+              "superior_luxury": 1210
+            },
+            "6-7": {
+              "economy": 770,
+              "comfort": 850,
+              "luxury": 940,
+              "superior_luxury": 1170
+            },
+            "srs": {
+              "economy": 150,
+              "comfort": 200,
+              "luxury": 240,
+              "superior_luxury": 300
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -28392,8 +22849,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "3-day-aberdares-rainforest-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1020,
@@ -28439,102 +22896,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 930,
-              "comfort": 1020,
-              "luxury": 1120,
-              "superior_luxury": 1400
-            },
-            "2": {
-              "economy": 580,
-              "comfort": 640,
-              "luxury": 700,
-              "superior_luxury": 880
-            },
-            "3": {
-              "economy": 550,
-              "comfort": 600,
-              "luxury": 660,
-              "superior_luxury": 820
-            },
-            "4": {
-              "economy": 530,
-              "comfort": 580,
-              "luxury": 640,
-              "superior_luxury": 800
-            },
-            "5": {
-              "economy": 520,
-              "comfort": 570,
-              "luxury": 620,
-              "superior_luxury": 780
-            },
-            "6-7": {
-              "economy": 500,
-              "comfort": 550,
-              "luxury": 600,
-              "superior_luxury": 750
-            },
-            "srs": {
-              "economy": 110,
-              "comfort": 140,
-              "luxury": 170,
-              "superior_luxury": 210
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1350,
-              "comfort": 1480,
-              "luxury": 1630,
-              "superior_luxury": 2040
-            },
-            "2": {
-              "economy": 840,
-              "comfort": 930,
-              "luxury": 1020,
-              "superior_luxury": 1270
-            },
-            "3": {
-              "economy": 790,
-              "comfort": 870,
-              "luxury": 960,
-              "superior_luxury": 1200
-            },
-            "4": {
-              "economy": 770,
-              "comfort": 840,
-              "luxury": 930,
-              "superior_luxury": 1160
-            },
-            "5": {
-              "economy": 750,
-              "comfort": 820,
-              "luxury": 910,
-              "superior_luxury": 1130
-            },
-            "6-7": {
-              "economy": 720,
-              "comfort": 800,
-              "luxury": 880,
-              "superior_luxury": 1090
-            },
-            "srs": {
-              "economy": 150,
-              "comfort": 200,
-              "luxury": 240,
-              "superior_luxury": 300
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1160,
@@ -28579,9 +22942,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 260
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1350,
+              "comfort": 1480,
+              "luxury": 1630,
+              "superior_luxury": 2040
+            },
+            "2": {
+              "economy": 840,
+              "comfort": 930,
+              "luxury": 1020,
+              "superior_luxury": 1270
+            },
+            "3": {
+              "economy": 790,
+              "comfort": 870,
+              "luxury": 960,
+              "superior_luxury": 1200
+            },
+            "4": {
+              "economy": 770,
+              "comfort": 840,
+              "luxury": 930,
+              "superior_luxury": 1160
+            },
+            "5": {
+              "economy": 750,
+              "comfort": 820,
+              "luxury": 910,
+              "superior_luxury": 1130
+            },
+            "6-7": {
+              "economy": 720,
+              "comfort": 800,
+              "luxury": 880,
+              "superior_luxury": 1090
+            },
+            "srs": {
+              "economy": 150,
+              "comfort": 200,
+              "luxury": 240,
+              "superior_luxury": 300
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -28611,8 +23021,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-meru-national-park-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1580,
@@ -28658,102 +23068,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1440,
-              "comfort": 1580,
-              "luxury": 1740,
-              "superior_luxury": 2180
-            },
-            "2": {
-              "economy": 900,
-              "comfort": 990,
-              "luxury": 1090,
-              "superior_luxury": 1360
-            },
-            "3": {
-              "economy": 850,
-              "comfort": 930,
-              "luxury": 1020,
-              "superior_luxury": 1280
-            },
-            "4": {
-              "economy": 820,
-              "comfort": 900,
-              "luxury": 990,
-              "superior_luxury": 1240
-            },
-            "5": {
-              "economy": 800,
-              "comfort": 880,
-              "luxury": 970,
-              "superior_luxury": 1210
-            },
-            "6-7": {
-              "economy": 770,
-              "comfort": 850,
-              "luxury": 940,
-              "superior_luxury": 1170
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 180,
-              "luxury": 220,
-              "superior_luxury": 280
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2090,
-              "comfort": 2300,
-              "luxury": 2530,
-              "superior_luxury": 3160
-            },
-            "2": {
-              "economy": 1310,
-              "comfort": 1440,
-              "luxury": 1580,
-              "superior_luxury": 1970
-            },
-            "3": {
-              "economy": 1230,
-              "comfort": 1350,
-              "luxury": 1480,
-              "superior_luxury": 1860
-            },
-            "4": {
-              "economy": 1190,
-              "comfort": 1310,
-              "luxury": 1440,
-              "superior_luxury": 1800
-            },
-            "5": {
-              "economy": 1160,
-              "comfort": 1280,
-              "luxury": 1410,
-              "superior_luxury": 1760
-            },
-            "6-7": {
-              "economy": 1120,
-              "comfort": 1230,
-              "luxury": 1360,
-              "superior_luxury": 1700
-            },
-            "srs": {
-              "economy": 200,
-              "comfort": 260,
-              "luxury": 320,
-              "superior_luxury": 410
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1800,
@@ -28798,9 +23114,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 350
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2090,
+              "comfort": 2300,
+              "luxury": 2530,
+              "superior_luxury": 3160
+            },
+            "2": {
+              "economy": 1310,
+              "comfort": 1440,
+              "luxury": 1580,
+              "superior_luxury": 1970
+            },
+            "3": {
+              "economy": 1230,
+              "comfort": 1350,
+              "luxury": 1480,
+              "superior_luxury": 1860
+            },
+            "4": {
+              "economy": 1190,
+              "comfort": 1310,
+              "luxury": 1440,
+              "superior_luxury": 1800
+            },
+            "5": {
+              "economy": 1160,
+              "comfort": 1280,
+              "luxury": 1410,
+              "superior_luxury": 1760
+            },
+            "6-7": {
+              "economy": 1120,
+              "comfort": 1230,
+              "luxury": 1360,
+              "superior_luxury": 1700
+            },
+            "srs": {
+              "economy": 200,
+              "comfort": 260,
+              "luxury": 320,
+              "superior_luxury": 410
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -28830,8 +23193,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-samburu-ol-pejeta-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1580,
@@ -28877,102 +23240,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1440,
-              "comfort": 1580,
-              "luxury": 1740,
-              "superior_luxury": 2180
-            },
-            "2": {
-              "economy": 900,
-              "comfort": 990,
-              "luxury": 1090,
-              "superior_luxury": 1360
-            },
-            "3": {
-              "economy": 850,
-              "comfort": 930,
-              "luxury": 1020,
-              "superior_luxury": 1280
-            },
-            "4": {
-              "economy": 820,
-              "comfort": 900,
-              "luxury": 990,
-              "superior_luxury": 1240
-            },
-            "5": {
-              "economy": 800,
-              "comfort": 880,
-              "luxury": 970,
-              "superior_luxury": 1210
-            },
-            "6-7": {
-              "economy": 770,
-              "comfort": 850,
-              "luxury": 940,
-              "superior_luxury": 1170
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 180,
-              "luxury": 220,
-              "superior_luxury": 280
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2090,
-              "comfort": 2300,
-              "luxury": 2530,
-              "superior_luxury": 3160
-            },
-            "2": {
-              "economy": 1310,
-              "comfort": 1440,
-              "luxury": 1580,
-              "superior_luxury": 1970
-            },
-            "3": {
-              "economy": 1230,
-              "comfort": 1350,
-              "luxury": 1480,
-              "superior_luxury": 1860
-            },
-            "4": {
-              "economy": 1190,
-              "comfort": 1310,
-              "luxury": 1440,
-              "superior_luxury": 1800
-            },
-            "5": {
-              "economy": 1160,
-              "comfort": 1280,
-              "luxury": 1410,
-              "superior_luxury": 1760
-            },
-            "6-7": {
-              "economy": 1120,
-              "comfort": 1230,
-              "luxury": 1360,
-              "superior_luxury": 1700
-            },
-            "srs": {
-              "economy": 200,
-              "comfort": 260,
-              "luxury": 320,
-              "superior_luxury": 410
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1800,
@@ -29017,9 +23286,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 350
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2090,
+              "comfort": 2300,
+              "luxury": 2530,
+              "superior_luxury": 3160
+            },
+            "2": {
+              "economy": 1310,
+              "comfort": 1440,
+              "luxury": 1580,
+              "superior_luxury": 1970
+            },
+            "3": {
+              "economy": 1230,
+              "comfort": 1350,
+              "luxury": 1480,
+              "superior_luxury": 1860
+            },
+            "4": {
+              "economy": 1190,
+              "comfort": 1310,
+              "luxury": 1440,
+              "superior_luxury": 1800
+            },
+            "5": {
+              "economy": 1160,
+              "comfort": 1280,
+              "luxury": 1410,
+              "superior_luxury": 1760
+            },
+            "6-7": {
+              "economy": 1120,
+              "comfort": 1230,
+              "luxury": 1360,
+              "superior_luxury": 1700
+            },
+            "srs": {
+              "economy": 200,
+              "comfort": 260,
+              "luxury": 320,
+              "superior_luxury": 410
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -29049,8 +23365,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "4-day-aberdares-ol-pejeta-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1410,
@@ -29096,102 +23412,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1280,
-              "comfort": 1410,
-              "luxury": 1550,
-              "superior_luxury": 1940
-            },
-            "2": {
-              "economy": 800,
-              "comfort": 880,
-              "luxury": 970,
-              "superior_luxury": 1210
-            },
-            "3": {
-              "economy": 750,
-              "comfort": 830,
-              "luxury": 910,
-              "superior_luxury": 1140
-            },
-            "4": {
-              "economy": 730,
-              "comfort": 800,
-              "luxury": 880,
-              "superior_luxury": 1100
-            },
-            "5": {
-              "economy": 710,
-              "comfort": 780,
-              "luxury": 860,
-              "superior_luxury": 1080
-            },
-            "6-7": {
-              "economy": 690,
-              "comfort": 760,
-              "luxury": 830,
-              "superior_luxury": 1040
-            },
-            "srs": {
-              "economy": 140,
-              "comfort": 180,
-              "luxury": 220,
-              "superior_luxury": 280
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 1860,
-              "comfort": 2040,
-              "luxury": 2250,
-              "superior_luxury": 2810
-            },
-            "2": {
-              "economy": 1160,
-              "comfort": 1280,
-              "luxury": 1400,
-              "superior_luxury": 1750
-            },
-            "3": {
-              "economy": 1090,
-              "comfort": 1200,
-              "luxury": 1320,
-              "superior_luxury": 1650
-            },
-            "4": {
-              "economy": 1060,
-              "comfort": 1160,
-              "luxury": 1280,
-              "superior_luxury": 1600
-            },
-            "5": {
-              "economy": 1030,
-              "comfort": 1140,
-              "luxury": 1250,
-              "superior_luxury": 1560
-            },
-            "6-7": {
-              "economy": 1000,
-              "comfort": 1100,
-              "luxury": 1210,
-              "superior_luxury": 1510
-            },
-            "srs": {
-              "economy": 200,
-              "comfort": 260,
-              "luxury": 320,
-              "superior_luxury": 410
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 1600,
@@ -29236,9 +23458,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 350
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 1860,
+              "comfort": 2040,
+              "luxury": 2250,
+              "superior_luxury": 2810
+            },
+            "2": {
+              "economy": 1160,
+              "comfort": 1280,
+              "luxury": 1400,
+              "superior_luxury": 1750
+            },
+            "3": {
+              "economy": 1090,
+              "comfort": 1200,
+              "luxury": 1320,
+              "superior_luxury": 1650
+            },
+            "4": {
+              "economy": 1060,
+              "comfort": 1160,
+              "luxury": 1280,
+              "superior_luxury": 1600
+            },
+            "5": {
+              "economy": 1030,
+              "comfort": 1140,
+              "luxury": 1250,
+              "superior_luxury": 1560
+            },
+            "6-7": {
+              "economy": 1000,
+              "comfort": 1100,
+              "luxury": 1210,
+              "superior_luxury": 1510
+            },
+            "srs": {
+              "economy": 200,
+              "comfort": 260,
+              "luxury": 320,
+              "superior_luxury": 410
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -29268,8 +23537,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "5-day-samburu-aberdares-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 1850,
@@ -29315,102 +23584,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 1680,
-              "comfort": 1850,
-              "luxury": 2030,
-              "superior_luxury": 2540
-            },
-            "2": {
-              "economy": 1050,
-              "comfort": 1160,
-              "luxury": 1270,
-              "superior_luxury": 1590
-            },
-            "3": {
-              "economy": 990,
-              "comfort": 1090,
-              "luxury": 1190,
-              "superior_luxury": 1490
-            },
-            "4": {
-              "economy": 960,
-              "comfort": 1050,
-              "luxury": 1160,
-              "superior_luxury": 1450
-            },
-            "5": {
-              "economy": 930,
-              "comfort": 1030,
-              "luxury": 1130,
-              "superior_luxury": 1410
-            },
-            "6-7": {
-              "economy": 900,
-              "comfort": 990,
-              "luxury": 1090,
-              "superior_luxury": 1370
-            },
-            "srs": {
-              "economy": 180,
-              "comfort": 230,
-              "luxury": 280,
-              "superior_luxury": 350
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 2440,
-              "comfort": 2680,
-              "luxury": 2950,
-              "superior_luxury": 3680
-            },
-            "2": {
-              "economy": 1520,
-              "comfort": 1670,
-              "luxury": 1840,
-              "superior_luxury": 2300
-            },
-            "3": {
-              "economy": 1430,
-              "comfort": 1570,
-              "luxury": 1730,
-              "superior_luxury": 2160
-            },
-            "4": {
-              "economy": 1390,
-              "comfort": 1520,
-              "luxury": 1680,
-              "superior_luxury": 2100
-            },
-            "5": {
-              "economy": 1360,
-              "comfort": 1490,
-              "luxury": 1640,
-              "superior_luxury": 2050
-            },
-            "6-7": {
-              "economy": 1310,
-              "comfort": 1440,
-              "luxury": 1580,
-              "superior_luxury": 1980
-            },
-            "srs": {
-              "economy": 250,
-              "comfort": 330,
-              "luxury": 400,
-              "superior_luxury": 510
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 2100,
@@ -29455,9 +23630,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 440
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2440,
+              "comfort": 2680,
+              "luxury": 2950,
+              "superior_luxury": 3680
+            },
+            "2": {
+              "economy": 1520,
+              "comfort": 1670,
+              "luxury": 1840,
+              "superior_luxury": 2300
+            },
+            "3": {
+              "economy": 1430,
+              "comfort": 1570,
+              "luxury": 1730,
+              "superior_luxury": 2160
+            },
+            "4": {
+              "economy": 1390,
+              "comfort": 1520,
+              "luxury": 1680,
+              "superior_luxury": 2100
+            },
+            "5": {
+              "economy": 1360,
+              "comfort": 1490,
+              "luxury": 1640,
+              "superior_luxury": 2050
+            },
+            "6-7": {
+              "economy": 1310,
+              "comfort": 1440,
+              "luxury": 1580,
+              "superior_luxury": 1980
+            },
+            "srs": {
+              "economy": 250,
+              "comfort": 330,
+              "luxury": 400,
+              "superior_luxury": 510
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -29491,8 +23713,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "7-day-northern-kenya-grand-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 2640,
@@ -29538,102 +23760,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 2400,
-              "comfort": 2640,
-              "luxury": 2900,
-              "superior_luxury": 3630
-            },
-            "2": {
-              "economy": 1500,
-              "comfort": 1650,
-              "luxury": 1820,
-              "superior_luxury": 2270
-            },
-            "3": {
-              "economy": 1410,
-              "comfort": 1550,
-              "luxury": 1710,
-              "superior_luxury": 2130
-            },
-            "4": {
-              "economy": 1370,
-              "comfort": 1500,
-              "luxury": 1650,
-              "superior_luxury": 2060
-            },
-            "5": {
-              "economy": 1340,
-              "comfort": 1470,
-              "luxury": 1620,
-              "superior_luxury": 2020
-            },
-            "6-7": {
-              "economy": 1290,
-              "comfort": 1420,
-              "luxury": 1560,
-              "superior_luxury": 1950
-            },
-            "srs": {
-              "economy": 250,
-              "comfort": 320,
-              "luxury": 390,
-              "superior_luxury": 490
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 3480,
-              "comfort": 3830,
-              "luxury": 4210,
-              "superior_luxury": 5260
-            },
-            "2": {
-              "economy": 2180,
-              "comfort": 2390,
-              "luxury": 2630,
-              "superior_luxury": 3290
-            },
-            "3": {
-              "economy": 2040,
-              "comfort": 2250,
-              "luxury": 2470,
-              "superior_luxury": 3090
-            },
-            "4": {
-              "economy": 1980,
-              "comfort": 2180,
-              "luxury": 2390,
-              "superior_luxury": 2990
-            },
-            "5": {
-              "economy": 1940,
-              "comfort": 2130,
-              "luxury": 2340,
-              "superior_luxury": 2930
-            },
-            "6-7": {
-              "economy": 1870,
-              "comfort": 2060,
-              "luxury": 2260,
-              "superior_luxury": 2830
-            },
-            "srs": {
-              "economy": 360,
-              "comfort": 460,
-              "luxury": 560,
-              "superior_luxury": 710
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 3000,
@@ -29678,9 +23806,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 610
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 3480,
+              "comfort": 3830,
+              "luxury": 4210,
+              "superior_luxury": 5260
+            },
+            "2": {
+              "economy": 2180,
+              "comfort": 2390,
+              "luxury": 2630,
+              "superior_luxury": 3290
+            },
+            "3": {
+              "economy": 2040,
+              "comfort": 2250,
+              "luxury": 2470,
+              "superior_luxury": 3090
+            },
+            "4": {
+              "economy": 1980,
+              "comfort": 2180,
+              "luxury": 2390,
+              "superior_luxury": 2990
+            },
+            "5": {
+              "economy": 1940,
+              "comfort": 2130,
+              "luxury": 2340,
+              "superior_luxury": 2930
+            },
+            "6-7": {
+              "economy": 1870,
+              "comfort": 2060,
+              "luxury": 2260,
+              "superior_luxury": 2830
+            },
+            "srs": {
+              "economy": 360,
+              "comfort": 460,
+              "luxury": 560,
+              "superior_luxury": 710
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },
@@ -29714,8 +23889,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
   "14-day-kenya-tanzania-9-parks-ultimate-safari": {
     "pricing": {
       "seasons": {
-        "shoulder_a": {
-          "dates": "3rd Jan – 31st Mar & 1st Jun – 30th Jun",
+        "low": {
+          "dates": "6th Jan – 30th Apr",
           "rates": {
             "1": {
               "economy": 10030,
@@ -29761,102 +23936,8 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
             }
           }
         },
-        "low": {
-          "dates": "1st Apr – 31st May",
-          "rates": {
-            "1": {
-              "economy": 9120,
-              "comfort": 10030,
-              "luxury": 11040,
-              "superior_luxury": 13790
-            },
-            "2": {
-              "economy": 5700,
-              "comfort": 6270,
-              "luxury": 6900,
-              "superior_luxury": 8620
-            },
-            "3": {
-              "economy": 5360,
-              "comfort": 5890,
-              "luxury": 6480,
-              "superior_luxury": 8100
-            },
-            "4": {
-              "economy": 5190,
-              "comfort": 5710,
-              "luxury": 6280,
-              "superior_luxury": 7850
-            },
-            "5": {
-              "economy": 5070,
-              "comfort": 5580,
-              "luxury": 6140,
-              "superior_luxury": 7670
-            },
-            "6-7": {
-              "economy": 4900,
-              "comfort": 5390,
-              "luxury": 5930,
-              "superior_luxury": 7410
-            },
-            "srs": {
-              "economy": 490,
-              "comfort": 630,
-              "luxury": 770,
-              "superior_luxury": 980
-            }
-          }
-        },
-        "peak": {
-          "dates": "1st Jul – 31st Oct & 16th Dec – 2nd Jan",
-          "rates": {
-            "1": {
-              "economy": 13220,
-              "comfort": 14550,
-              "luxury": 16000,
-              "superior_luxury": 20000
-            },
-            "2": {
-              "economy": 8270,
-              "comfort": 9090,
-              "luxury": 10000,
-              "superior_luxury": 12500
-            },
-            "3": {
-              "economy": 7770,
-              "comfort": 8550,
-              "luxury": 9400,
-              "superior_luxury": 11750
-            },
-            "4": {
-              "economy": 7520,
-              "comfort": 8270,
-              "luxury": 9100,
-              "superior_luxury": 11380
-            },
-            "5": {
-              "economy": 7360,
-              "comfort": 8090,
-              "luxury": 8900,
-              "superior_luxury": 11130
-            },
-            "6-7": {
-              "economy": 7110,
-              "comfort": 7820,
-              "luxury": 8600,
-              "superior_luxury": 10750
-            },
-            "srs": {
-              "economy": 710,
-              "comfort": 910,
-              "luxury": 1120,
-              "superior_luxury": 1420
-            }
-          }
-        },
-        "shoulder_b": {
-          "dates": "1st Nov – 15th Dec",
+        "high": {
+          "dates": "1st May – 30th Jun & 1st Nov – 19th Dec",
           "rates": {
             "1": {
               "economy": 11400,
@@ -29901,9 +23982,56 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
               "superior_luxury": 1230
             }
           }
+        },
+        "peak": {
+          "dates": "1st Jul – 31st Oct, 20th Dec – 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 13220,
+              "comfort": 14550,
+              "luxury": 16000,
+              "superior_luxury": 20000
+            },
+            "2": {
+              "economy": 8270,
+              "comfort": 9090,
+              "luxury": 10000,
+              "superior_luxury": 12500
+            },
+            "3": {
+              "economy": 7770,
+              "comfort": 8550,
+              "luxury": 9400,
+              "superior_luxury": 11750
+            },
+            "4": {
+              "economy": 7520,
+              "comfort": 8270,
+              "luxury": 9100,
+              "superior_luxury": 11380
+            },
+            "5": {
+              "economy": 7360,
+              "comfort": 8090,
+              "luxury": 8900,
+              "superior_luxury": 11130
+            },
+            "6-7": {
+              "economy": 7110,
+              "comfort": 7820,
+              "luxury": 8600,
+              "superior_luxury": 10750
+            },
+            "srs": {
+              "economy": 710,
+              "comfort": 910,
+              "luxury": 1120,
+              "superior_luxury": 1420
+            }
+          }
         }
       },
-      "child_rates": "Children below 3: Free | Children 3-11: 75% of adult rate | Children 12+: Adult rate",
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
       "currency": "USD",
       "note": "Prices per person sharing in double/twin room"
     },

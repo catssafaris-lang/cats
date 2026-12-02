@@ -106,7 +106,7 @@ export const safaris: Safari[] = [
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 690,
+        priceFrom: 760,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1554990772-0bea55d510d5?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -181,7 +181,7 @@ export const safaris: Safari[] = [
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 510,
+        priceFrom: 590,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1623951580603-ecded9e96285?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -352,7 +352,7 @@ export const safaris: Safari[] = [
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 1260,
+        priceFrom: 1430,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1560878625-795ae58990f4?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -442,7 +442,7 @@ export const safaris: Safari[] = [
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 1000,
+        priceFrom: 1120,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1692642943452-529de2d93562?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -1247,7 +1247,7 @@ C.A.T.S invites you to discover the Nairobi that most visitors never see — wil
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 1950,
+        priceFrom: 2210,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1626012789714-02e10ecf14f8?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -1363,7 +1363,7 @@ C.A.T.S invites you to discover the Nairobi that most visitors never see — wil
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 2730,
+        priceFrom: 3090,
         currency: 'USD',
         featured: true,
         type: ['wildlife', 'migration', 'combined'],
@@ -1623,7 +1623,7 @@ C.A.T.S invites you to discover the Nairobi that most visitors never see — wil
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 3870,
+        priceFrom: 4390,
         currency: 'USD',
         featured: true,
         type: ['wildlife', 'long-safari', 'combined', 'migration'],
@@ -1704,7 +1704,7 @@ C.A.T.S invites you to discover the Nairobi that most visitors never see — wil
             'Tips and gratuities',
             'Water sports and optional beach activities',
         ],
-        priceFrom: 770,
+        priceFrom: 870,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -2121,7 +2121,7 @@ Either way, the transition is dramatic — dusty red savannah gives way to tropi
             'Optional: Hot air balloon safari ($460 per person)',
             'Optional: Maasai village visit ($25 per person)',
         ],
-        priceFrom: 2140,
+        priceFrom: 2420,
         currency: 'USD',
         featured: true,
         type: ['nairobi-diani', 'long-safari', 'beach'],
@@ -2314,7 +2314,7 @@ Arrive back at your Diani Beach hotel by early evening — trading Kilimanjaro\'
             'Optional: Hot air balloon safari ($460 per person)',
             'Optional: Maasai village visit ($25 per person)',
         ],
-        priceFrom: 780,
+        priceFrom: 890,
         currency: 'USD',
         featured: true,
         type: ['diani-departure', 'wildlife'],
@@ -2444,7 +2444,7 @@ Either way, the transformation is extraordinary — from red-earth wilderness to
             'Optional: Hot air balloon safari ($460 per person)',
             'Optional: Maasai village visit ($25 per person)',
         ],
-        priceFrom: 1030,
+        priceFrom: 1160,
         currency: 'USD',
         featured: true,
         type: ['diani-departure', 'wildlife'],
@@ -2544,7 +2544,7 @@ By mid-afternoon, you arrive at the coast. The transition from dusty savannah to
             'Optional: Maasai village visit ($25 per person)',
 
             'Diani Beach accommodation and meals after drop-off',        ],
-        priceFrom: 2050,
+        priceFrom: 2330,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -2619,7 +2619,7 @@ By mid-afternoon, you arrive at the coast. The transition from dusty savannah to
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 500,
+        priceFrom: 570,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1627394679177-7e00e6c87ec8?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -2697,7 +2697,7 @@ By mid-afternoon, you arrive at the coast. The transition from dusty savannah to
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 950,
+        priceFrom: 1080,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1728134461975-3e89ba5eaf5d?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -2774,7 +2774,7 @@ By mid-afternoon, you arrive at the coast. The transition from dusty savannah to
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 760,
+        priceFrom: 870,
         currency: 'USD',
         featured: true,
         type: ['masai-mara', 'flight-safari', 'nairobi-departure', 'short-safari'],
@@ -2845,7 +2845,7 @@ By mid-afternoon, you arrive at the coast. The transition from dusty savannah to
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 1060,
+        priceFrom: 1220,
         currency: 'USD',
         featured: true,
         type: ['flight-safari', 'amboseli', 'short-safari'],
@@ -2926,7 +2926,7 @@ By mid-afternoon, you arrive at the coast. The transition from dusty savannah to
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 1030,
+        priceFrom: 1160,
         currency: 'USD',
         image: "https://images.unsplash.com/photo-1710237703460-31a52cd6117a?w=800&auto=format&fit=crop&q=80",
         gallery: [
@@ -3022,7 +3022,7 @@ Enjoy a final leisurely breakfast at your beach resort as the morning sunlight d
             'Tips and gratuities',
             'Water sports and optional beach activities',
         ],
-        priceFrom: 870,
+        priceFrom: 990,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1646668072507-b2215b873c70?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -3134,7 +3134,7 @@ Enjoy a leisurely final breakfast as the morning light shimmers across the turqu
             'Items and services of a personal nature',
             'Tips and gratuities',
         ],
-        priceFrom: 1110,
+        priceFrom: 1260,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1710200706361-9aca203ec000?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -3211,7 +3211,7 @@ Enjoy a leisurely final breakfast as the morning light shimmers across the turqu
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 950,
+        priceFrom: 1080,
         currency: 'USD',
         image: "https://images.unsplash.com/photo-1634844626847-779930657d3b?w=800&auto=format&fit=crop&q=80",
         gallery: [
@@ -3327,7 +3327,7 @@ Arrive in Nairobi by early afternoon. Your driver drops you at your hotel, the a
             'Optional: Hot air balloon safari ($460 per person)',
             'Optional: Maasai village visit ($25 per person)',
         ],
-        priceFrom: 990,
+        priceFrom: 1120,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1701249812932-642523f9764d?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -3406,7 +3406,7 @@ Arrive in Nairobi by early afternoon. Your driver drops you at your hotel, the a
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 590,
+        priceFrom: 670,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1655981658550-92202cea2756?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -3474,7 +3474,7 @@ Arrive in Nairobi by early afternoon. Your driver drops you at your hotel, the a
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 510,
+        priceFrom: 590,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1629159706659-b6df103d78f1?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -3557,7 +3557,7 @@ Arrive in Nairobi by early afternoon. Your driver drops you at your hotel, the a
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 870,
+        priceFrom: 990,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1504782089538-e9f7ee2d6f3c?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -3649,7 +3649,7 @@ Arrive in Nairobi by early afternoon. Your driver drops you at your hotel, the a
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 1060,
+        priceFrom: 1220,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1763675848693-524da805aaca?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -3746,7 +3746,7 @@ Arrive in Nairobi by early afternoon. Your driver drops you at your hotel, the a
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 1380,
+        priceFrom: 1580,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1641133293394-90f79ea7c600?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -3852,7 +3852,7 @@ Arrive in Nairobi by early afternoon. Your driver drops you at your hotel, the a
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 1700,
+        priceFrom: 1930,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1689479665127-ab53d0598b08?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -3957,7 +3957,7 @@ Arrive in Nairobi by early afternoon. Your driver drops you at your hotel, the a
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 1740,
+        priceFrom: 1970,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1536797485467-3809860ee00a?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -4069,7 +4069,7 @@ Arrive in Nairobi by early afternoon. Your driver drops you at your hotel, the a
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 2090,
+        priceFrom: 2380,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1618149496704-db8b9c49ac62?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -4180,7 +4180,7 @@ Arrive in Nairobi by early afternoon. Your driver drops you at your hotel, the a
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 2020,
+        priceFrom: 2290,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1526226244945-39c5d1d9e61a?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -4296,7 +4296,7 @@ Arrive in Nairobi by early afternoon. Your driver drops you at your hotel, the a
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 2290,
+        priceFrom: 2600,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1633824489397-7becc7c54fb2?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -4412,7 +4412,7 @@ Arrive in Nairobi by early afternoon. Your driver drops you at your hotel, the a
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 2350,
+        priceFrom: 2670,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1605499548019-3ffecf6578de?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -4684,7 +4684,7 @@ By 3:30 PM, the Jeep turns south for the 220 km return. The group is quieter now
     {
         id: 'mara-sky-group-2d',
         slug: '2-day-under-the-mara-sky-group',
-    priceFrom: 690,
+    priceFrom: 710,
         title: "2-Day Masai Mara Group Tour | Rift Valley & Game Drives",
         subtitle: `Unforgettable African Adventure`,
         destination: 'kenya',
@@ -4778,7 +4778,7 @@ You return to the lodge around 9:30 AM for a full breakfast, savoring the last m
     {
         id: 'high-lakes-group-2d',
         slug: '2-day-high-lakes-group',
-    priceFrom: 590,
+    priceFrom: 610,
         title: "2-Day Lake Nakuru Group Tour | Flamingos, Rhinos & Wildlife",
         subtitle: `Unforgettable African Adventure`,
         destination: 'kenya',
@@ -4869,7 +4869,7 @@ After lunch at a lakeside restaurant, your group reboard the Land Cruiser for th
     {
         id: 'wonderland-group-2d',
         slug: '2-day-wonderland-group',
-    priceFrom: 620,
+    priceFrom: 650,
         title: "2-Day Ol Pejeta Group Tour | Big Five & Mt. Kenya Views",
         subtitle: `Unforgettable African Adventure`,
         destination: 'kenya',
@@ -5283,7 +5283,7 @@ You arrive back in Diani or Mombasa between 2:30 and 3:00 PM, the transition fro
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 1180,
+        priceFrom: 1350,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1663483081359-673f41b7490f?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -5309,7 +5309,7 @@ You arrive back in Diani or Mombasa between 2:30 and 3:00 PM, the transition fro
     {
         id: 'endless-mara-3d-group',
         slug: '3-day-endless-mara-group-safari',
-    priceFrom: 920,
+    priceFrom: 960,
         title: "3-Day Masai Mara Group Safari | Big Five Game Drives",
         subtitle: 'Budget Friendly Wildlife Adventure',
         destination: 'kenya',
@@ -5436,7 +5436,7 @@ You arrive back in Diani or Mombasa between 2:30 and 3:00 PM, the transition fro
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 810,
+        priceFrom: 920,
         currency: 'USD',
         featured: false,
         image: "https://images.unsplash.com/photo-1695302938665-1853a2c35994?w=800&auto=format&fit=crop&q=80",
@@ -5523,7 +5523,7 @@ You arrive back in Diani or Mombasa between 2:30 and 3:00 PM, the transition fro
             'Optional hot air balloon safari ($460 per person)',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 1180,
+        priceFrom: 1350,
         currency: 'USD',
         featured: false,
         image: "https://images.unsplash.com/photo-1586398205986-afd1e041db64?w=800&auto=format&fit=crop&q=80",
@@ -5905,7 +5905,7 @@ As the 4:00 PM light turns the baobabs to amber, you begin the return journey. T
             'Tanzania visa',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 1030,
+        priceFrom: 1160,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1600489574862-573fc717f032?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -5995,7 +5995,7 @@ As the 4:00 PM light turns the baobabs to amber, you begin the return journey. T
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-        priceFrom: 1940,
+        priceFrom: 2200,
         currency: 'USD',
         image: "https://images.unsplash.com/photo-1664270716975-33992d17fdb3?w=800&auto=format&fit=crop&q=80",
         gallery: [
@@ -6160,7 +6160,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tips and gratuities',
             'Optional: Maasai village visit ($25 per person)',
         ],
-        priceFrom: 460,
+        priceFrom: 490,
         currency: 'USD',
         featured: false,
         type: ['group-safari', 'diani-departure', 'group', 'short-safari'],
@@ -6776,7 +6776,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tanzania visa',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 1330,
+    priceFrom: 1560,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1765706730243-b8964b3d5692?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -6872,7 +6872,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tanzania visa',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 1590,
+    priceFrom: 1870,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1759219429511-699b955f7339?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -6982,7 +6982,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tanzania visa',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 2460,
+    priceFrom: 2900,
     currency: "USD",
     image: 'https://ik.imagekit.io/axd1riwnv/lioness-masai-mara-kenya_53309734095_o.jpg',
     gallery: [
@@ -7106,7 +7106,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tanzania visa',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 3080,
+    priceFrom: 3630,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1768050945706-ab8853aab0cc?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -7285,7 +7285,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tanzania visa',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 3700,
+    priceFrom: 4350,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1504598318550-17eba1008a68?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -7349,7 +7349,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 890,
+    priceFrom: 1040,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1517960413843-0aee8e2b3285?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -7433,7 +7433,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 1150,
+    priceFrom: 1350,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1636051977954-47224a009ae7?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -7523,7 +7523,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 1410,
+    priceFrom: 1660,
     currency: "USD",
     image: "https://ik.imagekit.io/axd1riwnv/Serengeti-National-Park-Western-part.jpg",
     gallery: [
@@ -7619,7 +7619,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 1760,
+    priceFrom: 2070,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1503917988258-f87a78e3c995?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -7721,7 +7721,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 2110,
+    priceFrom: 2490,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1518709766631-a6a7f45921c3?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -7810,7 +7810,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 1150,
+    priceFrom: 1350,
     currency: "USD",
     image: 'https://ik.imagekit.io/axd1riwnv/Masai_Mara_National_Reserve_112.jpg',
     gallery: [
@@ -7874,7 +7874,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 1330,
+    priceFrom: 1560,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1611519183412-4db57afd1ab1?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -7938,7 +7938,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 1760,
+    priceFrom: 2070,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -8038,7 +8038,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 1940,
+    priceFrom: 2280,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1534759846116-5799c33ce22a?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -8145,7 +8145,7 @@ Arrive back in Diani by early afternoon — the perfect time to swap safari boot
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 2290,
+    priceFrom: 2690,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -8245,7 +8245,7 @@ Arrive at Diani Beach by mid-afternoon. The transition is instant and stunning �
             'Optional: Maasai village visit ($25 per person)',
 
             'Diani Beach accommodation and meals after drop-off',        ],
-    priceFrom: 2030,
+    priceFrom: 2390,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1667935837291-1dc178866251?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -8359,7 +8359,7 @@ Either way, the transition is sweeping — dusty red bush gives way to tropical 
             'Optional: Hot air balloon safari ($460 per person)',
             'Optional: Maasai village visit ($25 per person)',
         ],
-    priceFrom: 1590,
+    priceFrom: 1870,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1732548314474-2aff3b4e8e55?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -8464,7 +8464,7 @@ Either way, the transition is sweeping — dusty red bush gives way to tropical 
       'Optional: Hot air balloon safari ($460 per person)',
       'Optional: Maasai village visit ($25 per person)',
         ],
-    priceFrom: 2810,
+    priceFrom: 3320,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -8575,7 +8575,7 @@ Either way, the transition is sweeping — dusty red bush gives way to tropical 
       'Optional: Hot air balloon safari ($460 per person)',
       'Optional: Maasai village visit ($25 per person)',
         ],
-    priceFrom: 3440,
+    priceFrom: 4040,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1605712265194-7d576d166941?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -8637,7 +8637,7 @@ Either way, the transition is sweeping — dusty red bush gives way to tropical 
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 1240,
+    priceFrom: 1460,
     currency: "USD",
         image: "https://images.pexels.com/photos/3608042/pexels-photo-3608042.jpeg?auto=compress&cs=tinysrgb&w=800",
         gallery: [
@@ -8693,7 +8693,7 @@ Either way, the transition is sweeping — dusty red bush gives way to tropical 
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 1850,
+    priceFrom: 2180,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1746460488333-270bbfc60f27?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -8758,7 +8758,7 @@ Either way, the transition is sweeping — dusty red bush gives way to tropical 
             'Tips and gratuities',
             'Optional Maasai village visit ($25 per person)',
         ],
-    priceFrom: 2640,
+    priceFrom: 3110,
     currency: "USD",
     image: "https://images.unsplash.com/photo-1597863502867-d00531fad9b7?w=800&auto=format&fit=crop&q=80",
     gallery: [
@@ -8981,7 +8981,7 @@ By mid-afternoon you can choose a final highlight: deep-sea fishing beyond the r
             'Tips and gratuities',
             'Optional: Maasai village visit ($25 per person)',
         ],
-        priceFrom: 540,
+        priceFrom: 610,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1658926342182-512ff6dcc08e?w=800&q=80',
         gallery: [
@@ -9109,7 +9109,7 @@ The transformation is extraordinary — from red-earth wilderness to white-sand 
             'Optional: Hot air balloon safari ($460 per person)',
             'Optional: Maasai village visit ($25 per person)',
         ],
-        priceFrom: 770,
+        priceFrom: 875,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1456926631375-92c8ce872def?w=800&q=80',
         gallery: [
@@ -9241,7 +9241,7 @@ The transformation is extraordinary — from volcanic wilderness to white-sand p
             'Optional: Hot air balloon safari ($460 per person)',
             'Optional: Maasai village visit ($25 per person)',
         ],
-        priceFrom: 740,
+        priceFrom: 840,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1739703213318-acc03d446981?w=800&q=80',
         gallery: [
@@ -9379,7 +9379,7 @@ Either way, your grand safari ends where the Indian Ocean begins — white coral
             'Optional: Hot air balloon safari ($460 per person)',
             'Optional: Maasai village visit ($25 per person)',
         ],
-        priceFrom: 950,
+        priceFrom: 1075,
         currency: 'USD',
         image: 'https://ik.imagekit.io/axd1riwnv/tsavo-east-national-park-1.jpg',
         gallery: [
@@ -9473,7 +9473,7 @@ Arrive back at your beach hotel by late afternoon — perfect timing for a sunse
             'Items and services of a personal nature',
             'Tips and gratuities',
         ],
-        priceFrom: 380,
+        priceFrom: 430,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80',
         gallery: [
@@ -9809,7 +9809,7 @@ Arrive in Nairobi by early afternoon. Your driver drops you at your hotel, JKIA 
             'Laundry services',
             'Optional activities not mentioned in itinerary'
         ],
-        priceFrom: 560,
+        priceFrom: 650,
         currency: 'USD',
         image: 'https://ik.imagekit.io/axd1riwnv/Tsavo-national-park-elephants-at-waterhole-64984306.jpg',
         gallery: [
@@ -9940,7 +9940,7 @@ Arrive in Nairobi by midday. Your driver drops you at your hotel, JKIA airport, 
             'Laundry services',
             'Optional activities not mentioned in itinerary'
         ],
-        priceFrom: 1020,
+        priceFrom: 1190,
         currency: 'USD',
         image: 'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800&auto=format&fit=crop&q=80',
         gallery: [
@@ -10253,7 +10253,7 @@ The highway climbs through the escarpment and descends toward Nairobi through th
             'Optional: Hot air balloon safari ($460 per person)',
             'Optional: Maasai village visit ($25 per person)'
         ],
-        priceFrom: 1450,
+        priceFrom: 1470,
         currency: 'USD',
         image: 'https://ik.imagekit.io/axd1riwnv/Wildebeest-migration-at-Mara-River.jpg',
         gallery: [
@@ -10450,7 +10450,7 @@ The highway climbs through the escarpment toward Nairobi. Arrive by early aftern
             'Optional: Hot air balloon safari ($460 per person)',
             'Optional: Maasai village visit ($25 per person)'
         ],
-        priceFrom: 1860,
+        priceFrom: 1890,
         currency: 'USD',
         image: 'https://ik.imagekit.io/axd1riwnv/Kenya-14517-scaled.webp',
         gallery: [
@@ -10509,7 +10509,7 @@ The highway climbs through the escarpment toward Nairobi. Arrive by early aftern
             'Rare sable antelope sighting',
             'Sheldrick Falls rainforest hike',
             'Shared 4x4 Land Cruiser Jeep',
-            'Daily departures from Diani'
+            'Departs from Diani, subject to availability (min. 7)'
         ],
         description: `Escape the beach for a day and plunge into the lush coastal rainforest of Shimba Hills National Reserve — the only place in Kenya to spot the endangered sable antelope. Trek through dripping canopy trails to Sheldrick Falls, scan treetops for Angola colobus monkeys, and watch elephants navigate forest clearings. Just 30 minutes from Diani, this is the perfect group-friendly nature break between beach days.`,
         itinerary: [
@@ -10698,7 +10698,7 @@ Afternoon game drive targets lion country in the southern circuits. Tsavo's lion
                 meals: ['Breakfast', 'Lunch'],
             }
         ],
-        priceFrom: 230,
+        priceFrom: 460,
         image: 'https://ik.imagekit.io/axd1riwnv/Tsavo-National-Park-1.jpg',
         gallery: [
             'https://ik.imagekit.io/axd1riwnv/yellow-billed-stork-tsavo-east-national-park-kenya_28869967742_o.jpg',
@@ -10808,7 +10808,7 @@ Stop for lunch en route. The landscape gradually transitions from dry savannah b
                 meals: ['Breakfast', 'Lunch'],
             }
         ],
-        priceFrom: 340,
+        priceFrom: 680,
         image: 'https://ik.imagekit.io/axd1riwnv/amboseli.jpg',
         gallery: [
             'https://ik.imagekit.io/axd1riwnv/Tsavo-national-park-animals.jpg',
@@ -10928,7 +10928,7 @@ Stop for lunch en route. Ascend the Rift Valley escarpment with final views acro
                 meals: ['Breakfast'],
             }
         ],
-        priceFrom: 500,
+        priceFrom: 610,
         image: 'https://ik.imagekit.io/axd1riwnv/Masai-Mara-Kenya-wildlife-and-wildebeest-migration-safari-tour-packages.jpg',
         gallery: [
             'https://ik.imagekit.io/axd1riwnv/topi-damaliscus-lunatus-and-newborn-masai-mara-national-reserve-kenya_53283693000_o.jpg',
@@ -16260,7 +16260,7 @@ Travelling by road from Nairobi, you will cross the equator and ascend through t
   destination: 'kenya',
   duration: 3,
   durationUnit: 'days',
-  priceFrom: 550,
+  priceFrom: 610,
     currency: 'USD',
     image: 'https://ik.imagekit.io/axd1riwnv/lions-samburu-national-reserve-kenya_28689039810_o.jpg',
   gallery: [
@@ -16334,7 +16334,7 @@ This short safari is perfect for wildlife enthusiasts and conservation-minded tr
   destination: 'kenya',
   duration: 3,
   durationUnit: 'days',
-  priceFrom: 550,
+  priceFrom: 590,
     currency: 'USD',
     image: 'https://ik.imagekit.io/axd1riwnv/white-rhino-ol-pejeta-conservancy-kenya_28974842185_o.jpg',
   gallery: [
@@ -16410,7 +16410,7 @@ A highlight of this safari is a night at a legendary tree lodge, where you watch
   destination: 'kenya',
   duration: 3,
   durationUnit: 'days',
-  priceFrom: 500,
+  priceFrom: 550,
     currency: 'USD',
     image: 'https://ik.imagekit.io/axd1riwnv/d2d9b244-76f4-4139-8e6b-e12633514bc3_4-day-nairobi-aberdare-national-park-safari-medium.webp',
   gallery: [
@@ -16483,7 +16483,7 @@ The diversity of habitats — from riverine forest and swamp to open savannah an
   destination: 'kenya',
   duration: 4,
   durationUnit: 'days',
-  priceFrom: 700,
+  priceFrom: 850,
     currency: 'USD',
     image: 'https://images.pexels.com/photos/631292/pexels-photo-631292.jpeg',
   gallery: [
@@ -16728,7 +16728,7 @@ This multi-park itinerary is designed for travellers who want depth and diversit
   destination: 'kenya',
   duration: 5,
   durationUnit: 'days',
-  priceFrom: 950,
+  priceFrom: 990,
     currency: 'USD',
     image: 'https://ik.imagekit.io/axd1riwnv/elephant-profile-samburu-national-reserve-kenya_28358401853_o.jpg',
   gallery: [
@@ -17033,7 +17033,7 @@ Across seven days, you will witness Kenya's staggering ecological diversity: fro
             'Personal expenses and souvenirs',
             'Anything not listed under inclusions',
         ],
-        priceFrom: 4080,
+        priceFrom: 5390,
         currency: 'USD',
         image: 'https://ik.imagekit.io/axd1riwnv/3-days-nairobi-to-amboseli-national-park-safari_20260106134854.webp',
         gallery: [
@@ -17170,7 +17170,7 @@ Across seven days, you will witness Kenya's staggering ecological diversity: fro
             'Optional hot air balloon flight over the Masai Mara',
             'Optional Maasai village visit',
         ],
-        priceFrom: 1990,
+        priceFrom: 2330,
         currency: 'USD',
         image: 'https://ik.imagekit.io/axd1riwnv/Kenya_MasaiMara_GreatPlainsMaraPlains_WildlifeCheetah1.jpg',
         gallery: [

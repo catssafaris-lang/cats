@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import type { ReactNode } from 'react';
 import type { Safari } from '@/data/safaris';
+import CardBookButton from './CardBookButton';
 
 export interface SafariGroup {
   title: string;
@@ -37,19 +38,20 @@ interface Props {
 }
 
 function SafariCard({ safari, destination }: { safari: Safari; destination: string }) {
+  const isGroup = /group|joining/i.test(`${safari.slug} ${safari.title}`) || (safari.type || []).some((t) => /group/.test(t));
   return (
-    <article className="overflow-hidden rounded-2xl bg-white shadow-md transition hover:shadow-xl">
+    <article className="flex flex-col overflow-hidden rounded-2xl bg-white shadow-md transition hover:shadow-xl">
       <Link href={`/safari/${safari.slug}`} className="group block">
         <div className="relative h-56 overflow-hidden">
           <Image
             src={safari.image}
-            alt={safari.title}
+            alt={`${safari.title} – ${safari.destination || destination}`}
             fill
             className="object-cover transition duration-500 group-hover:scale-105"
             sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
           />
-          <span className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-[var(--forest-canopy)]">
-            {safari.destination || destination}
+          <span className={`absolute left-4 top-4 rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white ${isGroup ? 'bg-[var(--logo-sage)]' : 'bg-[var(--sunset-bronze)]'}`}>
+            {isGroup ? 'Group Joining Tour' : 'Private Tour'}
           </span>
           <span className="absolute right-4 top-4 rounded-full bg-[var(--golden-savannah)] px-3 py-1 text-xs font-semibold text-white">
             {safari.duration} {safari.durationUnit}
@@ -60,12 +62,14 @@ function SafariCard({ safari, destination }: { safari: Safari; destination: stri
             {safari.title}
           </h3>
           <p className="mt-2 text-sm text-stone-500">{safari.parks.join(' • ')}</p>
-          <div className="mt-6 flex items-center justify-between gap-4">
-            <p className="text-lg font-bold text-[var(--cats-green)]">From ${safari.priceFrom.toLocaleString()}</p>
-            <span className="text-sm font-semibold text-[var(--golden-savannah)]">Learn More</span>
-          </div>
+          <p className="mt-6 text-lg font-bold text-[var(--cats-green)]">From US${safari.priceFrom.toLocaleString()} <span className="text-xs font-normal text-stone-500">per person</span></p>
+          <p className="mt-1 text-xs text-stone-500">{isGroup ? 'Min. 7 travellers · subject to availability · varies by season' : 'Private vehicle · price varies by season & group size'}</p>
         </div>
       </Link>
+      <div className="mt-auto grid grid-cols-2 gap-2 px-6 pb-6">
+        <Link href={`/safari/${safari.slug}`} className="rounded-lg border border-[var(--golden-savannah)] px-3 py-2.5 text-center text-sm font-semibold text-[var(--cats-green)] transition hover:bg-[var(--warm-ivory)]">View Safari</Link>
+        <CardBookButton slug={safari.slug} title={safari.title} type={safari.type} highlights={(safari.highlights || []).slice(0, 4)} className="rounded-lg bg-[#856d3c] px-3 py-2.5 text-sm font-semibold text-white transition hover:bg-[#6d5a33]" />
+      </div>
     </article>
   );
 }

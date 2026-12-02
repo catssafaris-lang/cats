@@ -18,7 +18,7 @@ const faqs = [
   { q: 'How is a group tour different from a private tour?', a: 'Group tours share a vehicle and follow a fixed programme, often on set departure days. Private tours give your party its own vehicle and flexible timings. Every C.A.T.S tour card is labelled Group Joining Tour or Private Tour so you can choose easily.' },
   { q: 'Are group tours good for solo travellers?', a: 'Yes. Group joining safaris are one of the most affordable ways for solo travellers to see Kenya, and you travel with like-minded people.' },
   { q: 'How many people are in a group safari vehicle?', a: 'Group numbers vary by vehicle and date. Every guest has a window seat in our safari vehicles. Ask us about the expected group size for your departure date.' },
-  { q: 'Do group tours run on fixed dates?', a: 'Many group tours run on set departure days, subject to a minimum number of travellers. Send us your preferred date and we will confirm availability within 24 hours.' },
+  { q: 'Do group tours run on fixed dates?', a: 'Group joining departures are subject to availability, with a minimum of 7 travellers. Each departure is confirmed once the final number of citizens, residents and non-residents is known. Send us your preferred date and we will confirm availability within 24 hours.' },
   { q: 'Is there a Nairobi National Park group tour?', a: 'Yes. Our Nairobi National Park half-day group tour is a shared game drive from Nairobi, a budget-friendly way to see the park close to the city.' },
   { q: 'Can I join a Masai Mara group safari from Nairobi?', a: 'Yes. Our Masai Mara group safaris start and end in Nairobi with shared transport, game drives and accommodation as listed on each package.' },
   { q: 'Do you offer group safaris from Diani Beach and Mombasa?', a: 'Yes. Group tours from the coast include Shimba Hills, Tsavo East, Tsavo West and Amboseli, with pickup from Diani and Mombasa hotels as stated on each package.' },
@@ -41,7 +41,8 @@ export default function Page() {
       h1="Group Joining Safaris & Budget Group Tours in Kenya"
       heroImage={hero} heroAlt="Group joining safari vehicle on a Kenya game drive"
       lead="Share the vehicle, share the cost, share the adventure. Affordable group safaris from Nairobi and the Kenya coast, ideal for solo travellers, couples and friends."
-      trust={['Shared Vehicle · Lower Cost', 'Window Seat for Every Guest', '24-Hour Reply · WhatsApp Instant', 'Deposit from 20% Confirms']}
+      trust={['Shared Vehicle · Lower Cost', 'Minimum 7 Travellers · Subject to Availability', '24-Hour Reply · WhatsApp Instant', 'Deposit from 20% Confirms']}
+      notice="Group joining departures are subject to availability, with a minimum of 7 travellers. Each departure is confirmed once the final number of citizens, residents and non-residents is known. Prices are per person and vary by season."
       intro={[
         'Group joining safaris are the most budget-friendly way to experience Kenya\'s wildlife. You travel with other guests in a shared safari vehicle, following a set itinerary with an experienced driver-guide, and the cost of the vehicle and guide is shared across the group.',
         'Below you will find every C.A.T.S group tour, grouped by where it starts: Nairobi or the Kenya coast (Diani and Mombasa). Prefer your own vehicle and flexible timings? See our private tours.',

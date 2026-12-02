@@ -128,12 +128,6 @@ export default async function SafariDetailPage({ params }: { params: Promise<Par
                                 addressLocality: 'Nairobi',
                                 addressCountry: 'KE',
                             },
-                            aggregateRating: {
-                                '@type': 'AggregateRating',
-                                ratingValue: '4.9',
-                                reviewCount: '47',
-                                bestRating: '5',
-                            },
                         },
                         offers: {
                             '@type': 'Offer',
@@ -520,7 +514,7 @@ export default async function SafariDetailPage({ params }: { params: Promise<Par
                             <PricingTable slug={safari.slug} />
                             {safariPricing[safari.slug] && (
                                 <div className="mt-4 rounded-xl border-l-4 border-[#a68b52] bg-[#f7f4ed] px-5 py-4 text-sm text-gray-700">
-                                    <strong className="text-[#2d3530]">Christmas, New Year (16 Dec – 2 Jan) &amp; Easter:</strong> all festive and Easter holiday safaris are subject to supplements / extra costs, which are confirmed with you upon booking, before any payment.
+                                    <strong className="text-[#2d3530]">Christmas, New Year (20 Dec – 5 Jan) &amp; Easter:</strong> all festive and Easter holiday safaris are subject to supplements / extra costs, which are confirmed with you upon booking, before any payment.
                                 </div>
                             )}
                             {['kenya', 'kenya-tanzania', 'beach'].includes(safari.destination) && safari.durationUnit !== 'hours' && safari.duration > 1 && (

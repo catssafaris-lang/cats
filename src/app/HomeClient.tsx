@@ -13,6 +13,7 @@ interface Slide {
   description: string;
   cta: { label: string; href: string };
   secondary: { label: string; href: string };
+  primary?: boolean;
 }
 
 const destinations = [
@@ -56,7 +57,9 @@ export default function HomeClient({ slides }: { slides: Slide[] }) {
               <div className="mx-auto w-full max-w-7xl px-4 sm:px-8 lg:px-16">
                 <div className="max-w-2xl">
                   <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.15em] text-white backdrop-blur-sm">{slide.tag}</span>
-                  <h1 className="mt-4 sm:mt-6 font-playfair text-3xl font-bold leading-tight text-white sm:text-5xl md:text-6xl lg:text-7xl" style={{ whiteSpace: 'pre-line' }}>{slide.heading}</h1>
+                  {slide.primary
+                    ? <h1 className="mt-4 sm:mt-6 font-playfair text-3xl font-bold leading-tight text-white sm:text-5xl md:text-6xl" style={{ whiteSpace: 'pre-line' }}>{slide.heading}</h1>
+                    : <h2 className="mt-4 sm:mt-6 font-playfair text-3xl font-bold leading-tight text-white sm:text-5xl md:text-6xl lg:text-7xl" style={{ whiteSpace: 'pre-line' }}>{slide.heading}</h2>}
                   <p className="mt-4 sm:mt-5 max-w-xl text-sm leading-relaxed text-white/85 line-clamp-3 sm:line-clamp-none sm:text-lg">{slide.description}</p>
                   <div className="mt-6 sm:mt-8 flex flex-row flex-wrap gap-3 sm:gap-4">
                     <Link href={slide.cta.href} className="rounded-lg bg-[var(--sunset-bronze)] px-5 py-3 text-sm sm:text-base sm:px-8 sm:py-3.5 text-center font-semibold text-white shadow-lg transition hover:bg-[#8c7544] hover:shadow-xl">{slide.cta.label}</Link>
@@ -98,11 +101,6 @@ export default function HomeClient({ slides }: { slides: Slide[] }) {
               </div>
             </div>
           </div>
-        </div>
-        <div className="absolute bottom-6 left-6 z-30 hidden sm:flex flex-wrap gap-4 sm:gap-6 text-sm text-white/70">
-          <span className="flex items-center gap-1.5"><svg className="h-4 w-4 text-[var(--golden-savannah)]" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>4.9 TripAdvisor</span>
-          <span className="flex items-center gap-1.5"><svg className="h-4 w-4 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>Licensed &amp; Insured</span>
-          <span className="flex items-center gap-1.5"><svg className="h-4 w-4 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><circle cx="12" cy="12" r="10" /><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01" /></svg>Eco-Friendly</span>
         </div>
         <div className="absolute bottom-32 right-8 z-30 hidden lg:flex flex-col gap-3">
           {slides.map((slide, i) => (

@@ -28,10 +28,12 @@ export const festiveNairobiTours = () =>
 export interface TourCardData {
   slug: string; title: string; image: string; duration: number; durationUnit: string;
   priceFrom: number; isGroup: boolean; isFlyIn: boolean; parks: string[];
+  type?: string[]; highlights?: string[];
 }
 export const toCard = (s: Safari): TourCardData => ({
   slug: s.slug, title: s.title, image: s.image, duration: s.duration, durationUnit: s.durationUnit,
   priceFrom: s.priceFrom, isGroup: isGroupTour(s), isFlyIn: isFlyIn(s), parks: (s.parks || []).slice(0, 3),
+  type: s.type || [], highlights: (s.highlights || []).slice(0, 4),
 });
 export const durationLabel = (c: { duration: number; durationUnit: string }) =>
   c.durationUnit === 'hours' ? `${c.duration} hours` : c.duration === 1 ? 'Full day' : `${c.duration} days`;

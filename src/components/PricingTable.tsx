@@ -9,10 +9,9 @@ interface PricingTableProps {
 }
 
 const seasonLabels: Record<string, { name: string; color: string; bg: string }> = {
-  shoulder_a: { name: 'Shoulder Season (Dry)', color: 'text-amber-700', bg: 'bg-amber-50 border-amber-200' },
-  shoulder_b: { name: 'Short Rains Season', color: 'text-orange-700', bg: 'bg-orange-50 border-orange-200' },
-  peak: { name: 'Peak Season (Migration & Festive)', color: 'text-red-700', bg: 'bg-red-50 border-red-200' },
-  low: { name: 'Green Season (Long Rains)', color: 'text-green-700', bg: 'bg-green-50 border-green-200' },
+  low: { name: 'Low Season', color: 'text-green-700', bg: 'bg-green-50 border-green-200' },
+  high: { name: 'High Season', color: 'text-amber-700', bg: 'bg-amber-50 border-amber-200' },
+  peak: { name: 'Peak Season (Migration, Festive & Easter)', color: 'text-red-700', bg: 'bg-red-50 border-red-200' },
 };
 
 const paxLabels: Record<string, string> = {
@@ -41,7 +40,7 @@ const tierColors: Record<string, string> = {
 
 const seasonColors: Record<string, { text: string; bg: string; badge: string }> = {
   'Low Season': { text: 'text-green-700', bg: 'bg-green-50', badge: 'bg-green-100 text-green-800' },
-  'Shoulder Season A': { text: 'text-amber-700', bg: 'bg-amber-50', badge: 'bg-amber-100 text-amber-800' },
+  'High Season': { text: 'text-amber-700', bg: 'bg-amber-50', badge: 'bg-amber-100 text-amber-800' },
   'Shoulder Season B': { text: 'text-orange-700', bg: 'bg-orange-50', badge: 'bg-orange-100 text-orange-800' },
   'Peak Season': { text: 'text-red-700', bg: 'bg-red-50', badge: 'bg-red-100 text-red-800' },
 };
@@ -497,7 +496,7 @@ export default function PricingTable({ slug }: PricingTableProps) {
         </div>
 
         <p className="mt-3 text-sm text-blue-700 bg-blue-50 px-3 py-2 rounded-lg">
-          📅 {(pricing as any).departures}
+          {(pricing as any).departures}
         </p>
       </div>
     );

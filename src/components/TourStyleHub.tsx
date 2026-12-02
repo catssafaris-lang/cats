@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { durationLabel, type TourCardData } from '@/data/tourStyles';
+import CardBookButton from './CardBookButton';
 
 export interface HubSection { id: string; title: string; intro: string; tours: TourCardData[] }
 export interface HubProps {
@@ -11,23 +12,27 @@ export interface HubProps {
 
 export function TourCard({ t }: { t: TourCardData }) {
   return (
-    <Link href={`/safari/${t.slug}`} className="group flex flex-col overflow-hidden rounded-2xl border border-[var(--savannah-dust)] bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
-      <div className="relative h-52 overflow-hidden">
+    <article className="group flex flex-col overflow-hidden rounded-2xl border border-[var(--savannah-dust)] bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+      <Link href={`/safari/${t.slug}`} className="relative block h-52 overflow-hidden">
         <Image src={t.image} alt={t.title} fill className="object-cover transition-transform duration-500 group-hover:scale-105" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
         <span className={`absolute left-3 top-3 rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white ${t.isGroup ? 'bg-[var(--logo-sage)]' : 'bg-[var(--sunset-bronze)]'}`}>
           {t.isGroup ? 'Group Joining Tour' : 'Private Tour'}
         </span>
         {t.isFlyIn && <span className="absolute right-3 top-3 rounded-full bg-[#2d3530]/85 px-3 py-1 text-[11px] font-semibold text-white">Fly-in</span>}
-      </div>
+      </Link>
       <div className="flex flex-1 flex-col p-5">
-        <h3 className="font-serif text-lg font-bold leading-snug text-[var(--deep-jungle)] line-clamp-2">{t.title}</h3>
+        <h3 className="font-serif text-lg font-bold leading-snug text-[var(--deep-jungle)] line-clamp-2"><Link href={`/safari/${t.slug}`} className="hover:text-[var(--sunset-bronze)]">{t.title}</Link></h3>
         <p className="mt-2 text-sm text-stone-600">{durationLabel(t)}{t.parks.length ? ` · ${t.parks.join(', ')}` : ''}</p>
-        <div className="mt-auto flex items-end justify-between pt-4">
-          <p className="text-sm text-stone-500">From <span className="text-lg font-bold text-[var(--deep-jungle)]">US${t.priceFrom.toLocaleString()}</span></p>
-          <span className="rounded-lg bg-[var(--sunset-bronze)] px-4 py-2 text-xs font-semibold text-white transition group-hover:bg-[#8c7544]">Book This Safari</span>
+        <div className="mt-auto pt-4">
+          <p className="text-sm text-stone-500">From <span className="text-lg font-bold text-[var(--deep-jungle)]">US${t.priceFrom.toLocaleString()}</span> <span className="text-xs">per person</span></p>
+          <p className="mt-1 text-[11px] leading-snug text-stone-500">{t.isGroup ? 'Min. 7 travellers · subject to availability · varies by season' : 'Private vehicle · price varies by season & group size'}</p>
+          <div className="mt-3 grid grid-cols-2 gap-2">
+            <Link href={`/safari/${t.slug}`} className="rounded-lg border border-[var(--sunset-bronze)] px-3 py-2 text-center text-xs font-semibold text-[var(--deep-jungle)] transition hover:bg-[var(--warm-ivory)]">View Safari</Link>
+            <CardBookButton slug={t.slug} title={t.title} type={t.type} highlights={t.highlights} className="rounded-lg bg-[#856d3c] px-3 py-2 text-xs font-semibold text-white transition hover:bg-[#6d5a33]" />
+          </div>
         </div>
       </div>
-    </Link>
+    </article>
   );
 }
 

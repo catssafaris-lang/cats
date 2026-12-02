@@ -1,10 +1,9 @@
-import { Sun, Cloud, CloudRain, Leaf } from 'lucide-react';
+import { Sun, Cloud, Leaf } from 'lucide-react';
 
 const seasons = [
-  { name: 'Peak Season', months: 'Jul – Oct & Dec – Mar', icon: Sun, color: 'text-red-600', bg: 'bg-red-50 border-red-200', desc: 'Best wildlife viewing. Great Migration in the Mara (Jul–Oct). Dry weather, sparse vegetation makes animals easy to spot.' },
-  { name: 'Shoulder A', months: 'Jan – Mar', icon: Leaf, color: 'text-amber-600', bg: 'bg-amber-50 border-amber-200', desc: 'Calving season in the Serengeti. Good birding. Pleasant weather with occasional showers.' },
-  { name: 'Shoulder B', months: 'Jun', icon: Cloud, color: 'text-orange-600', bg: 'bg-orange-50 border-orange-200', desc: 'Transition to dry season. Fewer crowds, good rates. Early migration movements begin.' },
-  { name: 'Low Season', months: 'Apr – May & Nov', icon: CloudRain, color: 'text-green-600', bg: 'bg-green-50 border-green-200', desc: 'Long rains (Apr–May) and short rains (Nov). Lowest prices. Lush landscapes, excellent birding, newborn animals.' },
+  { name: 'Low Season', months: '6 Jan – 30 Apr', icon: Leaf, color: 'text-green-600', bg: 'bg-green-50 border-green-200', desc: 'Our best-value rates. January to March is usually warm and dry with good game viewing; the long rains commonly begin in April, bringing green landscapes and fewer vehicles. Calving in the southern Serengeti (Tanzania) is usually around January to March, depending on rainfall.' },
+  { name: 'High Season', months: '1 May – 30 Jun & 1 Nov – 19 Dec', icon: Cloud, color: 'text-amber-600', bg: 'bg-amber-50 border-amber-200', desc: 'May can still be wet; June turns drier as the bush thins. November brings the short rains, usually as brief afternoon showers. Good game viewing with fewer visitors than peak season.' },
+  { name: 'Peak Season', months: '1 Jul – 31 Oct, 20 Dec – 5 Jan & Easter', icon: Sun, color: 'text-red-600', bg: 'bg-red-50 border-red-200', desc: 'Dry-season game viewing and the Great Migration, which is usually in the Masai Mara from about July to October (timing depends on rainfall). Includes the Christmas, New Year and Easter holidays, when supplements apply. Peak-season bookings are non-refundable under our Booking Terms.' },
 ];
 
 export default function SeasonGuide() {

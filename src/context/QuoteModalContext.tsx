@@ -264,6 +264,7 @@ export function QuoteModalProvider({ children }: { children: ReactNode }) {
       });
       if (res.ok) {
         setSubmitted(true);
+        try { (window as any).gtag?.('event', 'generate_lead', { form_name: isExcursion ? 'excursion_booking' : 'safari_booking', package_name: packageName }); } catch {}
       } else {
         alert('Submission failed. Please try again or email us directly at bookings@catssafaris.com');
       }
@@ -551,6 +552,9 @@ export function QuoteModalProvider({ children }: { children: ReactNode }) {
                   Book This Safari
                 </button>
 
+                <p className="text-center text-xs text-stone-600">
+                  By sending this request you agree to our <a href="/travel-info/booking-terms" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#856d3c] underline">Booking Terms &amp; Conditions</a>, including deposits, seasons and cancellation rules.
+                </p>
                 <p className="text-center text-xs text-stone-400">
                   Reply within 24 hours · No commitment · Deposit from 20% only when you confirm · WhatsApp +254 723 951 388 for instant help
                 </p>

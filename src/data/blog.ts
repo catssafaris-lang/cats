@@ -2545,12 +2545,11 @@ Longer safaris offer better per-day value. A 7-day safari typically costs less p
 
 Kenya has distinct high and low seasons that significantly impact pricing:
 
-- **Peak Season (July–October)**: The Great Migration in the Masai Mara. Highest demand, premium pricing, but spectacular wildlife viewing
-- **High Season (January–February)**: Dry season with excellent wildlife viewing and calving season in the Serengeti
-- **Shoulder Season (June, November)**: Good wildlife, moderate prices, fewer crowds
-- **Low Season (April–May)**: The "long rains" — significantly lower prices, lush landscapes, and surprisingly good wildlife viewing
+- **Peak Season (1 July–31 October, 20 December–5 January and Easter)**: The Great Migration is usually in the Masai Mara from about July to October, plus the Christmas, New Year and Easter holidays. Highest demand and premium pricing; peak-season bookings are non-refundable under our booking terms
+- **High Season (1 May–30 June and 1 November–19 December)**: Good wildlife viewing with fewer visitors; May and November can bring rain showers
+- **Low Season (6 January–30 April)**: Our best-value rates. January to March is usually warm and dry, while April brings the long rains, lush landscapes and fewer vehicles
 
-**Pro tip:** Low season can save you 20–40% on accommodation, and the parks are beautifully green with fewer tourists. Some lodges offer exceptional value during this period.
+**Pro tip:** Travelling in Low Season usually gives the best value, and many lodges offer lower rates during the rains. See our [booking terms](/travel-info/booking-terms) for the full season calendar.
 
 ### Group Size
 
@@ -2647,7 +2646,7 @@ Yes! Day trips to Nairobi National Park start from around $80 per person and off
 Tips are not usually included. Budget approximately $10–$20 per day for your guide and similar for lodge staff.
 
 **When is the cheapest time to safari in Kenya?**
-April and May (the low season) offer the most affordable rates, with savings of 20–40% compared to peak season.
+Our Low Season (6 January–30 April) offers the most affordable rates, with lodge savings commonly 20–40% compared to peak season.
 
 **How far in advance should I book?**
 For peak season (July–October), book 3–6 months ahead. For other times, 1–3 months is usually sufficient, though last-minute deals are sometimes available.
@@ -3255,7 +3254,7 @@ April and May are the long rainy season — often dismissed by travellers, but s
 |--------------|-------------|-----|
 | See the Great Migration | July, August, September | Wildebeest river crossings at peak |
 | Best Big Five sightings | Jan, Feb, June, Oct | Dry grass = easier to spot all animals |
-| Lowest prices / budget | April, May, November | Low season — 40–60% cheaper |
+| Lowest prices / budget | January–April | C.A.T.S Low Season (6 Jan–30 Apr) — best-value rates |
 | Fewest crowds | April, May, January | Off-peak — authentic, peaceful experience |
 | Photography (landscapes) | April–June | Lush green Mara, dramatic skies |
 | Bird watching | November–April | Migratory birds arrive from Europe & Asia |
