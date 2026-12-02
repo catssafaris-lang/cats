@@ -4,8 +4,8 @@ import SafariListingPage from '@/components/SafariListingPage';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Amboseli Safaris | Kenya Elephant Game Drives',
-  description: 'Plan an Amboseli safari in Kenya for close elephant encounters, classic game drives and unforgettable views of Mount Kilimanjaro.',
+  title: 'Amboseli Safari Packages from Nairobi | Elephants & Kilimanjaro',
+  description: 'Amboseli safari packages from Nairobi: private and group joining safaris to see elephant herds beneath Mount Kilimanjaro, with lodge options, per-person prices and Tsavo or Mara combinations.',
   alternates: { canonical: '/kenya-safaris/amboseli' },
 };
 
@@ -22,6 +22,25 @@ export default function Page() {
       heroImage="https://ik.imagekit.io/axd1riwnv/elephants-kilimanjaro-photo-safari-in-amboseli.jpg"
       safaris={filtered}
       destination="kenya"
+      path="/kenya-safaris/amboseli"
+      quickFacts={[
+        { label: 'Location', value: 'Southern Kenya on the Tanzania border, at the foot of Mount Kilimanjaro. Managed by Kenya Wildlife Service (KWS).' },
+        { label: 'By road from Nairobi', value: 'About 230–250 km, usually 4–5 hours via Emali or Namanga.' },
+        { label: 'By air', value: 'About 45 minutes from Wilson Airport, Nairobi, to the Amboseli airstrip.' },
+        { label: 'Known for', value: 'Large elephant families, Kilimanjaro views (clearest early morning), swamp birdlife, lion, buffalo and giraffe.' },
+        { label: 'Ideal length', value: '2–3 days, or combine with Tsavo and the coast, or with the Masai Mara via Nairobi.' },
+        { label: 'Park fees', value: 'KWS conservation fees vary by season and residency; each package page lists whether fees are included.' },
+      ]}
+      guides={[
+        { title: 'Amboseli National Park guide', href: '/blog/amboseli-national-park-safari-guide' },
+        { title: 'KWS park fees explained', href: '/blog/kws-parks-kenya-kws-park-fees' },
+        { title: 'How much does a Kenya safari cost?', href: '/blog/how-much-does-a-kenya-safari-cost' },
+        { title: 'Kenya safari with kids', href: '/blog/kenya-safari-with-kids-complete-guide' },
+        { title: 'Private tours', href: '/private-tours' },
+        { title: 'Group joining tours', href: '/group-tours' },
+        { title: 'Masai Mara safaris', href: '/kenya-safaris/masai-mara' },
+        { title: 'Booking Terms & seasons', href: '/travel-info/booking-terms' },
+      ]}
       introContent={
         <>
           <p>
@@ -31,7 +50,7 @@ export default function Page() {
             scenery in Kenya.
           </p>
           <p>
-            C.A.T.S Safaris has guided travellers through Amboseli for 15 years, running private game drives from
+            C.A.T.S Safaris has guided travellers through Amboseli under a team leader with 15+ years of experience, running private game drives from
             Nairobi and combining the park with{' '}
             <Link href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
               Masai Mara
@@ -49,6 +68,24 @@ export default function Page() {
               safaris from Diani Beach
             </Link>{' '}
             for routes that link Amboseli with the Indian Ocean.
+          </p>
+          <p>
+            <strong>Choosing your Amboseli safari:</strong> two nights give you sunrise and sunset game drives, when
+            Kilimanjaro is most often clear of cloud. Amboseli fits naturally on the road from Nairobi to Tsavo and the
+            coast, so it is easy to continue to Diani by road or the SGR train. Choose a{' '}
+            <Link href="/private-tours" className="text-[var(--forest-canopy)] underline">
+              private tour
+            </Link>{' '}
+            or a{' '}
+            <Link href="/group-tours" className="text-[var(--forest-canopy)] underline">
+              group joining tour
+            </Link>{' '}
+            (minimum 7 travellers, subject to availability). Card prices are per person and vary by season, as set
+            out in our{' '}
+            <Link href="/travel-info/booking-terms" className="text-[var(--forest-canopy)] underline">
+              Booking Terms
+            </Link>
+            .
           </p>
         </>
       }
@@ -78,7 +115,7 @@ export default function Page() {
         {
           question: "Is Amboseli safe for safari visitors?",
           answer:
-            "Amboseli is a well-managed safari destination and is safe when guests follow the guide's instructions and park regulations. Our driver-guides have 15 years of experience reading elephant behaviour and maintaining a respectful distance from elephants, buffalo, lions and other wildlife. Remain inside the Land Cruiser unless the guide approves a safe stop, do not feed animals and use camp escorts after dark where required.",
+            "Amboseli is a well-managed safari destination and is safe when guests follow the guide's instructions and park regulations. Our driver-guides are led by a team leader with 15+ years of experience reading elephant behaviour and maintaining a respectful distance from elephants, buffalo, lions and other wildlife. Remain inside the Land Cruiser unless the guide approves a safe stop, do not feed animals and use camp escorts after dark where required.",
         },
         {
           question: "Is Amboseli suitable for families with children?",

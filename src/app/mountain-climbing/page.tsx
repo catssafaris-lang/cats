@@ -26,7 +26,7 @@ export default function Page() {
             Mount Kilimanjaro rises 5,895 metres above the Tanzanian plains as Africa&apos;s highest peak and the
             world&apos;s tallest free-standing mountain, while Mount Kenya&apos;s jagged twin summits offer a
             technical, less-crowded alternative just across the border in Kenya. C.A.T.S Safaris has organised
-            mountain climbing expeditions on both peaks for 15 years, with experienced guides, porters and mountain
+            mountain climbing expeditions on both peaks under a team leader with 15+ years of experience, with experienced guides, porters and mountain
             cooks supporting every route.
           </p>
           <p>

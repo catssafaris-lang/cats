@@ -28,6 +28,7 @@ export default function Page() {
       heroImage="https://ik.imagekit.io/axd1riwnv/great-wildebeest-migration-masai-mara-kenya_28358405063_o.jpg"
       safaris={filtered}
       destination="kenya"
+      path="/kenya-safaris/extended-safaris"
       introContent={
         <>
           <p>
@@ -44,7 +45,7 @@ export default function Page() {
             and Rift Valley scenery.
           </p>
           <p>
-            C.A.T.S Safaris has run these longer Kenya itineraries for 15 years, pairing each with a private 4x4 Land
+            C.A.T.S Safaris has run these longer Kenya itineraries under a team leader with 15+ years of experience, pairing each with a private 4x4 Land
             Cruiser, an experienced driver-guide and a choice of{' '}
             <Link href="/travel-info/kenya-lodges" className="text-[var(--forest-canopy)] underline">
               lodges and tented camps
@@ -81,7 +82,7 @@ export default function Page() {
         {
           question: "When is the best time for a 5–8 day Kenya safari?",
           answer:
-            "June to October is popular for dry tracks, concentrated wildlife and the Great Migration in the Masai Mara, while January to March often combines green scenery, newborn animals and fewer visitors. The best month depends on whether you prioritise migration, photography, birding, budget or cooler road conditions. C.A.T.S Safaris has guided extended circuits for 15 years and can sequence the parks around your actual dates rather than promising one universal season.",
+            "June to October is popular for dry tracks, concentrated wildlife and the Great Migration in the Masai Mara, while January to March often combines green scenery, newborn animals and fewer visitors. The best month depends on whether you prioritise migration, photography, birding, budget or cooler road conditions. C.A.T.S Safaris has guided extended circuits under a team leader with 15+ years of experience and can sequence the parks around your actual dates rather than promising one universal season.",
         },
         {
           question: "How much does a 5–8 day Kenya safari cost?",

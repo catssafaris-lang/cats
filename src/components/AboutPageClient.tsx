@@ -181,8 +181,8 @@ const adventureActivities = [
 ];
 
 const whyChooseUs = [
-    { title: "100% Locally Owned", desc: "A Nairobi-based company with 15 years in the industry. Your money stays in Africa and supports local communities." },
-    { title: "Trusted Partner Network", desc: "15 years building relationships with the best lodges, tour operators, guides, and transport partners across East Africa." },
+    { title: "100% Locally Owned", desc: "A Nairobi-based team led by a safari professional with 15+ years in the industry. Your money stays in Africa and supports local communities." },
+    { title: "Trusted Partner Network", desc: "Our team leader’s 15+ years building relationships with the best lodges, tour operators, guides, and transport partners across East Africa." },
     { title: "Expert Guides", desc: "Multi-lingual experts who read the bush like a book and bring stories to life." },
     { title: "Fully Customizable", desc: "No two travelers are the same. If you can dream it, we will build it." },
     { title: "Transparent Pricing", desc: "Economy, Comfort, and Luxury tiers. No hidden fees. What you see is what you pay." },
@@ -291,7 +291,7 @@ export default function AboutPageClient() {
                         </h3>
                         <div className="space-y-6 text-lg leading-relaxed text-[var(--color-driftwood)] border-l-2 border-[var(--color-golden-savannah)] pl-6">
                             <p>
-                                Collective African Tours &amp; Safaris (C.A.T.S) is a Nairobi-based safari company with over 15 years of combined safari experience connecting travellers to the best wildlife, adventure, and cultural experiences across East Africa.
+                                Collective African Tours &amp; Safaris (C.A.T.S) is a Nairobi-based safari company whose team leader brings 15+ years of safari experience to connecting travellers to the best wildlife, adventure, and cultural experiences across East Africa.
                             </p>
                             <p>
                                 Our founder spent years as a safari sales consultant — learning every park, lodge, and hidden gem across Kenya and Tanzania. After years of selling someone else&apos;s vision, he founded C.A.T.S to deliver his own — built on firsthand knowledge of what travellers truly want: authentic encounters, seamless logistics, and moments that stay with you forever.
@@ -340,7 +340,7 @@ export default function AboutPageClient() {
                                 To deliver authentic, life-changing African safari experiences through a trusted network of expert local partners.
                             </p>
                             <p className="text-[var(--color-savannah-dust)] leading-relaxed">
-                                At Collective African Tours and Safaris, we connect travellers with the real Africa — its wildlife, cultures, landscapes, and communities. Every safari we plan is built on 15 years of on-the-ground expertise, personal relationships with lodge operators and specialist guides, and a deep commitment to responsible tourism. We ensure every journey is seamless, safe, and unforgettable — whether it is a family game drive in the Masai Mara, a honeymoon balloon ride over the Serengeti, or a unforgettable gorilla trek in Rwanda.
+                                At Collective African Tours and Safaris, we connect travellers with the real Africa — its wildlife, cultures, landscapes, and communities. Every safari we plan is built on our team leader’s 15+ years of on-the-ground expertise, personal relationships with lodge operators and specialist guides, and a deep commitment to responsible tourism. We ensure every journey is seamless, safe, and unforgettable — whether it is a family game drive in the Masai Mara, a honeymoon balloon ride over the Serengeti, or a unforgettable gorilla trek in Rwanda.
                             </p>
                         </div>
 
@@ -363,7 +363,7 @@ export default function AboutPageClient() {
                             {[
                                 {
                                     title: "Expertise & Knowledge",
-                                    desc: "15 years of hands-on safari experience across East Africa. Our founder began as a safari sales consultant before founding C.A.T.S to deliver his own vision of what African travel should be — personal, authentic, and expertly executed. Every recommendation we make is backed by first-hand knowledge of the parks, lodges, routes, and seasons."
+                                    desc: "Team leader with 15+ years of hands-on safari experience across East Africa. Our founder began as a safari sales consultant before founding C.A.T.S to deliver his own vision of what African travel should be — personal, authentic, and expertly executed. Every recommendation we make is backed by first-hand knowledge of the parks, lodges, routes, and seasons."
                                 },
                                 {
                                     title: "Trust & Transparency",

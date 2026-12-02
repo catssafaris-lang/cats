@@ -4,8 +4,8 @@ import SafariListingPage from '@/components/SafariListingPage';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Masai Mara Safaris | Kenya Big Five Game Drives',
-  description: 'Discover Masai Mara safaris with expertly guided Kenya game drives, Big Five wildlife viewing and Great Migration experiences.',
+  title: 'Masai Mara Safari Packages from Nairobi | Private & Group Tours',
+  description: 'Masai Mara safari packages from Nairobi: private and group joining safaris by road or air, lodge and tented-camp options, per-person prices, and Great Migration timing (about July to October).',
   alternates: { canonical: '/kenya-safaris/masai-mara' },
 };
 
@@ -20,6 +20,25 @@ export default function Page() {
       heroImage="https://ik.imagekit.io/axd1riwnv/Masai-Mara-Kenya-wildlife-and-wildebeest-migration-safari-tour-packages.jpg"
       safaris={filtered}
       destination="kenya"
+      path="/kenya-safaris/masai-mara"
+      quickFacts={[
+        { label: 'Location', value: 'South-west Kenya, bordering Tanzania’s Serengeti. Managed by Narok County (not KWS).' },
+        { label: 'By road from Nairobi', value: 'About 260–280 km, usually 5–6 hours including a Great Rift Valley viewpoint stop.' },
+        { label: 'By air', value: 'About 45–60 minutes from Wilson Airport, Nairobi, to a Mara airstrip.' },
+        { label: 'Known for', value: 'Lion, leopard and cheetah, large plains herds, and the Great Migration (about July to October, depending on rains).' },
+        { label: 'Ideal length', value: '3 days minimum; 4–5 days for a relaxed pace, or combine with Lake Nakuru and Naivasha.' },
+        { label: 'Reserve fees', value: 'Set by Narok County and vary by season and residency. Each package page lists whether fees are included.' },
+      ]}
+      guides={[
+        { title: 'Best time to visit the Masai Mara', href: '/blog/best-time-to-visit-masai-mara' },
+        { title: 'Great Migration guide', href: '/blog/great-wildebeest-migration-complete-guide' },
+        { title: 'How much does a Kenya safari cost?', href: '/blog/how-much-does-a-kenya-safari-cost' },
+        { title: 'Best Kenya lodges & camps', href: '/blog/best-safari-lodges-camps-kenya' },
+        { title: 'Private tours', href: '/private-tours' },
+        { title: 'Group joining tours', href: '/group-tours' },
+        { title: 'Masai Mara flight safaris', href: '/kenya-flight-safaris' },
+        { title: 'Booking Terms & seasons', href: '/travel-info/booking-terms' },
+      ]}
       introContent={
         <>
           <p>
@@ -31,10 +50,29 @@ export default function Page() {
           <p>
             Between July and October, the Mara hosts the dramatic river crossings of the Great Migration, as over a
             million wildebeest and zebra cross the crocodile-filled Mara River. C.A.T.S Safaris has guided visitors to
-            these crossings for 15 years, running private game drives from both Nairobi and the reserve&apos;s own
+            these crossings under a team leader with 15+ years of experience, running private game drives from both Nairobi and the reserve&apos;s own
             airstrips for guests booking a{' '}
             <Link href="/kenya-flight-safaris" className="text-[var(--forest-canopy)] underline">
               flight safari
+            </Link>
+.
+          </p>
+          <p>
+            <strong>Choosing your Mara safari:</strong> a 3-day safari gives two nights and about two full days of game
+            drives; four days or more allow a slower pace and a better chance of catching the reserve at its best.
+            Travel by road from Nairobi (a scenic drive via the Great Rift Valley) or fly from Wilson Airport to a Mara
+            airstrip. Choose a{' '}
+            <Link href="/private-tours" className="text-[var(--forest-canopy)] underline">
+              private tour
+            </Link>{' '}
+            for your own vehicle and pace, or a{' '}
+            <Link href="/group-tours" className="text-[var(--forest-canopy)] underline">
+              group joining tour
+            </Link>{' '}
+            to share the vehicle and cost (minimum 7 travellers, subject to availability). Prices on each card are per
+            person and change with the Low, High and Peak seasons set out in our{' '}
+            <Link href="/travel-info/booking-terms" className="text-[var(--forest-canopy)] underline">
+              Booking Terms
             </Link>
             .
           </p>
@@ -77,7 +115,7 @@ export default function Page() {
         {
           question: "Is the Masai Mara safe for visitors?",
           answer:
-            "The Masai Mara is a well-established safari destination, and it is safe when guests follow their guide and camp's instructions. Our professional driver-guides have 15 years of local operating experience and maintain a safe distance from lions, elephants, buffalo and other wildlife. Never leave the vehicle or walk between tents without permission, especially after dark, and use the camp escort service when one is provided.",
+            "The Masai Mara is a well-established safari destination, and it is safe when guests follow their guide and camp's instructions. Our professional driver-guides are led by a team leader with 15+ years of experience and maintain a safe distance from lions, elephants, buffalo and other wildlife. Never leave the vehicle or walk between tents without permission, especially after dark, and use the camp escort service when one is provided.",
         },
         {
           question: "Is a Masai Mara safari suitable for children?",

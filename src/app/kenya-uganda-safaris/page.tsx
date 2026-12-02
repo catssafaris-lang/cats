@@ -67,7 +67,7 @@ export default function KenyaUgandaSafarisPage() {
               tree-climbing lions in Queen Elizabeth National Park.
             </p>
             <p>
-              C.A.T.S Safaris has coordinated cross-border East Africa itineraries for 15 years, handling every
+              C.A.T.S Safaris has coordinated cross-border East Africa itineraries under a team leader with 15+ years of experience, handling every
               gorilla trekking permit, flight connection and lodge booking so the journey between countries feels
               effortless. Most itineraries combine a Kenya wildlife safari with a dedicated multi-day gorilla trekking
               extension in Uganda.
@@ -90,7 +90,7 @@ export default function KenyaUgandaSafarisPage() {
           {
             question: 'How far ahead should I book gorilla trekking Uganda?',
             answer:
-              'We recommend booking six to twelve months ahead for peak dates, specific trekking sectors, family groups and combined Kenya-Uganda safaris. Last-minute permits can occasionally appear, but relying on them risks losing your preferred date or lodge, especially in the drier seasons. CATS has coordinated these journeys for 15 years and confirms the permit before building the flights, transfers and accommodation around it.',
+              'We recommend booking six to twelve months ahead for peak dates, specific trekking sectors, family groups and combined Kenya-Uganda safaris. Last-minute permits can occasionally appear, but relying on them risks losing your preferred date or lodge, especially in the drier seasons. CATS has coordinated these journeys under a team leader with 15+ years of experience and confirms the permit before building the flights, transfers and accommodation around it.',
           },
           {
             question: 'How fit do I need to be for gorilla trekking in Bwindi?',

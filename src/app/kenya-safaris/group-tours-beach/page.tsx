@@ -24,6 +24,7 @@ export default function Page() {
       heroImage="https://ik.imagekit.io/axd1riwnv/Elephants-at-Tsavo-East-National-Park-Kenya-scaled.webp"
       safaris={filtered}
       destination="kenya"
+      path="/kenya-safaris/group-tours-beach"
       introContent={
         <>
           <p>
@@ -38,7 +39,7 @@ export default function Page() {
             <Link href="/kenya-safaris/safaris-from-diani" className="text-[var(--forest-canopy)] underline">
               multi-day safaris from Diani Beach
             </Link>
-            . With 15 years of coastal operating experience, our team knows exactly how to time these shared
+            . With our team leader’s 15+ years of coastal operating experience, our team knows exactly how to time these shared
             departures around your resort stay.
           </p>
         </>
@@ -57,7 +58,7 @@ export default function Page() {
         {
           question: 'Are group safaris from Diani or Mombasa safe?',
           answer:
-            "Yes, our professional driver-guides have 15 years of experience on the coastal routes and in Tsavo’s park environment. The guide follows park regulations, maintains safe wildlife distances and coordinates the group at stops, while guests remain in the vehicle unless an authorised area is clearly designated. We use established lodges and monitor roads, weather and any transfer changes before departure.",
+            "Yes, our professional driver-guides are led by a team leader with 15+ years of experience on the coastal routes and in Tsavo’s park environment. The guide follows park regulations, maintains safe wildlife distances and coordinates the group at stops, while guests remain in the vehicle unless an authorised area is clearly designated. We use established lodges and monitor roads, weather and any transfer changes before departure.",
         },
         {
           question: 'Are coast-departure group safaris suitable for families?',

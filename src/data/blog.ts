@@ -540,7 +540,7 @@ Plan your next **Kenya wildlife safari with Collective African Tours and Safaris
         keywords: ["great wildebeest migration", "migration safari", "Mara river crossing", "Serengeti calving season", "best time for migration", "Kenya Tanzania safari", "Masai Mara migration", "wildebeest migration guide"],
         content: `Every year, over 1.5 million wildebeest — accompanied by hundreds of large herds of zebras and gazelles — undertake one of nature's most extraordinary journeys. The Great Wildebeest Migration is a continuous, circular movement across the Serengeti-Mara ecosystem, driven by rainfall and the eternal search for fresh grazing. It's widely regarded as one of the greatest wildlife spectacles on Earth, and witnessing it firsthand is a life-changing experience.
 
-At C.A.T.S (Collective African Tours & Safaris), our team has spent over 15 years helping travellers position themselves in the right place at the right time to witness the migration's most dramatic moments. From the thundering river crossings of the Mara to the vast calving grounds of the southern Serengeti, this guide covers everything you need to plan your migration safari.
+At C.A.T.S (Collective African Tours & Safaris), our team leader has spent over 15 years helping travellers position themselves in the right place at the right time to witness the migration's most dramatic moments. From the thundering river crossings of the Mara to the vast calving grounds of the southern Serengeti, this guide covers everything you need to plan your migration safari.
 
 Whether you're a first-time safari-goer or a seasoned wildlife enthusiast, understanding the migration's rhythm is the key to an unforgettable trip.
 
@@ -906,7 +906,7 @@ At C.A.T.S, our network of expert guides knows exactly where to look — and whe
         keywords: ["climb Kilimanjaro", "Kilimanjaro beginner guide", "Kilimanjaro routes", "Machame route", "Lemosho route", "altitude sickness Kilimanjaro", "summit night Kilimanjaro", "best time climb Kilimanjaro", "Kilimanjaro packing list", "Mount Kilimanjaro tips"],
         content: `Standing at 5,895 metres (19,341 feet), Mount Kilimanjaro is Africa's highest peak and the tallest freestanding mountain in the world. It's also one of the few ultra-high summits that doesn't require technical climbing skills — no ropes, no crampons, no mountaineering experience. Just determination, preparation, and the right guide.
 
-Every year, around 35,000 people attempt to reach Uhuru Peak, Kilimanjaro's summit. Not all of them make it. But with the right route, proper acclimatisation, and realistic expectations, you can dramatically increase your chances of standing on the Roof of Africa. At C.A.T.S (Collective African Tours & Safaris), our team has spent over 15 years helping adventurers conquer Kilimanjaro, and this guide covers everything a first-time climber needs to know.
+Every year, around 35,000 people attempt to reach Uhuru Peak, Kilimanjaro's summit. Not all of them make it. But with the right route, proper acclimatisation, and realistic expectations, you can dramatically increase your chances of standing on the Roof of Africa. At C.A.T.S (Collective African Tours & Safaris), our team leader has spent over 15 years helping adventurers conquer Kilimanjaro, and this guide covers everything a first-time climber needs to know.
 
 ## Choosing Your Route: The Six Paths to the Summit
 
@@ -1060,7 +1060,7 @@ Many of our travellers combine a Kilimanjaro climb with a safari in the Serenget
 
 There's something almost magical about stepping off a dusty bush plane after days of tracking lions across the Serengeti and landing on a tropical island where turquoise waters lap against white sand beaches. Zanzibar — the Spice Island — has been the dream finale for safari-goers for decades, and for good reason. It's the perfect counterpoint to the adrenaline and wonder of a wildlife safari.
 
-At C.A.T.S (Collective African Tours & Safaris), we've been pairing Tanzania safaris with Zanzibar beach extensions for over 15 years. Our trusted partners on the island ensure that the transition from savannah to shoreline is seamless, relaxing, and utterly unforgettable. Whether you're looking for barefoot luxury, cultural immersion, or underwater adventure, Zanzibar delivers.
+At C.A.T.S (Collective African Tours & Safaris), our team leader has been pairing Tanzania safaris with Zanzibar beach extensions for over 15 years. Our trusted partners on the island ensure that the transition from savannah to shoreline is seamless, relaxing, and utterly unforgettable. Whether you're looking for barefoot luxury, cultural immersion, or underwater adventure, Zanzibar delivers.
 
 If you've ever wondered what comes after the "trip of a lifetime," the answer is simple: a few extra days in paradise.
 
@@ -1272,7 +1272,7 @@ C.A.T.S works with expert safari guides across Kenya and Tanzania who understand
 
 Imagine standing on the rim of an ancient volcanic crater, gazing down 600 metres into a self-contained world where lions, elephants, rhinos, buffalo, and flamingos share a landscape barely 20 kilometres across. This is Ngorongoro Crater — one of Africa's most extraordinary natural wonders and, for many travellers, the single most magnificent sight of their entire safari.
 
-At C.A.T.S (Collective African Tours & Safaris), the Ngorongoro Crater has been a cornerstone of our Tanzania safari itineraries for 15 years. Every guest who descends to the crater floor comes back up with the same expression: wide-eyed, speechless, and utterly transformed. It's the kind of place that makes you understand why people fall in love with Africa.
+At C.A.T.S (Collective African Tours & Safaris), the Ngorongoro Crater has been a cornerstone of our Tanzania safari itineraries under a team leader with 15+ years of experience. Every guest who descends to the crater floor comes back up with the same expression: wide-eyed, speechless, and utterly transformed. It's the kind of place that makes you understand why people fall in love with Africa.
 
 Whether you're planning your first safari or returning to East Africa for the third time, Ngorongoro deserves a place on your itinerary. Here's everything you need to know.
 
@@ -1450,7 +1450,7 @@ That said, Diani is a year-round destination. Even during the green season, morn
 
 ## Why Book Through C.A.T.S?
 
-With over 15+ years of combined safari experience crafting safari and beach holidays along Kenya's coast, C.A.T.S (Coastal Adventure & Travel Services) brings unmatched local knowledge to every trip. We work through a trusted network of experienced tour operators, professional safari guides, carefully vetted lodges, and reliable transport partners to ensure every element of your holiday runs smoothly.
+With over 15+ years of combined safari experience crafting safari and beach holidays along Kenya's coast, C.A.T.S (Collective African Tours & Safaris) brings unmatched local knowledge to every trip. We work through a trusted network of experienced tour operators, professional safari guides, carefully vetted lodges, and reliable transport partners to ensure every element of your holiday runs smoothly.
 
 Whether you're dreaming of a quick day trip to Tsavo's red-earth wilderness or an epic two-week journey from the Indian Ocean to the Masai Mara, our team designs bespoke itineraries that balance adventure with relaxation — because the best holidays do both.
 
@@ -1565,7 +1565,7 @@ For the best combination of beach weather in Diani and safari conditions in Tsav
 
 ## Book Your Tsavo Safari from Diani with C.A.T.S
 
-At C.A.T.S, we've been crafting Tsavo safaris from Diani Beach for over 15 years. Our trusted network of experienced safari guides know every waterhole, every pride territory, and every secret viewpoint in both Tsavo East and Tsavo West. We partner with carefully selected lodges and tented camps that range from comfortable mid-range to luxurious, ensuring there's an option for every traveller.
+At C.A.T.S, our team leader has been crafting Tsavo safaris from Diani Beach for over 15 years. Our trusted network of experienced safari guides know every waterhole, every pride territory, and every secret viewpoint in both Tsavo East and Tsavo West. We partner with carefully selected lodges and tented camps that range from comfortable mid-range to luxurious, ensuring there's an option for every traveller.
 
 Whether it's a thrilling day trip to see the red elephants or a leisurely three-day exploration of both parks, we handle every detail — from hotel pickup in Diani to park fees, meals, and expert guiding.
 
@@ -1816,7 +1816,7 @@ The beauty of a beach and bush safari in Kenya is its flexibility. There's no si
 
 Coordinating a multi-destination beach and bush safari Kenya package involves a web of logistics — transfers, flights, park bookings, accommodation, guides, and timing. One weak link can disrupt the whole chain. That's why working with an experienced operator matters.
 
-At C.A.T.S, we've spent over 15 years perfecting the art of bush and beach holidays along Kenya's coast. We work through a trusted network of top-tier safari operators, handpicked lodges and camps, reliable transport providers, and passionate local guides who bring the wildlife to life. Every package we design is bespoke — tailored to your interests, your pace, and your budget.
+At C.A.T.S, our team leader has spent over 15 years perfecting the art of bush and beach holidays along Kenya's coast. We work through a trusted network of top-tier safari operators, handpicked lodges and camps, reliable transport providers, and passionate local guides who bring the wildlife to life. Every package we design is bespoke — tailored to your interests, your pace, and your budget.
 
 From the moment you arrive in Kenya to the moment you leave, every element is coordinated so you can focus on the only thing that matters: the experience.
 
@@ -2254,7 +2254,7 @@ Packing smart makes all the difference. Here are the essentials:
 
 ## Why Book Your Masai Mara Safari with C.A.T.S
 
-With over **15+ years of combined safari experience** organising safaris across Kenya, C.A.T.S (Customized Adventure Travel Solutions) has built a trusted network of the best operators, guides, and lodges in the Masai Mara and beyond. We do not believe in one-size-fits-all tourism — every safari we arrange is tailored to your interests, budget, and travel style.
+With our team leader’s **15+ years of safari experience** organising safaris across Kenya, C.A.T.S (Collective African Tours & Safaris) has built a trusted network of the best operators, guides, and lodges in the Masai Mara and beyond. We do not believe in one-size-fits-all tourism — every safari we arrange is tailored to your interests, budget, and travel style.
 
 Our deep relationships with local partners mean you get access to experienced, knowledgeable guides who know the Mara intimately — the kind of guides who can tell a leopard track from a cheetah track at a glance, and who know exactly where the resident pride was last seen.
 
@@ -2279,7 +2279,7 @@ The Masai Mara is calling — and it is closer than you think. Whether you want 
     featured: false,
     date: "2026-05-26",
     readTime: "12 min read",
-            metaDescription: "Nairobi National Park safari guide — Big Five game drives, David Sheldrick elephants, Giraffe Centre, and expert tips. The only park with a city backdrop.",
+            metaDescription: "Nairobi National Park safari guide — rhino and lion game drives, David Sheldrick elephants, Giraffe Centre, and expert tips. The only park with a city backdrop.",
     keywords: ["nairobi national park", "nairobi safari", "nairobi day trip", "kenya wildlife", "david sheldrick", "giraffe centre nairobi", "nairobi national park game drive", "safari near nairobi"],
     content: `# Nairobi National Park Safari: Wildlife Against the City Skyline
 
@@ -2416,7 +2416,7 @@ These are images that tell a story no other location on Earth can tell. Take you
 
 ## Why Book Your Nairobi Safari with C.A.T.S
 
-C.A.T.S (Customized Adventure Travel Solutions) has spent over **15 years** perfecting safari experiences across Kenya, and Nairobi National Park holds a special place in our offerings. Through our trusted network of experienced operators and guides, we deliver seamless, memorable game drives that make the most of every minute in the park.
+C.A.T.S (Collective African Tours & Safaris) is led by a team leader with over **15 years** of experience perfecting safari experiences across Kenya, and Nairobi National Park holds a special place in our offerings. Through our trusted network of experienced operators and guides, we deliver seamless, memorable game drives that make the most of every minute in the park.
 
 We handle all logistics — from gate timing and transfers to combining your park safari with visits to the David Sheldrick Elephant Orphanage, Giraffe Centre, and other Nairobi attractions. Whether you are squeezing in a layover safari or building a full Nairobi experience, we tailor every detail to your schedule and interests.
 
@@ -2447,7 +2447,7 @@ A seasoned safari is closer than you think — just 15 minutes from the city cen
 
 A Kenya safari can cost anywhere from **$80 per person for a day trip** to **$250–$1,500+ per person per day** for multi-day adventures. The price varies based on accommodation style, season, parks visited, group size, and trip duration.
 
-With over 15+ years of combined safari experience organising safaris from Nairobi, we at C.A.T.S (Customised Adventure Travel Solutions) have served travellers from around the world find the perfect safari at the right price point. Here's everything you need to know about safari costs in Kenya.
+With over 15+ years of combined safari experience organising safaris from Nairobi, we at C.A.T.S (Collective African Tours & Safaris) have served travellers from around the world find the perfect safari at the right price point. Here's everything you need to know about safari costs in Kenya.
 
 ## Quick Answer: What Does a Kenya Safari Cost?
 
@@ -2640,7 +2640,7 @@ To give you a realistic idea, here are typical total costs per person for popula
 Absolutely. A safari is a unforgettable experience that delivers extraordinary value. The memories of watching a lion pride at sunrise or elephants crossing the savannah stay with you forever.
 
 **Can I do a safari for under $100?**
-Yes! Day trips to Nairobi National Park start from around $80 per person and offer a genuine safari experience with Big Five viewing.
+Yes! Nairobi National Park day trips offer a genuine safari experience, with lion, rhino, buffalo and giraffe commonly encountered (there are no wild elephants in the park). See our current Nairobi National Park tours for prices.
 
 **Are tips included in safari prices?**
 Tips are not usually included. Budget approximately $10–$20 per day for your guide and similar for lodge staff.
@@ -2928,7 +2928,7 @@ Your kids don't need another screen — they need the wonder of watching a cheet
 
 The short answer is: **yes, Kenya is safe for tourists**, particularly in the areas that tourists typically visit. Like any destination, it requires sensible precautions, but millions of visitors enjoy safe, incredible experiences in Kenya every year.
 
-As a Nairobi-based safari operator with over 15+ years of combined safari experience, we've guided travellers from around the world through Kenya without incident. Here's our honest, practical guide to staying safe during your Kenya adventure.
+As a Nairobi-based safari operator with over 15+ years of combined safari experience, we plan every Kenya trip with experienced driver-guides, established lodges and 24/7 support. Here's our honest, practical guide to staying safe during your Kenya adventure.
 
 ## What Government Travel Advisories Say
 
@@ -3115,7 +3115,7 @@ Your safety is our highest priority. Here's what we guarantee:
 - **Trusted partners**: We work only with established lodges, camps, and operators with proven safety records
 - **Comprehensive briefings**: Every guest receives safety information before their safari
 - **Insurance requirements**: We ensure all trips are properly covered
-- **15 years of safety record**: guests from across the globe, zero major incidents
+- **Safety first**: experienced driver-guides, park rules followed on every drive and 24/7 support while you travel
 
 We work through a carefully curated network of partners who share our commitment to safety, quality, and unforgettable experiences.
 
@@ -3297,7 +3297,7 @@ The Masai Mara sits at 1,500–2,000m altitude, giving it a pleasant, temperate 
 
 Now that you know the best time to visit the Masai Mara, the next step is simple — let the experts handle everything else.
 
-C.A.T.S Safaris (Collective African Tours & Safaris) has been crafting unforgettable Kenya safari experiences for over 15 years, for both local and international travellers. Whether you're planning a budget camping safari, a luxury lodge experience, or a family adventure — we build it around your dates, budget, and interests.
+C.A.T.S Safaris (Collective African Tours & Safaris) has been crafting unforgettable Kenya safari experiences under a team leader with 15+ years of experience, for both local and international travellers. Whether you're planning a budget camping safari, a luxury lodge experience, or a family adventure — we build it around your dates, budget, and interests.
 
 📞 **Call us:** [+254 723 951 388](tel:+254 723 951 388)
 📧 **Email:** [info@catssafaris.com](mailto:info@catssafaris.com)
@@ -3328,7 +3328,7 @@ C.A.T.S Safaris (Collective African Tours & Safaris) has been crafting unforgett
         readTime: '10 min read',
         metaDescription: "Discover C.A.T.S transport solutions in Kenya: airport transfers, car hire, safari vehicles, bus charters, and corporate leasing. Book 24/7 via WhatsApp.",
         keywords: ["Nairobi airport transfer", "JKIA pickup", "SGR transfer", "car hire Nairobi", "Toyota Prado hire", "safari vehicle hire Kenya", "corporate car hire", "Land Cruiser hire", "chauffeur service Kenya", "executive transport Nairobi", "wedding transport Kenya", "bus hire Nairobi"],
-        content: `Getting around Kenya — whether you're arriving at Jomo Kenyatta International Airport (JKIA), heading to the Nairobi SGR terminus, or embarking on a cross-country safari — should be seamless, safe, and comfortable. At C.A.T.S (Collective African Tours & Safaris), we've spent over 15 years building a trusted network of transport partners that deliver exactly that.
+        content: `Getting around Kenya — whether you're arriving at Jomo Kenyatta International Airport (JKIA), heading to the Nairobi SGR terminus, or embarking on a cross-country safari — should be seamless, safe, and comfortable. At C.A.T.S (Collective African Tours & Safaris), our team leader has spent over 15 years building a trusted network of transport partners that deliver exactly that.
 
 From sleek executive sedans for corporate travellers to rugged 4x4 Land Cruisers built for the African bush, our transport solutions cover every need. Whether you're a solo adventurer, a family on holiday, a wedding party, or a company organising staff logistics — we have the right vehicle, the right driver, and the right price.
 
@@ -3529,7 +3529,7 @@ Looking beyond transport? We're a full-service safari and travel company. Explor
         keywords: ["climb Kilimanjaro", "Kilimanjaro routes", "Kilimanjaro cost", "Marangu route", "Machame route", "Lemosho route", "Rongai route", "Northern Circuit", "Kilimanjaro preparation", "Kilimanjaro packing list", "Kilimanjaro success rate", "best time climb Kilimanjaro"],
         content: `Mount Kilimanjaro — Africa's highest peak at 5,895 metres — rises majestically from the Tanzanian plains, its snow-capped summit visible from hundreds of kilometres away. Climbing Kilimanjaro is a bucket-list adventure for large numbers of trekkers every year, and unlike the world's other great peaks, it requires no technical climbing skills. With the right preparation, route choice, and support team, anyone with reasonable fitness and determination can stand on the Roof of Africa.
 
-At C.A.T.S (Collective African Tours & Safaris), we've been organising Kilimanjaro expeditions for over 15 years through our network of trusted mountain guides, porters, and logistics partners. This comprehensive guide covers everything you need to know — from choosing your route to what to pack and how to prepare your body for the altitude.
+At C.A.T.S (Collective African Tours & Safaris), our team leader has been organising Kilimanjaro expeditions for over 15 years through our network of trusted mountain guides, porters, and logistics partners. This comprehensive guide covers everything you need to know — from choosing your route to what to pack and how to prepare your body for the altitude.
 
 > **Ready to climb?** [Contact C.A.T.S](/contact) for a personalised Kilimanjaro package — we'll match you with the perfect route, crew, and itinerary.
 
@@ -3790,7 +3790,7 @@ At C.A.T.S, we make sure every detail is handled so you can focus on the climb. 
         keywords: ["best safari lodges Kenya", "Masai Mara lodges", "Amboseli lodges", "luxury safari Kenya", "budget safari camp Kenya", "Kenya safari accommodation", "tented camp Kenya", "safari lodge Samburu", "Tsavo safari lodge", "family safari lodge Kenya", "honeymoon safari lodge"],
         content: `Choosing where to stay on safari is one of the most important decisions you'll make when planning your Kenya adventure. The right accommodation transforms your trip from memorable to magical — waking to the sounds of the bush, watching elephants drift past your veranda, or falling asleep to the distant roar of a lion.
 
-Kenya offers an extraordinary range of safari accommodation, from ultra-luxurious tented camps with private plunge pools to authentic budget camps where the experience is raw and the value outstanding. At C.A.T.S (Collective African Tours & Safaris), we've spent 15 years curating relationships with the finest lodges, camps, and properties across Kenya's top safari regions.
+Kenya offers an extraordinary range of safari accommodation, from ultra-luxurious tented camps with private plunge pools to authentic budget camps where the experience is raw and the value outstanding. At C.A.T.S (Collective African Tours & Safaris), our team leader has spent 15+ years curating relationships with the finest lodges, camps, and properties across Kenya's top safari regions.
 
 This guide breaks down the best options region by region, so you can find the perfect base for your wildlife adventure.
 
@@ -3932,7 +3932,7 @@ Some camps operate on an all-inclusive basis (meals, drinks, game drives, conser
 
 ## Let C.A.T.S Find Your Perfect Safari Lodge
 
-With 15 years of relationships with lodges, camps, and properties across Kenya, C.A.T.S knows which accommodation delivers the best experience for your specific needs. We've personally visited hundreds of properties and we only recommend places we'd stay ourselves.
+With our team leader’s 15+ years of relationships with lodges, camps, and properties across Kenya, C.A.T.S knows which accommodation delivers the best experience for your specific needs. We've personally visited hundreds of properties and we only recommend places we'd stay ourselves.
 
 Tell us your:
 - **Budget range** (per person per night or total trip budget)
@@ -3966,7 +3966,7 @@ And we'll put together a shortlist of handpicked properties with current rates a
 
 Amboseli is one of Kenya's most beloved safari destinations, compact enough to explore thoroughly yet rich enough to reward days of game viewing. At just 392 square kilometres, it's a fraction of the size of the Masai Mara or Tsavo, but what it lacks in scale it more than makes up for in wildlife density, photographic opportunity, and sheer visual drama.
 
-At C.A.T.S (Collective African Tours & Safaris), Amboseli has been one of our most recommended destinations for over 15 years. Whether you're visiting on a day trip from Nairobi or building it into a multi-park itinerary, this guide covers everything you need to plan the perfect Amboseli safari.
+At C.A.T.S (Collective African Tours & Safaris), Amboseli has been one of our most recommended destinations under a team leader with 15+ years of experience. Whether you're visiting on a day trip from Nairobi or building it into a multi-park itinerary, this guide covers everything you need to plan the perfect Amboseli safari.
 
 > **Want a personalised Amboseli itinerary?** [Contact C.A.T.S](/contact) — we'll build the perfect trip based on your dates, budget, and interests.
 
@@ -4131,7 +4131,7 @@ Amboseli pairs beautifully with other parks for a multi-destination safari:
 
 ## Planning Your Amboseli Safari with C.A.T.S
 
-C.A.T.S has been sending travellers to Amboseli for over 15 years, and our network of trusted operators, guides, lodges, and transport partners ensures a seamless experience from the moment you leave Nairobi to the moment you return.
+C.A.T.S has been sending travellers to Amboseli under a team leader with 15+ years of experience, and our network of trusted operators, guides, lodges, and transport partners ensures a seamless experience from the moment you leave Nairobi to the moment you return.
 
 We'll help you:
 - Choose the right accommodation for your budget and style

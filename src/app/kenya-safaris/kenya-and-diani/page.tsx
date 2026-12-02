@@ -28,6 +28,7 @@ export default function Page() {
       heroImage="https://ik.imagekit.io/axd1riwnv/Kenya-14517-scaled.webp"
       safaris={filtered}
       destination="kenya"
+      path="/kenya-safaris/kenya-and-diani"
       introContent={
         <>
           <p>
@@ -44,7 +45,7 @@ export default function Page() {
           </p>
           <p>
             These packages give you the best of both worlds: expert-led Big Five game drives in a private 4x4 Land
-            Cruiser, followed by white sand, warm water and coral reef snorkelling on the Indian Ocean. With 15 years
+            Cruiser, followed by white sand, warm water and coral reef snorkelling on the Indian Ocean. With our team leader’s 15+ years
             of experience sequencing safari and beach logistics, we build the itinerary so both halves feel unhurried.
           </p>
           <p>
@@ -70,7 +71,7 @@ export default function Page() {
         {
           question: "Is a safari-and-beach holiday safe for families and international travellers?",
           answer:
-            "Yes, this is a well-established Kenya itinerary when arranged with a reputable operator and sensible precautions. For 15 years C.A.T.S Safaris has coordinated park transfers, guides and coastal stays, and we brief guests on wildlife distance, beach safety, valuables and transport. Remain inside the vehicle near animals, use hotel security guidance after dark and take normal precautions around the ocean, boats and busy public areas.",
+            "Yes, this is a well-established Kenya itinerary when arranged with a reputable operator and sensible precautions. Guided by a team leader with 15+ years of experience, C.A.T.S Safaris has coordinated park transfers, guides and coastal stays, and we brief guests on wildlife distance, beach safety, valuables and transport. Remain inside the vehicle near animals, use hotel security guidance after dark and take normal precautions around the ocean, boats and busy public areas.",
         },
         {
           question: "Is this combination suitable for families with children?",

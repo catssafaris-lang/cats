@@ -872,12 +872,12 @@ You enjoy a lakeside lunch around 1:30 PM at a restaurant overlooking the water 
         durationUnit: 'hours',
         highlights: [
             'Private 4x4 safari vehicle with pop-up roof',
-            'Spot lions, leopards, rhinos, and buffaloes',
+            'Look out for lions, rhinos, buffaloes and, with luck, leopards',
             'Over 400 species of birds',
             'Stunning views of the Nairobi skyline',
             'Flexible departure times'
         ],
-        description: `Kenya's only national park set against a city skyline — Nairobi National Park delivers Big Five encounters just minutes from downtown, all from your own private 4x4 with pop-up roof. Expect black rhino sightings in open grassland, lions lazing in the morning light, buffalo herds moving through whistling thorn scrub, and giraffe silhouetted against glass towers. A birdwatcher's paradise with 400+ species. The park's compact size means dense wildlife viewing in a single morning, with flexible timing and the undivided attention of your personal guide — the perfect private introduction to Kenya's safari magic.`,
+        description: `Kenya's only national park set against a city skyline — Nairobi National Park offers lion, rhino, buffalo and leopard country just minutes from downtown (there are no wild elephants here), all from your own private 4x4 with pop-up roof. Expect black rhino sightings in open grassland, lions lazing in the morning light, buffalo herds moving through whistling thorn scrub, and giraffe silhouetted against glass towers. A birdwatcher's paradise with 400+ species. The park's compact size means dense wildlife viewing in a single morning, with flexible timing and the undivided attention of your personal guide — the perfect private introduction to Kenya's safari magic.`,
         itinerary: [
             {
                 day: 1,
@@ -948,7 +948,7 @@ Your driver-guide continues through valleys dotted with whistling thorn acacia, 
             'Professional safari guide',
             'High concentration of wildlife near the city'
         ],
-        description: `Join fellow safari-lovers aboard a shared 4x4 Land Cruiser for a morning or afternoon game drive in Kenya's most accessible national park. Nairobi National Park packs Big Five drama into compact grasslands just minutes from the city centre — expect black rhino grazing against a backdrop of skyscrapers, lion prides in the open plains, and buffalo herds along seasonal streams. Over 400 bird species fill the air, from martial eagles to secretary birds stalking the grass. A professional safari guide reads the bush and maximises sightings, while the shared vehicle keeps costs low and the energy high. Wildlife this close to a capital city exists nowhere else on Earth.`,
+        description: `Join fellow safari-lovers aboard a shared 4x4 Land Cruiser for a morning or afternoon game drive in Kenya's most accessible national park. Nairobi National Park packs lion, rhino, buffalo and giraffe country into compact grasslands just minutes from the city centre — expect black rhino grazing against a backdrop of skyscrapers, lion prides in the open plains, and buffalo herds along seasonal streams. Over 400 bird species fill the air, from martial eagles to secretary birds stalking the grass. A professional safari guide reads the bush and maximises sightings, while the shared vehicle keeps costs low and the energy high. Wildlife this close to a capital city exists nowhere else on Earth.`,
         itinerary: [
             {
                 day: 1,

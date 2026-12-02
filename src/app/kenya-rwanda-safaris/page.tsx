@@ -67,7 +67,7 @@ export default function KenyaRwandaSafarisPage() {
               National Park.
             </p>
             <p>
-              C.A.T.S Safaris has run these cross-border itineraries for 15 years, coordinating every transfer,
+              C.A.T.S Safaris has run these cross-border itineraries under a team leader with 15+ years of experience, coordinating every transfer,
               gorilla permit and lodge booking so guests move between Kenya&apos;s open plains and Rwanda&apos;s
               volcanic highlands without complication. Many itineraries also include golden monkey trekking, offered
               only in Rwanda and Uganda.
@@ -90,7 +90,7 @@ export default function KenyaRwandaSafarisPage() {
           {
             question: 'How far ahead should I book gorilla trekking in Rwanda?',
             answer:
-              'Six to twelve months ahead is sensible for popular dates, school holidays, private arrangements and a specific gorilla trekking sector or lodge. Last-minute permits may occasionally be available, but they can involve less choice and a rushed flight or accommodation plan. With 15 years of East Africa experience, CATS books the permit first and then aligns your Kenya safari, Kigali transfer and Volcanoes National Park stay.',
+              'Six to twelve months ahead is sensible for popular dates, school holidays, private arrangements and a specific gorilla trekking sector or lodge. Last-minute permits may occasionally be available, but they can involve less choice and a rushed flight or accommodation plan. With our team leader’s 15+ years of East Africa experience, CATS books the permit first and then aligns your Kenya safari, Kigali transfer and Volcanoes National Park stay.',
           },
           {
             question: 'How fit do I need to be for a Rwanda gorilla trek?',

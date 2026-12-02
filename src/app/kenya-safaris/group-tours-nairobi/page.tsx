@@ -22,6 +22,7 @@ export default function Page() {
       heroImage="https://ik.imagekit.io/axd1riwnv/4-days-masai-mara-and-lake-nakuru-park-group-joining-landcruiser_Urf4r.jpeg"
       safaris={filtered}
       destination="kenya"
+      path="/kenya-safaris/group-tours-nairobi"
       introContent={
         <>
           <p>
@@ -43,7 +44,7 @@ export default function Page() {
             <Link href="/kenya-safaris/extended-safaris" className="text-[var(--forest-canopy)] underline">
               extended safaris
             </Link>{' '}
-            remain fully customisable. After 15 years running both formats, we can advise which suits your travel
+            remain fully customisable. With our team leader’s 15+ years running both formats, we can advise which suits your travel
             style and budget best.
           </p>
         </>
@@ -62,7 +63,7 @@ export default function Page() {
         {
           question: 'Are group safaris from Nairobi safe?',
           answer:
-            "Yes, C.A.T.S Safaris has 15 years of experience arranging scheduled Kenya safari departures with professional driver-guides and established accommodation. Your guide manages wildlife distances, road conditions, park rules and group communication, and guests remain in the vehicle except at approved safe locations. We also confirm pickup details and monitor weather and route conditions before leaving Nairobi.",
+            "Yes, C.A.T.S Safaris draws on its team leader’s 15+ years of experience arranging scheduled Kenya safari departures with professional driver-guides and established accommodation. Your guide manages wildlife distances, road conditions, park rules and group communication, and guests remain in the vehicle except at approved safe locations. We also confirm pickup details and monitor weather and route conditions before leaving Nairobi.",
         },
         {
           question: 'Are Nairobi group safaris suitable for children and families?',

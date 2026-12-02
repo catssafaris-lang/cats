@@ -28,6 +28,7 @@ export default function Page() {
       heroImage="https://ik.imagekit.io/axd1riwnv/Nairobi%20National%20Park/Nairobi-National-Park.jpg"
       safaris={filtered}
       destination="kenya"
+      path="/kenya-safaris/nairobi-excursions"
       introContent={
         <>
           <p>
@@ -44,7 +45,7 @@ export default function Page() {
             <Link href="/kenya-safaris/short-safaris" className="text-[var(--forest-canopy)] underline">
               Kenya safari
             </Link>
-            , or looking for a cultural counterpoint to wildlife viewing. With 15 years of local knowledge, our guides
+            , or looking for a cultural counterpoint to wildlife viewing. With our team leader’s 15+ years of local knowledge, our guides
             add context and access that a self-drive visit cannot match.
           </p>
           <p>
@@ -70,7 +71,7 @@ export default function Page() {
         {
           question: 'Are Nairobi city excursions and national park visits safe?',
           answer:
-            "Yes, C.A.T.S Safaris has 15 years of experience arranging guided Nairobi itineraries with professional driver-guides and vetted attraction partners. The guide manages city traffic, secure drop-offs, park regulations and wildlife distances, while guests follow site instructions at museums, markets and conservation centres. We monitor local conditions and can adjust the route if weather, traffic or an attraction schedule changes.",
+            "Yes, C.A.T.S Safaris draws on its team leader’s 15+ years of experience arranging guided Nairobi itineraries with professional driver-guides and vetted attraction partners. The guide manages city traffic, secure drop-offs, park regulations and wildlife distances, while guests follow site instructions at museums, markets and conservation centres. We monitor local conditions and can adjust the route if weather, traffic or an attraction schedule changes.",
         },
         {
           question: 'Are Nairobi excursions suitable for families with children?',
@@ -110,7 +111,7 @@ export default function Page() {
         {
           question: 'Can I customise a Nairobi wildlife, culture and conservation tour?',
           answer:
-            "Yes, you can focus on wildlife, conservation, history, artisan craft, food and culture or combine several highlights at a comfortable pace. Popular combinations include Nairobi National Park with the Giraffe Centre, David Sheldrick Wildlife Trust, Karen Blixen Museum, Kazuri Beads or Maasai Market, subject to opening hours. Our local team uses 15 years of experience to sequence stops around traffic and your onward flight or safari.",
+            "Yes, you can focus on wildlife, conservation, history, artisan craft, food and culture or combine several highlights at a comfortable pace. Popular combinations include Nairobi National Park with the Giraffe Centre, David Sheldrick Wildlife Trust, Karen Blixen Museum, Kazuri Beads or Maasai Market, subject to opening hours. Our local team draws on our team leader’s 15+ years of experience to sequence stops around traffic and your onward flight or safari.",
         },
         {
           question: 'How many people can join, and are private Nairobi excursions available?',

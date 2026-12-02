@@ -22,6 +22,7 @@ export default function Page() {
       heroImage="https://ik.imagekit.io/axd1riwnv/wide-shot-of-a-beautiful-jungle-under-the-colorful-sky-captured-in-tsavo-west-kilimanjaro-kenya-1024x576.jpg"
       safaris={filtered}
       destination="kenya"
+      path="/kenya-safaris/beach-to-nairobi"
       introContent={
         <>
           <p>
@@ -36,7 +37,7 @@ export default function Page() {
               Nairobi to Diani Beach
             </Link>{' '}
             routes but run in the opposite direction, so guests who started their holiday at the coast can still
-            experience Kenya&apos;s wildlife parks before departure. With 15 years of experience coordinating overland
+            experience Kenya&apos;s wildlife parks before departure. With our team leader’s 15+ years of experience coordinating overland
             transfers, C.A.T.S handles every stop, lodge booking and airport connection.
           </p>
         </>
@@ -55,7 +56,7 @@ export default function Page() {
         {
           question: 'Is it safe to travel from Kenya’s coast to Nairobi by safari vehicle?',
           answer:
-            "Yes, our professional driver-guides have 15 years of experience coordinating coast-to-capital routes and wildlife travel in Tsavo and Amboseli. They choose appropriate roads, follow park regulations, manage safe wildlife distances and plan stops at established lodges or facilities. We monitor weather, road conditions and flight or airport changes and keep you informed throughout the transfer.",
+            "Yes, our professional driver-guides are led by a team leader with 15+ years of experience coordinating coast-to-capital routes and wildlife travel in Tsavo and Amboseli. They choose appropriate roads, follow park regulations, manage safe wildlife distances and plan stops at established lodges or facilities. We monitor weather, road conditions and flight or airport changes and keep you informed throughout the transfer.",
         },
         {
           question: 'Is a beach to Nairobi safari suitable for families with children?',
@@ -95,7 +96,7 @@ export default function Page() {
         {
           question: 'Can I customise the route from Diani or Mombasa to Nairobi?',
           answer:
-            "Yes, you can choose a direct transfer, Tsavo East, Tsavo West, Amboseli or a combination, then select lodge standard and the number of game drives. We can also arrange a coast-to-capital route in reverse, add a beach night, include a flight for one leg or coordinate an airport connection. Our 15 years of route-planning experience help balance wildlife time with realistic driving and flight schedules.",
+            "Yes, you can choose a direct transfer, Tsavo East, Tsavo West, Amboseli or a combination, then select lodge standard and the number of game drives. We can also arrange a coast-to-capital route in reverse, add a beach night, include a flight for one leg or coordinate an airport connection. Our team leader’s 15+ years of route-planning experience help balance wildlife time with realistic driving and flight schedules.",
         },
         {
           question: 'How many people travel, and can I book a private safari vehicle?',

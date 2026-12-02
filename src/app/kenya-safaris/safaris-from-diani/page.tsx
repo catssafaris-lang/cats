@@ -22,6 +22,7 @@ export default function Page() {
       heroImage="https://ik.imagekit.io/axd1riwnv/Elephants-at-Tsavo-East-National-Park-Kenya-scaled.webp"
       safaris={filtered}
       destination="kenya"
+      path="/kenya-safaris/safaris-from-diani"
       introContent={
         <>
           <p>
@@ -47,7 +48,7 @@ export default function Page() {
             <Link href="/kenya-safaris/group-tours-beach" className="text-[var(--forest-canopy)] underline">
               group safaris from the coast
             </Link>{' '}
-            offer a shared, lower-cost alternative. With 15 years of local experience, we tailor every route to your
+            offer a shared, lower-cost alternative. With our team leader’s 15+ years of local experience, we tailor every route to your
             available time.
           </p>
         </>
@@ -78,7 +79,7 @@ export default function Page() {
         {
           question: "Is it safe to travel from Diani Beach into Tsavo?",
           answer:
-            "Yes, a professionally organised coast-to-bush safari is safe when guests follow local advice and wildlife rules. C.A.T.S Safaris has 15 years of experience operating from Diani and uses trained driver-guides who know the routes, park tracks and safe distances around elephants, lions and buffalo. Keep valuables secure, remain in the vehicle unless the guide authorises a stop and follow camp security procedures after dark.",
+            "Yes, a professionally organised coast-to-bush safari is safe when guests follow local advice and wildlife rules. C.A.T.S Safaris draws on its team leader’s 15+ years of experience operating from Diani and uses trained driver-guides who know the routes, park tracks and safe distances around elephants, lions and buffalo. Keep valuables secure, remain in the vehicle unless the guide authorises a stop and follow camp security procedures after dark.",
         },
         {
           question: "Are safaris from Diani suitable for families?",

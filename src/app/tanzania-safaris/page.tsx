@@ -38,7 +38,7 @@ export default function Page() {
             of the world&apos;s largest intact volcanic calderas.
           </p>
           <p>
-            With 15 years of East Africa experience, we can extend any Tanzania safari with a{' '}
+            With our team leader’s 15+ years of East Africa experience, we can extend any Tanzania safari with a{' '}
             <Link href="/kenya-safaris/zanzibar" className="text-[var(--forest-canopy)] underline">
               Zanzibar beach holiday
             </Link>{' '}

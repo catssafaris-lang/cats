@@ -20,6 +20,7 @@ export default function Page() {
       heroImage="https://ik.imagekit.io/axd1riwnv/Kenya-14517-scaled.webp"
       safaris={filtered}
       destination="kenya"
+      path="/kenya-safaris/nairobi-to-diani"
       introContent={
         <>
           <p>
@@ -38,7 +39,7 @@ export default function Page() {
           <p>
             These itineraries are ideal for travellers who want the full Kenya story: game drives by day, a private
             4x4 Land Cruiser and driver-guide throughout, and a beach resort finish where you can relax, snorkel or
-            dive the coral reef. With 15 years of experience routing overland journeys, we handle every transfer and
+            dive the coral reef. With our team leader’s 15+ years of experience routing overland journeys, we handle every transfer and
             border-free logistics.
           </p>
           <p>
@@ -64,7 +65,7 @@ export default function Page() {
         {
           question: "Is the Nairobi to Diani route safe?",
           answer:
-            "Yes, it is a well-travelled Kenya safari route when managed by an experienced operator. C.A.T.S Safaris has 15 years of experience coordinating Nairobi departures, game drives and coastal arrivals, with driver-guides who understand wildlife behaviour and road conditions. Guests should follow instructions around animals and water, secure valuables, use hotel or camp escorts after dark and avoid unplanned roadside stops.",
+            "Yes, it is a well-travelled Kenya safari route when managed by an experienced operator. C.A.T.S Safaris draws on its team leader’s 15+ years of experience coordinating Nairobi departures, game drives and coastal arrivals, with driver-guides who understand wildlife behaviour and road conditions. Guests should follow instructions around animals and water, secure valuables, use hotel or camp escorts after dark and avoid unplanned roadside stops.",
         },
         {
           question: "Is this itinerary suitable for families with children?",

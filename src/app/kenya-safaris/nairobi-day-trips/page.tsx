@@ -22,11 +22,20 @@ export default function Page() {
       heroImage="https://ik.imagekit.io/axd1riwnv/Nairobi%20National%20Park/Nairobi-National-Park.jpg"
       safaris={filtered}
       destination="kenya"
+      path="/kenya-safaris/nairobi-day-trips"
+      guides={[
+        { title: 'Nairobi National Park safari', href: '/nairobi-excursions-day-trips/nairobi-national-park-safari' },
+        { title: 'All Nairobi excursions & day trips', href: '/nairobi-excursions-day-trips' },
+        { title: 'Nairobi layover safari', href: '/nairobi-excursions-day-trips/nairobi-layover-safari' },
+        { title: 'Giraffe Centre tour', href: '/nairobi-excursions-day-trips/giraffe-centre-tour-nairobi' },
+        { title: 'Sheldrick elephant orphanage', href: '/nairobi-excursions-day-trips/sheldrick-elephant-orphanage-tour' },
+        { title: 'KWS park fees explained', href: '/blog/kws-parks-kenya-kws-park-fees' },
+      ]}
       introContent={
         <>
           <p>
             Nairobi is the only capital city in the world with a national park inside its boundaries, and{' '}
-            <Link href="/kenya-safaris/nairobi-day-trips" className="text-[var(--forest-canopy)] underline">
+            <Link href="/nairobi-excursions-day-trips/nairobi-national-park-safari" className="text-[var(--forest-canopy)] underline">
               Nairobi National Park
             </Link>{' '}
             is just a 20-minute drive from downtown. On a single-day safari with C.A.T.S Safaris, you can spot black
@@ -64,7 +73,7 @@ export default function Page() {
         {
           question: 'Is Nairobi National Park safe for a day trip?',
           answer:
-            "Yes, it is a protected park visited daily by guided vehicles, and C.A.T.S Safaris has 15 years of experience operating around Nairobi. Your professional driver-guide follows park rules, maintains safe distances from wildlife and keeps you informed about where it is safe to stop or leave the vehicle. We also allow for city traffic and coordinate secure hotel or airport pickup and return.",
+            "Yes, it is a protected park visited daily by guided vehicles, and C.A.T.S Safaris draws on its team leader’s 15+ years of experience operating around Nairobi. Your professional driver-guide follows park rules, maintains safe distances from wildlife and keeps you informed about where it is safe to stop or leave the vehicle. We also allow for city traffic and coordinate secure hotel or airport pickup and return.",
         },
         {
           question: 'Are Nairobi day safaris suitable for families with children?',
@@ -104,7 +113,7 @@ export default function Page() {
         {
           question: 'Can I customise a Nairobi day trip around my schedule?',
           answer:
-            "Yes, we can tailor the departure time, half-day or full-day duration, park route, airport connection and optional conservation or cultural visit. Popular combinations include Nairobi National Park with the Giraffe Centre or David Sheldrick Wildlife Trust, subject to opening hours and travel time. Our 15 years of local experience help sequence stops realistically around traffic rather than overloading one day.",
+            "Yes, we can tailor the departure time, half-day or full-day duration, park route, airport connection and optional conservation or cultural visit. Popular combinations include Nairobi National Park with the Giraffe Centre or David Sheldrick Wildlife Trust, subject to opening hours and travel time. Our team leader’s 15+ years of local experience help sequence stops realistically around traffic rather than overloading one day.",
         },
         {
           question: 'How many people can join a Nairobi day safari, and are private trips available?',

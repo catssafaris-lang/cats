@@ -28,6 +28,7 @@ export default function Page() {
       heroImage="https://ik.imagekit.io/axd1riwnv/Kenya_MasaiMara_GreatPlainsMaraPlains_WildlifeWildebeestMigration.jpg"
       safaris={filtered}
       destination="kenya"
+      path="/kenya-safaris/short-safaris"
       introContent={
         <>
           <p>
@@ -56,7 +57,7 @@ export default function Page() {
             to reach the Mara in under an hour.
           </p>
           <p>
-            With 15 years of experience running Kenya safaris, our team pairs every package with comfortable{' '}
+            With our team leader’s 15+ years of experience running Kenya safaris, our team pairs every package with comfortable{' '}
             <Link href="/travel-info/kenya-lodges" className="text-[var(--forest-canopy)] underline">
               lodges and tented camps
             </Link>{' '}
@@ -90,7 +91,7 @@ export default function Page() {
         {
           question: 'Is a 2–4 day safari from Nairobi safe?',
           answer:
-            "Yes, our short safaris use established lodges, registered park routes and professional driver-guides who have operated in Kenya for 15 years. Guides handle wildlife distances, park rules and road conditions, and guests remain in the vehicle unless the guide identifies a safe designated area. We also monitor road and weather conditions and coordinate hotel, lodge and airport transfers throughout the trip.",
+            "Yes, our short safaris use established lodges, registered park routes and professional driver-guides who have operated in Kenya under a team leader with 15+ years of experience. Guides handle wildlife distances, park rules and road conditions, and guests remain in the vehicle unless the guide identifies a safe designated area. We also monitor road and weather conditions and coordinate hotel, lodge and airport transfers throughout the trip.",
         },
         {
           question: 'Are these short Kenya safaris suitable for families with children?',
@@ -130,7 +131,7 @@ export default function Page() {
         {
           question: 'Can I customise a 2–4 day safari itinerary?',
           answer:
-            "Yes, C.A.T.S Safaris can adjust the park combination, lodge standard, departure time, number of game drives and airport or hotel arrangements. You might focus two nights on predator viewing in the Masai Mara, choose Amboseli for elephants and Kilimanjaro, or add a Nairobi National Park visit. Our 15 years of local experience help keep the route realistic instead of packing too much travel into a short safari.",
+            "Yes, C.A.T.S Safaris can adjust the park combination, lodge standard, departure time, number of game drives and airport or hotel arrangements. You might focus two nights on predator viewing in the Masai Mara, choose Amboseli for elephants and Kilimanjaro, or add a Nairobi National Park visit. Our team leader’s 15+ years of local experience help keep the route realistic instead of packing too much travel into a short safari.",
         },
         {
           question: 'How many people travel on a short safari, and can I have a private vehicle?',

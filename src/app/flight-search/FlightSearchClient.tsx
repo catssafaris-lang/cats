@@ -51,7 +51,7 @@ const whyChoose = [
   { title: 'Book Direct', desc: 'Pay the airline or travel agency directly through their secure checkout. C.A.T.S never handles your payment.' },
   { title: 'Safari Integration', desc: 'Coordinate your flight with a C.A.T.S safari package. We match arrivals to pickup schedules and accommodations.' },
   { title: 'Every Route Worldwide', desc: 'Search any origin to any destination. International, regional, and domestic flights across all continents.' },
-  { title: 'Expert Support', desc: '15 years of East Africa travel expertise. Our team helps coordinate flights with safari itineraries and ground transfers.' },
+  { title: 'Expert Support', desc: 'Team leader with 15+ years of East Africa travel expertise. Our team helps coordinate flights with safari itineraries and ground transfers.' },
 ];
 
 /* ─── TravelPayouts White Label Widget ─── */
@@ -237,7 +237,7 @@ export default function FlightSearchClient() {
             Why Search Flights With C.A.T.S?
           </h2>
           <p className="mx-auto mb-14 max-w-xl text-center text-[#5c4d42]/70">
-            15 years of East Africa travel expertise — your trusted flight comparison partner
+            Team leader with 15+ years of East Africa travel expertise — your trusted flight comparison partner
           </p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {whyChoose.map((w) => (
@@ -311,7 +311,7 @@ export default function FlightSearchClient() {
             Combine Your Flight With a Safari
           </h2>
           <p className="mx-auto mb-8 max-w-lg text-white/70">
-            Book your flight, then let our team coordinate arrival pickups, domestic connections and your safari schedule. 15 years of seamless East Africa travel logistics.
+            Book your flight, then let our team coordinate arrival pickups, domestic connections and your safari schedule. A team leader with 15+ years of East Africa travel logistics.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link href="/kenya-safaris" className="rounded-lg bg-[#856d3c] px-8 py-3 text-sm font-bold text-white transition hover:bg-[#8b7343]">
@@ -384,7 +384,7 @@ export default function FlightSearchClient() {
               Popular routes include London Heathrow to Nairobi, Dubai International to Mombasa, Istanbul to Kilimanjaro, Mumbai to Dar es Salaam, New York JFK to Nairobi, Paris CDG to Entebbe, Johannesburg OR Tambo to Nairobi, and Doha Hamad to Kigali. Major carriers serving East Africa include Kenya Airways, Ethiopian Airlines, Emirates, Qatar Airways, Turkish Airlines, British Airways, KLM Royal Dutch Airlines, Lufthansa, Swiss International Air Lines, RwandAir, Fly540, and many regional and low-cost operators.
             </p>
             <p>
-              Planning a safari? Coordinate your international flight with a C.A.T.S safari package. Our team matches arrival schedules to lodge check-ins, arranges airport transfers across Kenya, Tanzania, Uganda and Rwanda, and books domestic fly-in connections to remote safari destinations including Masai Mara, Amboseli, Samburu, Serengeti, Ngorongoro Crater, Bwindi Impenetrable Forest, Volcanoes National Park, and every major East African airstrip. with over 15 years of combined safari experience, we deliver seamless travel logistics from takeoff to the bush.
+              Planning a safari? Coordinate your international flight with a C.A.T.S safari package. Our team matches arrival schedules to lodge check-ins, arranges airport transfers across Kenya, Tanzania, Uganda and Rwanda, and books domestic fly-in connections to remote safari destinations including Masai Mara, Amboseli, Samburu, Serengeti, Ngorongoro Crater, Bwindi Impenetrable Forest, Volcanoes National Park, and every major East African airstrip. With our team leader’s 15+ years of safari experience, we deliver seamless travel logistics from takeoff to the bush.
             </p>
           </div>
         </div>

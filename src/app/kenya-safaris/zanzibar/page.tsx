@@ -22,6 +22,7 @@ export default function Page() {
       heroImage="https://ik.imagekit.io/axd1riwnv/Kenya-14517-scaled.webp"
       safaris={filtered}
       destination="kenya"
+      path="/kenya-safaris/zanzibar"
       introContent={
         <>
           <p>
@@ -35,7 +36,7 @@ export default function Page() {
           </p>
           <p>
             Days here can be as active or restful as you choose, from snorkelling and diving the reef to Stone Town
-            walking tours, spice farm visits and dhow sunset cruises. With 15 years of experience linking safari and
+            walking tours, spice farm visits and dhow sunset cruises. With our team leader’s 15+ years of experience linking safari and
             beach itineraries, we handle the flight connections between the mainland and the island seamlessly.
           </p>
           <p>
@@ -51,7 +52,7 @@ export default function Page() {
         {
           question: 'When is the best time to visit Zanzibar?',
           answer:
-            'Zanzibar is warm throughout the year, with the clearest beach weather generally from June to October and again from December to February. The short rains in November and the longer rains around March to May can bring showers, but they rarely prevent a rewarding island stay. We use our 15 years of East Africa experience to match your Zanzibar beach holiday to the safari season and your preferred activities.',
+            'Zanzibar is warm throughout the year, with the clearest beach weather generally from June to October and again from December to February. The short rains in November and the longer rains around March to May can bring showers, but they rarely prevent a rewarding island stay. We use our team leader’s 15+ years of East Africa experience to match your Zanzibar beach holiday to the safari season and your preferred activities.',
         },
         {
           question: 'How do I get from Kenya or Tanzania to Zanzibar?',
@@ -96,7 +97,7 @@ export default function Page() {
         {
           question: 'Can CATS customise Zanzibar with a safari or honeymoon?',
           answer:
-            'Yes, we regularly tailor Zanzibar as a stand-alone escape, a romantic honeymoon or the final chapter of a Kenya or Tanzania safari. You can choose private 4x4 game drives, a slower beach schedule, diving days, a Stone Town stay or a special dinner and sunset cruise. With 15 years of planning East African journeys, we coordinate the flights, guides and room categories into one coherent trip.',
+            'Yes, we regularly tailor Zanzibar as a stand-alone escape, a romantic honeymoon or the final chapter of a Kenya or Tanzania safari. You can choose private 4x4 game drives, a slower beach schedule, diving days, a Stone Town stay or a special dinner and sunset cruise. With our team leader’s 15+ years of planning East African journeys, we coordinate the flights, guides and room categories into one coherent trip.',
         },
         {
           question: 'How much should I budget for tipping in Zanzibar?',

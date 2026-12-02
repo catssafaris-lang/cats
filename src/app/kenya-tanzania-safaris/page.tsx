@@ -25,7 +25,7 @@ export default function Page() {
           <p>
             The Masai Mara and the Serengeti are a single connected ecosystem split by an international border, and a
             Kenya-Tanzania safari lets you experience both halves in one itinerary. C.A.T.S Safaris has coordinated
-            these cross-border journeys for 15 years, handling the border crossing, vehicle changes and permit
+            these cross-border journeys under a team leader with 15+ years of experience, handling the border crossing, vehicle changes and permit
             paperwork so the transition feels seamless.
           </p>
           <p>
@@ -80,7 +80,7 @@ export default function Page() {
         {
           question: 'How long should a Kenya-Tanzania safari take?',
           answer:
-            'Most meaningful combined itineraries take around eight to fifteen days, allowing several nights in the Mara and enough time in the Serengeti, Ngorongoro or Tarangire. Shorter trips can be designed with flights and fewer parks, but they involve more transitions and less flexibility for wildlife viewing. Our 15 years of East African planning help us protect game-drive time while keeping travel days realistic.',
+            'Most meaningful combined itineraries take around eight to fifteen days, allowing several nights in the Mara and enough time in the Serengeti, Ngorongoro or Tarangire. Shorter trips can be designed with flights and fewer parks, but they involve more transitions and less flexibility for wildlife viewing. Our team leader’s 15+ years of East African planning help us protect game-drive time while keeping travel days realistic.',
         },
         {
           question: 'Is a Kenya-Tanzania safari safe?',

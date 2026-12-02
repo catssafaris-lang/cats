@@ -887,7 +887,7 @@ export default function DomesticFlightsClient() {
                         Let Us Arrange Your Bush Flight
                     </h2>
                     <p className="text-lg text-white/85 mb-8">
-                        With 15 years connecting travelers to Africa's wildest places, C.A.T.S will help you find
+                        With a team leader who has spent 15+ years connecting travelers to Africa's wildest places, C.A.T.S will help you find
                         the right bush flight to complete your safari.
                     </p>
                     <a

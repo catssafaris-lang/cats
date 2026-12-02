@@ -22,6 +22,7 @@ export default function Page() {
       heroImage="https://ik.imagekit.io/axd1riwnv/Kenya-14517-scaled.webp"
       safaris={filtered}
       destination="kenya"
+      path="/kenya-safaris/diani-excursions"
       introContent={
         <>
           <p>
@@ -39,7 +40,7 @@ export default function Page() {
             add overnight stays in Tsavo or Amboseli.
           </p>
           <p>
-            With 15 years of coastal operating experience, we know exactly how to time these excursions around tides,
+            With our team leader’s 15+ years of coastal operating experience, we know exactly how to time these excursions around tides,
             traffic and daylight for the smoothest possible day out.
           </p>
         </>
@@ -58,7 +59,7 @@ export default function Page() {
         {
           question: 'Are Diani day trips and safaris safe?',
           answer:
-            "Yes, our 15 years of coastal operating experience guide every road, marine and wildlife excursion. A professional driver-guide manages park rules and wildlife distances in Tsavo, while licensed boat crews follow marine safety procedures around Wasini Island and Kisite Marine Park. We monitor weather, tides and road conditions and will recommend a safe alternative if conditions make an activity unsuitable.",
+            "Yes, our team leader’s 15+ years of coastal operating experience guide every road, marine and wildlife excursion. A professional driver-guide manages park rules and wildlife distances in Tsavo, while licensed boat crews follow marine safety procedures around Wasini Island and Kisite Marine Park. We monitor weather, tides and road conditions and will recommend a safe alternative if conditions make an activity unsuitable.",
         },
         {
           question: 'Are these Diani excursions suitable for families with children?',

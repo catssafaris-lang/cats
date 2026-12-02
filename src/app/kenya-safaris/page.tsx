@@ -24,7 +24,7 @@ export default function Page() {
         <>
           <p>
             Kenya is the safari that set the standard for East Africa, and Collective African Tours &amp; Safaris
-            (C.A.T.S Safaris) has spent 15 years turning that promise into carefully guided journeys. A Kenya safari
+            (C.A.T.S Safaris) draws on its team leader’s 15+ years in turning that promise into carefully guided journeys. A Kenya safari
             with C.A.T.S can begin in Nairobi and roll out to the golden grasslands of the{' '}
             <Link href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
               Masai Mara
@@ -88,7 +88,7 @@ export default function Page() {
         {
           question: "Is a Kenya safari safe for international visitors?",
           answer:
-            "Yes, a Kenya safari is safe when planned with a reputable operator and sensible travel habits. For 15 years C.A.T.S Safaris has used experienced driver-guides who understand wildlife behaviour, park rules, local roads and the correct distance to keep from animals. Guests should remain inside the vehicle unless the guide authorises a safe stop, follow camp instructions, secure valuables and avoid walking unaccompanied after dark.",
+            "Yes, a Kenya safari is safe when planned with a reputable operator and sensible travel habits. Guided by a team leader with 15+ years of experience, C.A.T.S Safaris has used experienced driver-guides who understand wildlife behaviour, park rules, local roads and the correct distance to keep from animals. Guests should remain inside the vehicle unless the guide authorises a safe stop, follow camp instructions, secure valuables and avoid walking unaccompanied after dark.",
         },
         {
           question: "Are Kenya safaris suitable for families with children?",

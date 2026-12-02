@@ -60,6 +60,49 @@ export const sharedExcursionFaqs: LandingFaq[] = [
 
 export const excursionLandings: ExcursionLanding[] = [
   {
+    slug: 'nairobi-national-park-safari',
+    productId: 'nairobi-np-private',
+    h1: 'Nairobi National Park Safari: Private Half-Day Game Drive from Your Hotel',
+    metaTitle: 'Nairobi National Park Safari & Day Trip | Private Game Drive',
+    metaDescription:
+      'Private Nairobi National Park safari with hotel or JKIA pickup: an early game drive for rhino, lion, giraffe and buffalo with the city skyline behind. Park fees and water included, from USD 180 per person.',
+    keywords: [
+      'Nairobi National Park safari',
+      'Nairobi National Park day trip',
+      'Nairobi National Park tour',
+      'Nairobi National Park game drive',
+      'Nairobi safari half day',
+      'things to do in Nairobi',
+    ],
+    eyebrow: 'Nairobi Excursion · Langata Road',
+    intro: [
+      'Nairobi National Park is Kenya\'s first national park, established in 1946, and lies only about 7 km from the city centre. Its open grasslands, acacia valleys and riverine forest support black and white rhino, lion, buffalo, giraffe, zebra, eland and hippo, with more than 400 bird species recorded. It is one of the few places on earth where you can watch a rhino graze with a city skyline on the horizon.',
+      'Our private half-day safari starts with a 6:00 AM pickup from your Nairobi hotel or JKIA, so you enter the park in the cool early light when animals are most active. The 4x4 Land Cruiser and driver-guide are reserved for your party, and you are back at your hotel or the airport around midday. Prefer a full day? Our Nairobi National Park & City Tour adds the Sheldrick elephant orphanage and the Giraffe Centre.',
+      'Please note: Nairobi National Park has no wild elephants, so it is not a Big Five park. For elephants, add the Sheldrick orphanage visit or join a safari to Amboseli or the Masai Mara.',
+    ],
+    experience: [
+      { title: 'Early game drive', text: 'Enter through the main KWS gate on Langata Road at opening time and head into the plains, where lion, rhino, buffalo and giraffe are commonly encountered. Sightings depend on the day and season.' },
+      { title: 'Rhino country', text: 'The park is one of Kenya\'s key rhino sanctuaries. Your guide reads tracks and recent reports to give you the best chance of finding black or white rhino.' },
+      { title: 'Ivory Burning Site', text: 'Pause at the monument where Kenya burned seized ivory in 1989, a turning point in the fight against the ivory trade.' },
+      { title: 'Hippo pools', text: 'Where time allows, a short guided walk at the hippo pools on the Mbagathi-Athi river, with hippos, crocodiles and riverine birds.' },
+    ],
+    goodToKnow: [
+      'Private 4x4 Land Cruiser with pop-up roof and English-speaking driver-guide',
+      'Pickup about 6:00 AM, back around 11:30 AM to 12:00 PM',
+      'Park entrance fees, bottled water and government taxes included',
+      'Group joining and full-day city tour options are also available',
+      'Bring a warm layer: early mornings in Nairobi can be cool',
+    ],
+    faqs: [
+      { q: 'How far is Nairobi National Park from the city centre?', a: 'About 7 km. The main gate on Langata Road is typically 20 to 40 minutes from central hotels, depending on traffic, which is why we start early.' },
+      { q: 'What animals can I see in Nairobi National Park?', a: 'Lion, black and white rhino, buffalo, Maasai giraffe, zebra, eland, hartebeest, warthog, ostrich and hippo are commonly encountered, and leopard and cheetah are seen occasionally. There are no wild elephants in the park.' },
+      { q: 'Is a half day enough?', a: 'Yes. A half-day game drive covers the main plains and gives a good chance of rhino and lion. If you want more time or to add the Sheldrick orphanage and Giraffe Centre, choose the full-day Nairobi National Park & City Tour.' },
+      { q: 'What is the best time of day to visit?', a: 'Early morning, when the park opens. Animals are more active, the light is softer for photography and traffic out of Nairobi is lighter.' },
+      { q: 'Can I visit Nairobi National Park on a layover?', a: 'Often, yes, if you have enough time between flights and meet Kenya\'s entry requirements. See our Nairobi layover safari page for timing guidance.' },
+      { q: 'Is there a cheaper shared option?', a: 'Yes. Our half-day group joining tour shares the vehicle with other travellers. It runs subject to availability and confirmed numbers.' },
+    ],
+  },
+  {
     slug: 'giraffe-centre-tour-nairobi',
     productId: 'nairobi-city-tour',
     h1: 'Giraffe Centre Tour Nairobi: Private Day with Game Drive & Sheldrick',

@@ -35,6 +35,10 @@ interface Props {
   groups?: SafariGroup[];
   faqs?: FAQItem[];
   relatedDestinations?: RelatedDestination[];
+  /** Canonical path, e.g. /kenya-safaris/masai-mara. Enables breadcrumbs and structured data. */
+  path?: string;
+  quickFacts?: { label: string; value: string }[];
+  guides?: { title: string; href: string }[];
 }
 
 function SafariCard({ safari, destination }: { safari: Safari; destination: string }) {
@@ -128,6 +132,9 @@ export default function SafariListingPage({
   groups,
   faqs,
   relatedDestinations,
+  path,
+  quickFacts,
+  guides,
 }: Props) {
   const [search, setSearch] = useState('');
   const [durationFilter, setDurationFilter] = useState('all');
@@ -161,11 +168,54 @@ export default function SafariListingPage({
 
   return (
     <main className="bg-[var(--warm-ivory)]">
+      {path && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify([
+              {
+                '@context': 'https://schema.org',
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                  { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.catssafaris.com' },
+                  { '@type': 'ListItem', position: 2, name: 'Kenya Safaris', item: 'https://www.catssafaris.com/kenya-safaris' },
+                  { '@type': 'ListItem', position: 3, name: title, item: `https://www.catssafaris.com${path}` },
+                ],
+              },
+              {
+                '@context': 'https://schema.org',
+                '@type': 'ItemList',
+                name: title,
+                itemListElement: safaris.map((s, i) => ({
+                  '@type': 'ListItem',
+                  position: i + 1,
+                  url: `https://www.catssafaris.com/safari/${s.slug}`,
+                  name: s.title,
+                })),
+              },
+              ...(faqs && faqs.length
+                ? [{
+                    '@context': 'https://schema.org',
+                    '@type': 'FAQPage',
+                    mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })),
+                  }]
+                : []),
+            ]),
+          }}
+        />
+      )}
       {/* Hero */}
       <section className="relative flex h-[55vh] min-h-[400px] items-center justify-center overflow-hidden text-center text-white">
         <Image src={heroImage} alt={title} fill priority className="object-cover" sizes="100vw" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/30 to-black/60" />
         <div className="relative z-10 mx-auto max-w-4xl px-6">
+          {path && (
+            <nav aria-label="Breadcrumb" className="mb-4 text-xs text-white/80">
+              <Link href="/" className="hover:text-white">Home</Link> <span aria-hidden="true">/</span>{' '}
+              <Link href="/kenya-safaris" className="hover:text-white">Kenya Safaris</Link> <span aria-hidden="true">/</span>{' '}
+              <span className="text-white">{title}</span>
+            </nav>
+          )}
           <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-[var(--golden-savannah)]">{subtitle}</p>
           <h1 className="font-playfair text-4xl leading-tight sm:text-5xl lg:text-6xl">{title}</h1>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-white/90 sm:text-lg">{description}</p>
@@ -182,10 +232,25 @@ export default function SafariListingPage({
         </section>
       )}
 
+      {/* Quick facts */}
+      {quickFacts && quickFacts.length > 0 && (
+        <section className="mx-auto max-w-5xl px-6 pb-14" aria-label="At a glance">
+          <h2 className="font-playfair mb-6 text-center text-3xl font-bold text-[var(--cats-green)]">At a Glance</h2>
+          <dl className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {quickFacts.map((f) => (
+              <div key={f.label} className="rounded-2xl border border-[var(--savannah-dust)] bg-white p-5">
+                <dt className="text-xs font-semibold uppercase tracking-wider text-[var(--forest-canopy)]">{f.label}</dt>
+                <dd className="mt-2 text-sm leading-6 text-[var(--driftwood)]">{f.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
+
       {/* Trust strip */}
       <section className="border-y border-[var(--savannah-dust)] bg-[var(--cats-cream)] py-4">
         <div className="mx-auto flex max-w-5xl flex-col items-center justify-center gap-2 px-6 text-center text-sm font-semibold uppercase tracking-wide text-[var(--forest-canopy)] sm:flex-row sm:gap-4">
-          <span>15+ years of East African tourism expertise</span>
+          <span>Team leader with 15+ years of East African tourism experience</span>
           <span className="hidden text-[var(--golden-savannah)] sm:inline">|</span>
           <span>professionally operated</span>
           <span className="hidden text-[var(--golden-savannah)] sm:inline">|</span>
@@ -258,6 +323,22 @@ export default function SafariListingPage({
           <div className="mt-10">
             <FAQAccordion faqs={faqs} />
           </div>
+        </section>
+      )}
+
+      {/* Planning guides (internal links) */}
+      {guides && guides.length > 0 && (
+        <section className="mx-auto max-w-5xl px-6 pt-16">
+          <h2 className="font-playfair text-center text-3xl font-bold text-[var(--cats-green)]">Plan Your Trip</h2>
+          <ul className="mt-6 flex flex-wrap justify-center gap-3">
+            {guides.map((g) => (
+              <li key={g.href}>
+                <Link href={g.href} className="inline-block rounded-full border border-[var(--forest-canopy)] px-4 py-2 text-sm font-semibold text-[var(--forest-canopy)] transition hover:bg-[var(--forest-canopy)] hover:text-white">
+                  {g.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </section>
       )}
 
