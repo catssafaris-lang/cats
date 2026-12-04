@@ -9,6 +9,7 @@ export default function sitemap() {
   const staticPages = [
     { url: '', priority: 1.0, changeFrequency: 'weekly' as const },
     { url: '/kenya-safaris', priority: 0.9, changeFrequency: 'weekly' as const },
+    { url: '/kenya-parks', priority: 0.8, changeFrequency: 'monthly' as const },
     { url: '/private-tours', priority: 0.9, changeFrequency: 'weekly' as const },
     { url: '/group-tours', priority: 0.9, changeFrequency: 'weekly' as const },
     { url: '/festive-season-safaris', priority: 0.9, changeFrequency: 'weekly' as const },

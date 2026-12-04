@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { safaris } from '@/data/safaris';
 import HomeClient from './HomeClient';
 import TourStyleTabs from '@/components/TourStyleTabs';
+import { kenyaParks, homepageParkSlugs } from '@/data/kenyaParks';
 import { privateNairobiTours, groupNairobiTours, groupCoastTours, festiveNairobiTours, toCard } from '@/data/tourStyles';
 
 export const metadata: Metadata = {
@@ -133,6 +134,32 @@ export default function HomePage() {
                   <h3 className="font-playfair text-xl font-bold text-white">{d.title}</h3>
                   <p className="mt-1 text-sm text-white/70">{d.desc}</p>
                   <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[var(--golden-savannah)]">View Packages <svg className="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path d="M9 5l7 7-7 7" /></svg></span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* KENYA PARKS */}
+      <section className="py-16 md:py-20 bg-[#f7f4ed]">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--sunset-bronze)]">Kenya Parks Guide</p>
+              <h2 className="mt-2 font-playfair text-3xl font-bold text-[var(--driftwood)] sm:text-4xl">Kenya&apos;s National Parks, Reserves &amp; Conservancies</h2>
+              <p className="mt-3 max-w-2xl text-[var(--misty-sage)]">What each park is known for, how far it is from Nairobi and which safaris go there.</p>
+            </div>
+            <Link href="/kenya-parks" className="inline-flex flex-shrink-0 items-center gap-2 rounded-lg bg-[#856d3c] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#6f5a31]">View All Kenya Parks</Link>
+          </div>
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {homepageParkSlugs.map((slug) => kenyaParks.find((p) => p.slug === slug)).filter((p): p is NonNullable<typeof p> => Boolean(p && p.image)).map((p) => (
+              <Link key={p.slug} href={`/kenya-parks#${p.slug}`} className="group relative block h-64 overflow-hidden rounded-2xl shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+                <Image src={p.image as string} alt={p.imageAlt || p.name} fill loading="lazy" className="object-cover transition-transform duration-500 group-hover:scale-105" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
+                <div className="absolute bottom-0 left-0 right-0 p-5">
+                  <h3 className="font-playfair text-lg font-bold text-white">{p.name}</h3>
+                  <p className="mt-1 text-xs text-white/75">{p.bestFor}</p>
                 </div>
               </Link>
             ))}
