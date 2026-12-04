@@ -58,8 +58,8 @@ export default function HomeClient({ slides }: { slides: Slide[] }) {
                 <div className="max-w-6xl">
                   <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs sm:text-sm font-bold uppercase tracking-[0.15em] text-white backdrop-blur-sm">{slide.tag}</span>
                   {slide.primary
-                    ? <h1 className="mt-4 sm:mt-6 font-playfair text-3xl font-bold leading-[1.1] text-white sm:text-5xl md:text-6xl xl:text-7xl drop-shadow-lg" style={{ whiteSpace: 'pre-line' }}>{slide.heading}</h1>
-                    : <h2 className="mt-4 sm:mt-6 font-playfair text-3xl font-bold leading-[1.1] text-white sm:text-6xl lg:text-7xl xl:text-8xl drop-shadow-lg" style={{ whiteSpace: 'pre-line' }}>{slide.heading}</h2>}
+                    ? <h1 className="mt-4 sm:mt-6 font-playfair text-3xl font-bold leading-[1.1] text-white sm:text-5xl lg:text-6xl xl:text-7xl drop-shadow-lg" style={{ whiteSpace: 'pre-line' }}>{slide.heading}</h1>
+                    : <h2 className="mt-4 sm:mt-6 font-playfair text-3xl font-bold leading-[1.1] text-white sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl drop-shadow-lg" style={{ whiteSpace: 'pre-line' }}>{slide.heading}</h2>}
                   <p className="mt-4 sm:mt-6 max-w-4xl text-sm leading-relaxed text-white/90 line-clamp-3 sm:line-clamp-none sm:text-xl xl:text-2xl drop-shadow">{slide.description}</p>
                   <div className="mt-6 sm:mt-8 flex flex-row flex-wrap gap-3 sm:gap-4">
                     <Link href={slide.cta.href} className="rounded-lg bg-[var(--sunset-bronze)] px-5 py-3 text-sm sm:text-base sm:px-8 sm:py-3.5 text-center font-semibold text-white shadow-lg transition hover:bg-[#8c7544] hover:shadow-xl">{slide.cta.label}</Link>
