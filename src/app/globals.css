@@ -76,3 +76,9 @@ html { scroll-behavior: smooth; }
 .VIpgJd-ZVi9od-ORHb-OEVmcd, .VIpgJd-ZVi9od-aZ2wEe-wOHMyf, .VIpgJd-yAWNEb-L7lbkb { display: none !important; }
 body { top: 0 !important; position: static !important; }
 font[style] { background: transparent !important; box-shadow: none !important; }
+
+/* Homepage slider: compact text on short laptop screens so the trust strip stays in view */
+@media (min-width: 640px) and (max-height: 820px) {
+  .hero-title { font-size: 2.4rem !important; line-height: 1.1; margin-top: 0.6rem !important; }
+  .hero-desc { font-size: 1rem !important; margin-top: 0.6rem !important; }
+}
