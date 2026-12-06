@@ -34,6 +34,7 @@ function DesktopDropdown({ section, onClose }: { section: NavSection; onClose: (
   const [flyoutItem, setFlyoutItem] = useState<NavDropdownItem | null>(null);
   const isKenyaSafaris = section.name === 'Kenya Safaris';
   const isExperiences = section.name === 'Experiences';
+  const isParks = section.name === 'Kenya Parks';
 
   return (
     <div className="absolute top-full left-0 mt-0 z-50" style={{ minWidth: 260 }}>
@@ -126,8 +127,40 @@ function DesktopDropdown({ section, onClose }: { section: NavSection; onClose: (
           </div>
         )}
 
+        {/* Kenya Parks: parks & reserves + conservancies */}
+        {isParks && (
+          <div className="p-4 grid grid-cols-2 gap-x-6" style={{ width: 520 }}>
+            {[
+              { title: 'National Parks & Reserves', items: section.dropdown!.filter((i) => i.description !== 'Conservancy') },
+              { title: 'Conservancies', items: section.dropdown!.filter((i) => i.description === 'Conservancy') },
+            ].map((group) => (
+              <div key={group.title}>
+                <span className="block px-3 pb-2 text-[11px] font-bold uppercase tracking-wider" style={{ color: C.dropGold }}>{group.title}</span>
+                {group.items.map((item) => (
+                  <Link
+                    key={item.name}
+                    href={item.href}
+                    onClick={onClose}
+                    className="block px-3 py-1.5 text-sm rounded transition-colors"
+                    style={{ color: C.dropText }}
+                    onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = C.dropHover; (e.currentTarget as HTMLElement).style.color = C.dropGold; }}
+                    onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = 'transparent'; (e.currentTarget as HTMLElement).style.color = C.dropText; }}
+                  >
+                    {item.name}
+                  </Link>
+                ))}
+                {group.title === 'Conservancies' && (
+                  <Link href="/kenya-parks" onClick={onClose} className="block px-3 pt-4 text-sm font-semibold" style={{ color: C.dropGold }}>
+                    View All Kenya Parks →
+                  </Link>
+                )}
+              </div>
+            ))}
+          </div>
+        )}
+
         {/* Travel Info / other: simple list */}
-        {!isKenyaSafaris && !isExperiences && (
+        {!isKenyaSafaris && !isExperiences && !isParks && (
           <div className="py-3" style={{ width: 260 }}>
             {section.dropdown!.map((item) => (
               <Link
