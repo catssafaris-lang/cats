@@ -415,9 +415,9 @@ export default function Header() {
 
       {/* ═══ MAIN NAVIGATION BAR — white/ivory ═══ */}
       <header className="shadow-md border-b" style={{ background: C.navBg, borderColor: '#e5e2db' }}>
-        <div className="max-w-[1400px] mx-auto px-3 flex items-center h-[80px]">
+        <div className="max-w-[1400px] min-[1700px]:max-w-[1680px] mx-auto px-3 flex flex-wrap items-center min-h-[80px]">
           {/* Logo */}
-          <Link href="/" className="flex-shrink-0 mr-6">
+          <Link href="/" className="flex-shrink-0 mr-2 sm:mr-6 h-[80px] flex items-center">
             <Image
               src="/cats-logo-header.jpg"
               alt="Collective African Tours & Safaris (C.A.T.S)"
@@ -439,13 +439,13 @@ export default function Header() {
               alt="C.A.T.S Safaris"
               width={794}
               height={162}
-              className="h-[44px] max-w-[52vw] w-auto object-contain sm:hidden"
+              className="h-[44px] max-w-[calc(100vw-188px)] w-auto object-contain sm:hidden"
               priority
             />
           </Link>
 
           {/* Desktop nav — dark text on white background */}
-          <nav ref={navRef} className="hidden xl:flex flex-nowrap items-center gap-0 ml-auto">
+          <nav ref={navRef} className="hidden xl:flex flex-nowrap items-center justify-center gap-0 xl:w-full xl:h-11 xl:border-t xl:border-[#e5e2db] min-[1700px]:w-auto min-[1700px]:h-auto min-[1700px]:border-0 min-[1700px]:ml-auto">
             <Link
               href="/"
               className="px-2.5 xl:px-3 py-2 text-[13px] font-semibold rounded transition-colors whitespace-nowrap"

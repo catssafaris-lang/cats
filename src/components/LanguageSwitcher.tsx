@@ -230,7 +230,7 @@ export default function LanguageSwitcher({ variant = 'dark' }: { variant?: 'dark
         aria-label="Choose language"
         value={lang}
         onChange={(e) => choose(e.target.value)}
-        className="text-[11px] font-semibold rounded px-1 py-0.5 cursor-pointer max-w-[118px] md:max-w-[150px] focus:outline-none focus:ring-1"
+        className="text-[11px] font-semibold rounded px-1 py-0.5 cursor-pointer max-w-[96px] sm:max-w-[118px] md:max-w-[150px] focus:outline-none focus:ring-1"
         style={
           variant === 'dark'
             ? { background: '#2d3530', color: '#fff', border: '1px solid #a68b52' }

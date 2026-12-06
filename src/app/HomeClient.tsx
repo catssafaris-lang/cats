@@ -46,7 +46,7 @@ export default function HomeClient({ slides }: { slides: Slide[] }) {
   }, [next, isPaused]);
 
   return (
-    <section className="relative h-[calc(100svh-64px)] min-h-[620px] max-h-[680px] sm:h-[calc(100vh-332px)] sm:min-h-[420px] sm:max-h-[620px] overflow-hidden w-full">
+    <section className="relative h-[calc(100svh-64px)] min-h-[620px] max-h-[680px] sm:h-[calc(100vh-332px)] sm:min-h-[420px] sm:max-h-[620px] xl:h-[calc(100vh-376px)] xl:min-h-[400px] min-[1700px]:h-[calc(100vh-332px)] min-[1700px]:min-h-[420px] overflow-hidden w-full">
       <div className="relative h-full w-full" onMouseEnter={() => setIsPaused(true)} onMouseLeave={() => setIsPaused(false)} aria-label="Safari highlights slideshow">
         {slides.map((slide, i) => (
           <div key={i} className={`absolute inset-0 transition-opacity duration-1000 ${i === current ? 'opacity-100 z-10' : 'opacity-0 z-0'}`}>
