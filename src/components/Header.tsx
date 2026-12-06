@@ -419,27 +419,27 @@ export default function Header() {
           {/* Logo */}
           <Link href="/" className="flex-shrink-0 mr-6">
             <Image
-              src="/cats-logo-full.jpg"
+              src="/cats-logo-header.jpg"
               alt="Collective African Tours & Safaris (C.A.T.S)"
-              width={400}
-              height={88}
-              className="h-[70px] w-auto object-contain hidden lg:block"
+              width={794}
+              height={162}
+              className="h-[72px] w-auto object-contain hidden lg:block"
               priority
             />
             <Image
-              src="/cats-logo-full.jpg"
+              src="/cats-logo-header.jpg"
               alt="Collective African Tours & Safaris (C.A.T.S)"
-              width={280}
-              height={64}
-              className="h-[56px] w-auto object-contain hidden sm:block lg:hidden"
+              width={794}
+              height={162}
+              className="h-[60px] w-auto object-contain hidden sm:block lg:hidden"
               priority
             />
             <Image
-              src="/cats-logo-full.jpg"
+              src="/cats-logo-header.jpg"
               alt="C.A.T.S Safaris"
-              width={200}
-              height={52}
-              className="h-[46px] w-auto object-contain sm:hidden"
+              width={794}
+              height={162}
+              className="h-[44px] max-w-[52vw] w-auto object-contain sm:hidden"
               priority
             />
           </Link>
