@@ -478,10 +478,10 @@ export default function Header() {
           </Link>
 
           {/* Desktop nav — dark text on white background */}
-          <nav ref={navRef} className="hidden xl:flex flex-nowrap items-center justify-center gap-0 xl:w-full xl:h-11 xl:border-t xl:border-[#e5e2db] min-[1700px]:w-auto min-[1700px]:h-auto min-[1700px]:border-0 min-[1700px]:ml-auto">
+          <nav ref={navRef} className="hidden xl:flex flex-nowrap items-center justify-center gap-0 xl:w-full xl:h-11 xl:border-t xl:border-[#e5e2db] min-[1900px]:w-auto min-[1900px]:h-auto min-[1900px]:border-0 min-[1900px]:ml-auto">
             <Link
               href="/"
-              className="px-2.5 xl:px-3 py-2 text-[13px] font-semibold rounded transition-colors whitespace-nowrap"
+              className="px-2.5 xl:px-1 min-[1440px]:px-1.5 min-[1900px]:px-3 py-2 text-[13px] xl:text-[12px] min-[1900px]:text-[13px] font-semibold rounded transition-colors whitespace-nowrap"
               style={{ color: C.navText }}
               onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.color = C.navHover; }}
               onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.color = C.navText; }}
@@ -495,7 +495,7 @@ export default function Header() {
                   <Link
                     key={section.name}
                     href={section.href!}
-                    className="px-2.5 xl:px-3 py-2 text-[13px] font-semibold rounded transition-colors whitespace-nowrap"
+                    className="px-2.5 xl:px-1 min-[1440px]:px-1.5 min-[1900px]:px-3 py-2 text-[13px] xl:text-[12px] min-[1900px]:text-[13px] font-semibold rounded transition-colors whitespace-nowrap"
                     style={{ color: C.navText }}
                     onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.color = C.navHover; }}
                     onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.color = C.navText; }}
@@ -513,11 +513,11 @@ export default function Header() {
                   onMouseEnter={() => openDropdown(section.name)}
                   onMouseLeave={scheduleClose}
                 >
-                  <div className="flex items-center gap-0 px-2.5 xl:px-3 py-2 cursor-pointer">
+                  <div className="flex items-center gap-0 px-2.5 xl:px-1 min-[1440px]:px-1.5 min-[1900px]:px-3 py-2 cursor-pointer">
                     {section.href ? (
                       <Link
                         href={section.href}
-                        className="text-[13px] font-semibold transition-colors whitespace-nowrap"
+                        className="text-[13px] xl:text-[12px] min-[1900px]:text-[13px] font-semibold transition-colors whitespace-nowrap"
                         style={{ color: isActive ? C.navHover : C.navText }}
                         onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.color = C.navHover; }}
                         onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.color = isActive ? C.navHover : C.navText; }}
@@ -526,7 +526,7 @@ export default function Header() {
                       </Link>
                     ) : (
                       <span
-                        className="text-[13px] font-semibold transition-colors whitespace-nowrap"
+                        className="text-[13px] xl:text-[12px] min-[1900px]:text-[13px] font-semibold transition-colors whitespace-nowrap"
                         style={{ color: isActive ? C.navHover : C.navText }}
                       >
                         {section.name}
