@@ -34,7 +34,7 @@ function DesktopDropdown({ section, onClose }: { section: NavSection; onClose: (
   const [flyoutItem, setFlyoutItem] = useState<NavDropdownItem | null>(null);
   const isKenyaSafaris = section.name === 'Kenya Safaris';
   const isExperiences = section.name === 'Experiences';
-  const isParks = section.name === 'Kenya Parks';
+  const isParks = section.name === 'Kenya Parks' || section.name === 'Tanzania Parks';
 
   return (
     <div className="absolute top-full left-0 mt-0 z-50" style={{ minWidth: 260 }}>
@@ -129,11 +129,11 @@ function DesktopDropdown({ section, onClose }: { section: NavSection; onClose: (
 
         {/* Kenya Parks: parks & reserves + conservancies */}
         {isParks && (
-          <div className="p-4 grid grid-cols-2 gap-x-6" style={{ width: 520 }}>
+          <div className={`p-4 grid gap-x-6 ${section.name === 'Kenya Parks' ? 'grid-cols-2' : 'grid-cols-1'}`} style={{ width: section.name === 'Kenya Parks' ? 520 : 300 }}>
             {[
-              { title: 'National Parks & Reserves', items: section.dropdown!.filter((i) => i.description !== 'Conservancy') },
+              { title: section.name === 'Kenya Parks' ? 'National Parks & Reserves' : 'National Parks & Conservation Areas', items: section.dropdown!.filter((i) => i.description !== 'Conservancy') },
               { title: 'Conservancies', items: section.dropdown!.filter((i) => i.description === 'Conservancy') },
-            ].map((group) => (
+            ].filter((group) => group.items.length > 0).map((group, gi, groups) => (
               <div key={group.title}>
                 <span className="block px-3 pb-2 text-[11px] font-bold uppercase tracking-wider" style={{ color: C.dropGold }}>{group.title}</span>
                 {group.items.map((item) => (
@@ -149,9 +149,9 @@ function DesktopDropdown({ section, onClose }: { section: NavSection; onClose: (
                     {item.name}
                   </Link>
                 ))}
-                {group.title === 'Conservancies' && (
-                  <Link href="/kenya-parks" onClick={onClose} className="block px-3 pt-4 text-sm font-semibold" style={{ color: C.dropGold }}>
-                    View All Kenya Parks →
+                {gi === groups.length - 1 && (
+                  <Link href={section.href || '/kenya-parks'} onClick={onClose} className="block px-3 pt-4 text-sm font-semibold" style={{ color: C.dropGold }}>
+                    View All {section.name} →
                   </Link>
                 )}
               </div>

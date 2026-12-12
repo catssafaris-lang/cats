@@ -5,6 +5,7 @@ import { safaris } from '@/data/safaris';
 import HomeClient from './HomeClient';
 import TourStyleTabs from '@/components/TourStyleTabs';
 import { kenyaParks, homepageParkSlugs } from '@/data/kenyaParks';
+import { tanzaniaParks, homepageTanzaniaParkSlugs } from '@/data/tanzaniaParks';
 import { privateNairobiTours, groupNairobiTours, groupCoastTours, festiveNairobiTours, toCard } from '@/data/tourStyles';
 
 export const metadata: Metadata = {
@@ -157,6 +158,38 @@ export default function HomePage() {
               <Link key={p.slug} href={`/kenya-parks#${p.slug}`} className="group relative block h-64 overflow-hidden rounded-2xl shadow-md transition hover:-translate-y-1 hover:shadow-xl">
                 <Image src={p.image as string} alt={p.imageAlt || p.name} fill loading="lazy" className="object-cover transition-transform duration-500 group-hover:scale-105" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
+                <div className="absolute bottom-0 left-0 right-0 p-5">
+                  <h3 className="font-playfair text-lg font-bold text-white">{p.name}</h3>
+                  <p className="mt-1 text-xs text-white/75">{p.bestFor}</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* TANZANIA PARKS */}
+      <section className="pb-16 md:pb-20 bg-[#f7f4ed]">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--sunset-bronze)]">Tanzania Parks Guide</p>
+              <h2 className="mt-2 font-playfair text-3xl font-bold text-[var(--driftwood)] sm:text-4xl">Tanzania&apos;s National Parks &amp; Conservation Areas</h2>
+              <p className="mt-3 max-w-2xl text-[var(--misty-sage)]">Serengeti, Ngorongoro, Tarangire and more: what each park is known for and which safaris go there.</p>
+            </div>
+            <Link href="/tanzania-parks" className="inline-flex flex-shrink-0 items-center gap-2 rounded-lg bg-[#856d3c] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#6f5a31]">View All Tanzania Parks</Link>
+          </div>
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {homepageTanzaniaParkSlugs.map((slug) => tanzaniaParks.find((p) => p.slug === slug)).filter((p): p is NonNullable<typeof p> => Boolean(p)).map((p) => (
+              <Link key={p.slug} href={`/tanzania-parks#${p.slug}`} className="group relative block h-64 overflow-hidden rounded-2xl bg-[#2d3530] shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+                {p.image ? (
+                  <>
+                    <Image src={p.image} alt={p.imageAlt || p.name} fill loading="lazy" className="object-cover transition-transform duration-500 group-hover:scale-105" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
+                  </>
+                ) : (
+                  <svg className="absolute left-5 top-5 h-10 w-10 text-[#d4b97a]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.6} aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" d="M3 20l6-12 4 7 3-4 5 9H3z" /></svg>
+                )}
                 <div className="absolute bottom-0 left-0 right-0 p-5">
                   <h3 className="font-playfair text-lg font-bold text-white">{p.name}</h3>
                   <p className="mt-1 text-xs text-white/75">{p.bestFor}</p>
