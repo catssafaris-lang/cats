@@ -38,11 +38,11 @@ export default function Page() {
           </p>
           <p>
             Combine your climb with a wildlife safari before or after; see our{' '}
-            <Link href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
               Amboseli safaris
             </Link>{' '}
             for views of Kilimanjaro from the Kenyan side, or our{' '}
-            <Link href="/tanzania-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/tanzania-safaris" className="text-[var(--forest-canopy)] underline">
               Tanzania safari tours
             </Link>{' '}
             to pair your climb with the Serengeti and Ngorongoro Crater.

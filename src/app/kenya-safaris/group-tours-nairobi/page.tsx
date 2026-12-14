@@ -29,7 +29,7 @@ export default function Page() {
             A group safari is the most cost-effective way to experience Kenya&apos;s wildlife, sharing a 4x4 Land
             Cruiser and driver-guide with a small number of fellow travellers on a fixed departure date. C.A.T.S
             Safaris runs scheduled group departures from Nairobi to{' '}
-            <Link href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
               Masai Mara
             </Link>{' '}
             and other leading parks, with the same standard of guiding as our private itineraries.
@@ -37,11 +37,11 @@ export default function Page() {
           <p>
             These tours suit solo travellers, budget-conscious groups and anyone who enjoys sharing the excitement of
             game drives with new people. Prefer complete privacy and a flexible schedule? Our{' '}
-            <Link href="/kenya-safaris/short-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/short-safaris" className="text-[var(--forest-canopy)] underline">
               private short safaris
             </Link>{' '}
             and{' '}
-            <Link href="/kenya-safaris/extended-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/extended-safaris" className="text-[var(--forest-canopy)] underline">
               extended safaris
             </Link>{' '}
             remain fully customisable. With our team leader’s 15+ years running both formats, we can advise which suits your travel

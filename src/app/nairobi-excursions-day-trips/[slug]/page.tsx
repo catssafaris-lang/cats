@@ -94,9 +94,9 @@ export default async function ExcursionLandingPage({ params }: { params: Promise
         <div className="absolute inset-0 bg-gradient-to-b from-[#2d3530]/70 via-[#2d3530]/50 to-[#2d3530]/90" />
         <div className="relative container mx-auto px-4 max-w-5xl text-white">
           <nav className="text-sm text-white/80 mb-5" aria-label="Breadcrumb">
-            <Link href="/" className="hover:text-[#d4b97a]">Home</Link>
+            <Link prefetch={false} href="/" className="hover:text-[#d4b97a]">Home</Link>
             <span className="mx-2">/</span>
-            <Link href="/nairobi-excursions-day-trips" className="hover:text-[#d4b97a]">Nairobi Excursions &amp; Day Trips</Link>
+            <Link prefetch={false} href="/nairobi-excursions-day-trips" className="hover:text-[#d4b97a]">Nairobi Excursions &amp; Day Trips</Link>
           </nav>
           <p className="uppercase tracking-[0.2em] text-xs text-[#d4b97a] mb-3">{l.eyebrow}</p>
           <h1 className="font-serif text-3xl md:text-5xl font-bold leading-tight mb-6">{l.h1}</h1>
@@ -107,7 +107,7 @@ export default async function ExcursionLandingPage({ params }: { params: Promise
             <span className="px-4 py-2 rounded-full bg-[#856d3c] font-semibold">From {product.currency || 'USD'} {product.priceFrom.toLocaleString()}</span>
           </div>
           <div className="flex flex-wrap gap-3">
-            <Link href={productUrl} className="px-7 py-3 rounded-full bg-[#856d3c] hover:bg-[#8a7343] font-semibold transition-colors">Book This Tour</Link>
+            <Link prefetch={false} href={productUrl} className="px-7 py-3 rounded-full bg-[#856d3c] hover:bg-[#8a7343] font-semibold transition-colors">Book This Tour</Link>
             <a href={wa} target="_blank" rel="noopener noreferrer" className="px-7 py-3 rounded-full border border-white/60 hover:bg-white hover:text-[#2d3530] font-semibold transition-colors">WhatsApp Us</a>
           </div>
         </div>
@@ -120,9 +120,9 @@ export default async function ExcursionLandingPage({ params }: { params: Promise
         ))}
         <p className="text-[#4a4038] leading-relaxed">
           See the full day-by-day plan, inclusions and booking form on the{' '}
-          <Link href={productUrl} className="text-[#a68b52] font-semibold underline hover:text-[#8a7343]">{product.title}</Link>{' '}
+          <Link prefetch={false} href={productUrl} className="text-[#a68b52] font-semibold underline hover:text-[#8a7343]">{product.title}</Link>{' '}
           page, or browse all{' '}
-          <Link href="/nairobi-excursions-day-trips" className="text-[#a68b52] font-semibold underline hover:text-[#8a7343]">Nairobi excursions and day trips</Link>.
+          <Link prefetch={false} href="/nairobi-excursions-day-trips" className="text-[#a68b52] font-semibold underline hover:text-[#8a7343]">Nairobi excursions and day trips</Link>.
         </p>
       </section>
 
@@ -191,12 +191,12 @@ export default async function ExcursionLandingPage({ params }: { params: Promise
         <h2 className="font-serif text-2xl font-bold text-[#2d3530] mb-6">More Nairobi Excursions &amp; Day Trips</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {others.map((o) => (
-            <Link key={o.slug} href={`/nairobi-excursions-day-trips/${o.slug}`} className="block bg-white rounded-xl p-5 border border-[#e8e0d0] hover:border-[#a68b52] transition-colors">
+            <Link prefetch={false} key={o.slug} href={`/nairobi-excursions-day-trips/${o.slug}`} className="block bg-white rounded-xl p-5 border border-[#e8e0d0] hover:border-[#a68b52] transition-colors">
               <p className="text-xs uppercase tracking-wider text-[#a68b52] mb-1">{o.eyebrow}</p>
               <p className="font-semibold text-[#2d3530]">{o.h1.split(':')[0]}</p>
             </Link>
           ))}
-          <Link href="/kenya-safaris" className="block bg-white rounded-xl p-5 border border-[#e8e0d0] hover:border-[#a68b52] transition-colors">
+          <Link prefetch={false} href="/kenya-safaris" className="block bg-white rounded-xl p-5 border border-[#e8e0d0] hover:border-[#a68b52] transition-colors">
             <p className="text-xs uppercase tracking-wider text-[#a68b52] mb-1">Multi-day</p>
             <p className="font-semibold text-[#2d3530]">Kenya Safari Packages</p>
           </Link>
@@ -209,7 +209,7 @@ export default async function ExcursionLandingPage({ params }: { params: Promise
           <h2 className="font-serif text-2xl md:text-3xl font-bold mb-3">Ready to Book?</h2>
           <p className="text-white/85 mb-6">Choose your date and send your request. Our excursions team confirms availability and replies with your quote.</p>
           <div className="flex flex-wrap justify-center gap-3">
-            <Link href={productUrl} className="px-7 py-3 rounded-full bg-[#856d3c] hover:bg-[#8a7343] font-semibold transition-colors">Book This Tour</Link>
+            <Link prefetch={false} href={productUrl} className="px-7 py-3 rounded-full bg-[#856d3c] hover:bg-[#8a7343] font-semibold transition-colors">Book This Tour</Link>
             <a href={wa} target="_blank" rel="noopener noreferrer" className="px-7 py-3 rounded-full border border-white/60 hover:bg-white hover:text-[#2d3530] font-semibold transition-colors">WhatsApp +254 723 951 388</a>
           </div>
         </div>

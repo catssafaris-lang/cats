@@ -34,7 +34,7 @@ export default function Page() {
             These day trips run with a private guide and vehicle and can start early to make the most of morning
             wildlife activity before returning you to the beach by evening. For guests wanting a longer wildlife
             encounter, our{' '}
-            <Link href="/kenya-safaris/safaris-from-diani" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/safaris-from-diani" className="text-[var(--forest-canopy)] underline">
               multi-day safaris from Diani Beach
             </Link>{' '}
             add overnight stays in Tsavo or Amboseli.

@@ -27,7 +27,7 @@ export default function TourStyleTabs({ tabs }: { tabs: Tab[] }) {
         <p className="mx-auto mt-5 max-w-2xl text-center text-stone-600">{tab.blurb}</p>
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{tab.tours.map((t) => <TourCard key={t.slug} t={t} />)}</div>
         <div className="mt-10 text-center">
-          <Link href={tab.href} className="inline-block rounded-lg bg-[var(--logo-sage)] px-8 py-3.5 font-semibold text-white transition hover:bg-[var(--forest-canopy)]">{tab.cta}</Link>
+          <Link prefetch={false} href={tab.href} className="inline-block rounded-lg bg-[var(--logo-sage)] px-8 py-3.5 font-semibold text-white transition hover:bg-[var(--forest-canopy)]">{tab.cta}</Link>
         </div>
       </div>
     </section>

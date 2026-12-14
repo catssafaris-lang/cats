@@ -303,7 +303,7 @@ export default function BookingTermsPage() {
           <p>WhatsApp: <a href="https://wa.me/254723951388" className="underline">+254 723 951 388</a></p>
         </div>
         <p className="mt-5 text-sm text-white/70">These terms are reviewed periodically. The version provided to and accepted by the client at the time of booking governs the reservation, subject to applicable law.</p>
-        <div className="mt-6 flex flex-wrap gap-4"><Link href="/contact" className="rounded-full bg-[#856d3c] text-white px-6 py-3 font-semibold">Plan with C.A.T.S Safaris</Link></div>
+        <div className="mt-6 flex flex-wrap gap-4"><Link prefetch={false} href="/contact" className="rounded-full bg-[#856d3c] text-white px-6 py-3 font-semibold">Plan with C.A.T.S Safaris</Link></div>
       </div>
     </section>
   </main>

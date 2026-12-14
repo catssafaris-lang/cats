@@ -34,11 +34,11 @@ export default function Page() {
           <p>
             Kenya is one of the few destinations where a serious wildlife safari and a genuine beach holiday sit only
             hours apart. C.A.T.S Safaris designs combined itineraries that pair game drives in parks such as{' '}
-            <Link href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
               Masai Mara
             </Link>{' '}
             or{' '}
-            <Link href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
               Amboseli
             </Link>{' '}
             with a restful stay at Diani Beach, one of Africa&apos;s most acclaimed stretches of coast.
@@ -50,7 +50,7 @@ export default function Page() {
           </p>
           <p>
             For routes that begin directly from the coast rather than Nairobi, see our{' '}
-            <Link href="/kenya-safaris/safaris-from-diani" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/safaris-from-diani" className="text-[var(--forest-canopy)] underline">
               safaris from Diani Beach
             </Link>
             .

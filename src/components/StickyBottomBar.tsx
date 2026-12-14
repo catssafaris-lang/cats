@@ -51,7 +51,7 @@ export default function StickyBottomBar() {
             <h3 className="mb-3 text-sm font-bold uppercase tracking-wider text-stone-500">Quick Navigation</h3>
             <div className="grid grid-cols-2 gap-2">
               {quickLinks.map((link) => (
-                <Link key={link.href} href={link.href} onClick={() => setNavOpen(false)} className="rounded-lg bg-stone-50 px-3 py-2.5 text-sm font-medium text-stone-700 hover:bg-[var(--warm-ivory)] hover:text-[var(--cats-green)] transition-colors">
+                <Link prefetch={false} key={link.href} href={link.href} onClick={() => setNavOpen(false)} className="rounded-lg bg-stone-50 px-3 py-2.5 text-sm font-medium text-stone-700 hover:bg-[var(--warm-ivory)] hover:text-[var(--cats-green)] transition-colors">
                   {link.name}
                 </Link>
               ))}
@@ -67,7 +67,7 @@ export default function StickyBottomBar() {
             <WhatsAppIcon />
             <span className="text-[10px] font-medium">WhatsApp</span>
           </a>
-          <Link href="/contact" className="flex flex-col items-center gap-0.5 text-white">
+          <Link prefetch={false} href="/contact" className="flex flex-col items-center gap-0.5 text-white">
             <PhoneIcon />
             <span className="text-[10px] font-medium">Call Us</span>
           </Link>
@@ -75,7 +75,7 @@ export default function StickyBottomBar() {
             <CompassIcon />
             <span className="text-[10px] font-medium">Explore</span>
           </button>
-          <Link href="/contact" className="flex flex-col items-center gap-0.5 text-white">
+          <Link prefetch={false} href="/contact" className="flex flex-col items-center gap-0.5 text-white">
             <MailIcon />
             <span className="text-[10px] font-medium">Email</span>
           </Link>
@@ -95,7 +95,7 @@ export default function StickyBottomBar() {
           <span className="text-xs font-medium">WhatsApp</span>
         </a>
         <span className="w-px h-5 bg-white/20" />
-        <Link
+        <Link prefetch={false}
           href="/contact"
           className="flex items-center gap-1.5 text-white hover:text-[var(--golden-savannah)] transition-colors px-3 py-1.5 rounded-full hover:bg-white/10"
           title="Contact us by phone"
@@ -114,7 +114,7 @@ export default function StickyBottomBar() {
           <span className="text-xs font-medium">Explore</span>
         </button>
         <span className="w-px h-5 bg-white/20" />
-        <Link
+        <Link prefetch={false}
           href="/contact"
           className="flex items-center gap-1.5 text-white hover:text-[var(--golden-savannah)] transition-colors px-3 py-1.5 rounded-full hover:bg-white/10"
           title="Email us"

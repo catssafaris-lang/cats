@@ -62,8 +62,8 @@ export default function HomeClient({ slides }: { slides: Slide[] }) {
                     : <h2 className="mt-3 sm:mt-4 font-playfair text-3xl font-bold leading-[1.1] text-white sm:text-4xl lg:text-5xl xl:text-6xl drop-shadow-lg hero-title" style={{ whiteSpace: 'pre-line' }}>{slide.heading}</h2>}
                   <p className="mt-3 sm:mt-4 max-w-3xl text-sm leading-relaxed text-white/90 line-clamp-3 sm:line-clamp-2 sm:text-lg drop-shadow hero-desc">{slide.description}</p>
                   <div className="mt-5 sm:mt-5 flex flex-row flex-wrap gap-3 sm:gap-4">
-                    <Link href={slide.cta.href} className="rounded-lg bg-[var(--sunset-bronze)] px-5 py-3 text-sm sm:text-base sm:px-8 sm:py-3.5 text-center font-semibold text-white shadow-lg transition hover:bg-[#8c7544] hover:shadow-xl">{slide.cta.label}</Link>
-                    <Link href={slide.secondary.href} className="rounded-lg border-2 border-white/60 bg-white/15 px-5 py-3 text-sm sm:text-base sm:px-8 sm:py-3.5 text-center font-semibold text-white backdrop-blur-sm transition hover:bg-white/20">{slide.secondary.label}</Link>
+                    <Link prefetch={false} href={slide.cta.href} className="rounded-lg bg-[var(--sunset-bronze)] px-5 py-3 text-sm sm:text-base sm:px-8 sm:py-3.5 text-center font-semibold text-white shadow-lg transition hover:bg-[#8c7544] hover:shadow-xl">{slide.cta.label}</Link>
+                    <Link prefetch={false} href={slide.secondary.href} className="rounded-lg border-2 border-white/60 bg-white/15 px-5 py-3 text-sm sm:text-base sm:px-8 sm:py-3.5 text-center font-semibold text-white backdrop-blur-sm transition hover:bg-white/20">{slide.secondary.label}</Link>
                   </div>
                 </div>
               </div>

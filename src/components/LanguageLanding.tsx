@@ -91,7 +91,7 @@ export default function LanguageLanding({ c }: { c: LangContent }) {
                   <p className="mt-3 flex-1 text-sm leading-6">{text}</p>
                   <p className="mt-4 font-semibold text-[var(--forest-canopy)]">{c.fromLabel(s!.priceFrom.toLocaleString('en-US'))}</p>
                   <div className="mt-4 flex flex-wrap gap-2">
-                    <Link href={`/safari/${slug}`} className="rounded-lg border border-[var(--forest-canopy)] px-4 py-2 text-xs font-semibold text-[var(--forest-canopy)] hover:bg-[var(--forest-canopy)] hover:text-white">{c.viewLabel}</Link>
+                    <Link prefetch={false} href={`/safari/${slug}`} className="rounded-lg border border-[var(--forest-canopy)] px-4 py-2 text-xs font-semibold text-[var(--forest-canopy)] hover:bg-[var(--forest-canopy)] hover:text-white">{c.viewLabel}</Link>
                     <CardBookButton slug={slug} title={s!.title} type={s!.type} label={c.bookLabel} />
                   </div>
                 </div>
@@ -123,7 +123,7 @@ export default function LanguageLanding({ c }: { c: LangContent }) {
         <div>
           <h2 className="font-playfair mb-5 text-2xl font-bold text-[var(--forest-canopy)] md:text-3xl">{c.termsTitle}</h2>
           <ul className="list-disc space-y-2 pl-5 leading-7">{c.terms.map((t) => <li key={t}>{t}</li>)}</ul>
-          <Link href="/travel-info/booking-terms" className="mt-5 inline-block font-semibold text-[#7a6435] underline underline-offset-4">{c.termsLink}</Link>
+          <Link prefetch={false} href="/travel-info/booking-terms" className="mt-5 inline-block font-semibold text-[#7a6435] underline underline-offset-4">{c.termsLink}</Link>
         </div>
       </section>
 

@@ -10,7 +10,7 @@ type Category =
   | 'Kenya Coast & Beach' | 'Nairobi National Park' | 'Gorilla Trekking' | 'Mountain Climbing';
 
 type FAQ = { category: Category; question: string; answer: ReactNode };
-const A = ({ href, children }: { href: string; children: ReactNode }) => <Link href={href} className="text-[var(--golden-savannah)] underline decoration-transparent underline-offset-4 transition hover:decoration-current">{children}</Link>;
+const A = ({ href, children }: { href: string; children: ReactNode }) => <Link prefetch={false} href={href} className="text-[var(--golden-savannah)] underline decoration-transparent underline-offset-4 transition hover:decoration-current">{children}</Link>;
 
 const faqs: FAQ[] = [
   { category: 'Planning Your Safari', question: 'When is the best time for a Kenya safari?', answer: <>Kenya is rewarding year-round. July to October is dry, with shorter grass and the Masai Mara portion of the wildebeest migration; January to March is excellent for clear skies and young wildlife. April–May and November are greener, quieter and often better value. We match rainfall, school holidays and your target parks on <A href="/kenya-safaris">Kenya safari</A> planning.</> },

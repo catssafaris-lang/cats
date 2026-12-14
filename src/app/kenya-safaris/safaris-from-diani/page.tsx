@@ -33,7 +33,7 @@ export default function Page() {
           <p>
             Tsavo East and Tsavo West are home to the famous red-dust elephants, along with lion, giraffe, buffalo and
             some of Kenya&apos;s most dramatic volcanic scenery, while routes extending to{' '}
-            <Link href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
               Amboseli
             </Link>{' '}
             add the classic backdrop of Mount Kilimanjaro. After the safari, you return to the beach for a final
@@ -41,11 +41,11 @@ export default function Page() {
           </p>
           <p>
             Looking for something shorter? Our{' '}
-            <Link href="/kenya-safaris/diani-excursions" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/diani-excursions" className="text-[var(--forest-canopy)] underline">
               Diani day excursions
             </Link>{' '}
             fit a wildlife encounter into a single day, while our{' '}
-            <Link href="/kenya-safaris/group-tours-beach" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/group-tours-beach" className="text-[var(--forest-canopy)] underline">
               group safaris from the coast
             </Link>{' '}
             offer a shared, lower-cost alternative. With our team leader’s 15+ years of local experience, we tailor every route to your

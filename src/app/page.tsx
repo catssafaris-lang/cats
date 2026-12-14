@@ -105,7 +105,7 @@ export default function HomePage() {
             <li key={t.title} className="flex items-start gap-3">
               <svg className="mt-0.5 h-6 w-6 flex-shrink-0 text-[#d4b97a]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8} aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" d={t.icon} /></svg>
               <div>
-                <p className="text-sm font-semibold">{t.href ? <Link href={t.href} className="underline decoration-[#d4b97a]/60 underline-offset-4 hover:text-[#d4b97a]">{t.title}</Link> : t.title}</p>
+                <p className="text-sm font-semibold">{t.href ? <Link prefetch={false} href={t.href} className="underline decoration-[#d4b97a]/60 underline-offset-4 hover:text-[#d4b97a]">{t.title}</Link> : t.title}</p>
                 <p className="mt-0.5 text-xs leading-relaxed text-white/70">{t.desc}</p>
               </div>
             </li>
@@ -128,7 +128,7 @@ export default function HomePage() {
           <p className="mt-3 max-w-2xl text-[var(--misty-sage)]">From the iconic Masai Mara to the pristine beaches of Zanzibar, discover the best of Kenya and Tanzania.</p>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {exploreDestinations.map(d => (
-              <Link key={d.title} href={d.href} className="group relative block h-72 overflow-hidden rounded-2xl shadow-md transition hover:-translate-y-2 hover:shadow-xl">
+              <Link prefetch={false} key={d.title} href={d.href} className="group relative block h-72 overflow-hidden rounded-2xl shadow-md transition hover:-translate-y-2 hover:shadow-xl">
                 <Image src={d.image} alt={d.title} fill className="object-cover transition-transform duration-500 group-hover:scale-105" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent opacity-80 transition group-hover:opacity-90" />
                 <div className="absolute bottom-0 left-0 right-0 p-6">
@@ -151,11 +151,11 @@ export default function HomePage() {
               <h2 className="mt-2 font-playfair text-3xl font-bold text-[var(--driftwood)] sm:text-4xl">Kenya&apos;s National Parks, Reserves &amp; Conservancies</h2>
               <p className="mt-3 max-w-2xl text-[var(--misty-sage)]">What each park is known for, how far it is from Nairobi and which safaris go there.</p>
             </div>
-            <Link href="/kenya-parks" className="inline-flex flex-shrink-0 items-center gap-2 rounded-lg bg-[#856d3c] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#6f5a31]">View All Kenya Parks</Link>
+            <Link prefetch={false} href="/kenya-parks" className="inline-flex flex-shrink-0 items-center gap-2 rounded-lg bg-[#856d3c] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#6f5a31]">View All Kenya Parks</Link>
           </div>
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {homepageParkSlugs.map((slug) => kenyaParks.find((p) => p.slug === slug)).filter((p): p is NonNullable<typeof p> => Boolean(p && p.image)).map((p) => (
-              <Link key={p.slug} href={`/kenya-parks#${p.slug}`} className="group relative block h-64 overflow-hidden rounded-2xl shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+              <Link prefetch={false} key={p.slug} href={`/kenya-parks#${p.slug}`} className="group relative block h-64 overflow-hidden rounded-2xl shadow-md transition hover:-translate-y-1 hover:shadow-xl">
                 <Image src={p.image as string} alt={p.imageAlt || p.name} fill loading="lazy" className="object-cover transition-transform duration-500 group-hover:scale-105" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-5">
@@ -177,11 +177,11 @@ export default function HomePage() {
               <h2 className="mt-2 font-playfair text-3xl font-bold text-[var(--driftwood)] sm:text-4xl">Tanzania&apos;s National Parks &amp; Conservation Areas</h2>
               <p className="mt-3 max-w-2xl text-[var(--misty-sage)]">Serengeti, Ngorongoro, Tarangire and more: what each park is known for and which safaris go there.</p>
             </div>
-            <Link href="/tanzania-parks" className="inline-flex flex-shrink-0 items-center gap-2 rounded-lg bg-[#856d3c] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#6f5a31]">View All Tanzania Parks</Link>
+            <Link prefetch={false} href="/tanzania-parks" className="inline-flex flex-shrink-0 items-center gap-2 rounded-lg bg-[#856d3c] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#6f5a31]">View All Tanzania Parks</Link>
           </div>
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {homepageTanzaniaParkSlugs.map((slug) => tanzaniaParks.find((p) => p.slug === slug)).filter((p): p is NonNullable<typeof p> => Boolean(p)).map((p) => (
-              <Link key={p.slug} href={`/tanzania-parks#${p.slug}`} className="group relative block h-64 overflow-hidden rounded-2xl bg-[#2d3530] shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+              <Link prefetch={false} key={p.slug} href={`/tanzania-parks#${p.slug}`} className="group relative block h-64 overflow-hidden rounded-2xl bg-[#2d3530] shadow-md transition hover:-translate-y-1 hover:shadow-xl">
                 {p.image ? (
                   <>
                     <Image src={p.image} alt={p.imageAlt || p.name} fill loading="lazy" className="object-cover transition-transform duration-500 group-hover:scale-105" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" />
@@ -208,11 +208,11 @@ export default function HomePage() {
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {safariCategories.map(cat => (
               <div key={cat.title} className="group flex flex-col overflow-hidden rounded-2xl border border-[var(--savannah-dust)] bg-white shadow-sm transition-all hover:shadow-lg hover:border-[var(--sunset-bronze)]/40">
-                <Link href={cat.href} className="relative block h-48 overflow-hidden"><Image src={cat.image} alt={cat.title} fill className="object-cover transition-transform duration-500 group-hover:scale-110" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" /></Link>
+                <Link prefetch={false} href={cat.href} className="relative block h-48 overflow-hidden"><Image src={cat.image} alt={cat.title} fill className="object-cover transition-transform duration-500 group-hover:scale-110" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" /></Link>
                 <div className="flex flex-1 flex-col p-5 text-center">
                   <h3 className="text-sm font-bold uppercase tracking-wide text-[var(--driftwood)]">{cat.title}</h3>
                   <p className="mt-2 flex-1 text-sm leading-relaxed text-[var(--misty-sage)]">{cat.description}</p>
-                  <Link href={cat.href} className="mt-4 block rounded-lg bg-[var(--sunset-bronze)] py-3 px-4 text-[13px] font-semibold text-white transition hover:bg-[#8c7544]">{cat.cta}</Link>
+                  <Link prefetch={false} href={cat.href} className="mt-4 block rounded-lg bg-[var(--sunset-bronze)] py-3 px-4 text-[13px] font-semibold text-white transition hover:bg-[#8c7544]">{cat.cta}</Link>
                 </div>
               </div>
             ))}
@@ -251,7 +251,7 @@ export default function HomePage() {
               <h2 className="mt-2 font-playfair text-3xl font-bold text-[var(--driftwood)] sm:text-4xl">We Offer The Very Best Guides &amp; Safari Vehicles</h2>
               <p className="mt-6 text-base leading-relaxed text-[var(--misty-sage)]">Every C.A.T.S safari is led by an <strong className="text-[var(--driftwood)]">experienced local driver-guide</strong> &mdash; born and raised in Kenya and fluent in wildlife behaviour and park routes.</p>
               <p className="mt-4 text-base leading-relaxed text-[var(--misty-sage)]">You&apos;ll travel in <strong className="text-[var(--driftwood)]">4x4 Toyota Land Cruisers or safari vans</strong> with pop-up roofs for game viewing, from 15+ leased vehicles through trusted partners. Your vehicle type and seating are confirmed in writing when you book.</p>
-              <Link href="/transport-solutions" className="mt-6 inline-flex items-center gap-2 font-semibold text-[var(--sunset-bronze)] hover:underline">View Our Fleet &amp; Transport Solutions <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path d="M9 5l7 7-7 7" /></svg></Link>
+              <Link prefetch={false} href="/transport-solutions" className="mt-6 inline-flex items-center gap-2 font-semibold text-[var(--sunset-bronze)] hover:underline">View Our Fleet &amp; Transport Solutions <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path d="M9 5l7 7-7 7" /></svg></Link>
             </div>
           </div>
         </div>
@@ -267,7 +267,7 @@ export default function HomePage() {
               <p className="mt-6 text-lg leading-relaxed text-white/85">David has spent over 15 years guiding travellers through the wild heart of East Africa. Growing up in Kenya, he watched the Masai Mara transform visitors from curious tourists into passionate advocates for African wildlife.</p>
               <p className="mt-4 text-base leading-relaxed text-white/70">Today, David leads a network of trusted local partners spanning Kenya, Tanzania, Uganda, and Rwanda. He personally reviews every itinerary, hand-selects guides and lodges, and is available on WhatsApp for every guest.</p>
               <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-                <Link href="/contact" className="rounded-lg bg-[var(--sunset-bronze)] px-8 py-3.5 text-center font-semibold text-white transition hover:bg-[#8c7544]">Chat With David</Link>
+                <Link prefetch={false} href="/contact" className="rounded-lg bg-[var(--sunset-bronze)] px-8 py-3.5 text-center font-semibold text-white transition hover:bg-[#8c7544]">Chat With David</Link>
                 <a href="https://wa.me/254723951388" target="_blank" rel="noopener noreferrer" className="rounded-lg border-2 border-white/30 px-8 py-3.5 text-center font-semibold text-white transition hover:bg-white/10">WhatsApp David</a>
               </div>
             </div>
@@ -290,7 +290,7 @@ export default function HomePage() {
               { title: 'What to Pack', desc: 'Complete packing list for an East Africa safari.', href: '/travel-info/what-to-pack', img: 'https://ik.imagekit.io/axd1riwnv/Amboseli-Kenya-the-shoulder-of-Kilimanjaro-scaled.jpg' },
               { title: 'Safari FAQs', desc: 'Answers to common questions about booking, safety, and logistics.', href: '/faqs', img: 'https://ik.imagekit.io/axd1riwnv/2%20migration.jpg' },
             ].map(r => (
-              <Link key={r.title} href={r.href} className="group flex items-center gap-5 rounded-xl border border-[var(--savannah-dust)] bg-[var(--warm-ivory)] p-5 transition hover:shadow-md hover:border-[var(--sunset-bronze)]/40">
+              <Link prefetch={false} key={r.title} href={r.href} className="group flex items-center gap-5 rounded-xl border border-[var(--savannah-dust)] bg-[var(--warm-ivory)] p-5 transition hover:shadow-md hover:border-[var(--sunset-bronze)]/40">
                 <div className="relative h-20 w-20 flex-shrink-0 overflow-hidden rounded-lg"><Image src={r.img} alt={r.title} fill className="object-cover transition-transform duration-300 group-hover:scale-110" sizes="80px" /></div>
                 <div><h3 className="font-semibold text-[var(--driftwood)] group-hover:text-[var(--sunset-bronze)] transition">{r.title}</h3><p className="mt-1 text-sm text-[var(--misty-sage)]">{r.desc}</p></div>
               </Link>
@@ -310,7 +310,7 @@ export default function HomePage() {
               <div className="rounded-2xl bg-[#f5f0e3] p-8">
                 <h3 className="font-playfair text-xl font-bold text-[var(--driftwood)]">Still have questions?</h3>
                 <p className="mt-3 text-sm leading-relaxed text-[var(--misty-sage)]">Can&apos;t find the answer you&apos;re looking for? Check out our full FAQ page or contact our friendly team.</p>
-                <Link href="/faqs" className="mt-6 inline-block rounded-lg bg-[var(--logo-sage)] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[var(--forest-canopy)]">View All FAQs</Link>
+                <Link prefetch={false} href="/faqs" className="mt-6 inline-block rounded-lg bg-[var(--logo-sage)] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[var(--forest-canopy)]">View All FAQs</Link>
               </div>
             </div>
             <div className="flex-1">
@@ -336,7 +336,7 @@ export default function HomePage() {
           <h2 className="font-playfair text-3xl font-bold text-white sm:text-4xl md:text-5xl">Your Dream Safari Starts With a Single Message</h2>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-white/85">Tell us where you want to go, how long you want to stay, and what you want to see. We&apos;ll design a tailor-made itinerary &mdash; no obligation, no booking fees, just expert guidance from a team that knows East Africa inside and out.</p>
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-            <Link href="/contact" className="rounded-lg bg-[var(--sunset-bronze)] px-10 py-4 text-lg font-semibold text-white transition hover:bg-[#8c7544] hover:shadow-xl">Get a Free Safari Quote</Link>
+            <Link prefetch={false} href="/contact" className="rounded-lg bg-[var(--sunset-bronze)] px-10 py-4 text-lg font-semibold text-white transition hover:bg-[#8c7544] hover:shadow-xl">Get a Free Safari Quote</Link>
             <a href="https://wa.me/254723951388" target="_blank" rel="noopener noreferrer" className="rounded-lg border-2 border-white bg-white/10 px-10 py-4 text-lg font-semibold text-white backdrop-blur-sm transition hover:bg-white/25">WhatsApp Us</a>
           </div>
           <p className="mt-6 text-sm text-white/60">Email: info@catssafaris.com &nbsp;|&nbsp; Phone: +254 723 951 388</p>
@@ -348,10 +348,10 @@ export default function HomePage() {
         <div className="mx-auto max-w-4xl px-6">
           <h2 className="font-playfair text-2xl font-bold text-[var(--driftwood)] sm:text-3xl">Kenya Safari Holidays &amp; East Africa Tour Packages &mdash; Expert-Led Wildlife Experiences</h2>
           <div className="mt-6 space-y-4 text-sm leading-relaxed text-[var(--misty-sage)]">
-            <p>Collective African Tours &amp; Safaris (C.A.T.S) is one of East Africa&apos;s most experienced safari operators, offering tailor-made <Link href="/kenya-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Kenya safari packages</Link>, <Link href="/tanzania-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Tanzania wildlife tours</Link>, <Link href="/kenya-uganda-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Uganda gorilla trekking safaris</Link>, and <Link href="/kenya-rwanda-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Rwanda primate expeditions</Link>. Based in Nairobi with a network of trusted partners across four countries, we design every journey around your interests &mdash; from affordable <Link href="/kenya-safaris/group-tours-nairobi" className="font-semibold text-[var(--sunset-bronze)] hover:underline">group tours</Link> to exclusive <Link href="/kenya-flight-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">fly-in luxury safaris</Link>.</p>
-            <p>Our Kenya safari holidays cover the country&apos;s most iconic national parks and reserves: the <Link href="/kenya-safaris/masai-mara" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Masai Mara</Link> (home to the annual Great Migration and unrivalled Big Five game drives), <Link href="/kenya-safaris/amboseli" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Amboseli National Park</Link> (famed for its elephant herds and Kilimanjaro views), Tsavo East and West (Kenya&apos;s largest wilderness area), Lake Nakuru (flamingos and rhinos), Samburu (rare Northern Five species), and <Link href="/kenya-safaris/nairobi-excursions" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Nairobi National Park</Link> &mdash; the only place on earth where you can photograph a black rhino against a city skyline.</p>
-            <p>Beyond Kenya, we operate cross-border <Link href="/kenya-tanzania-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Kenya-Tanzania safari packages</Link> combining the Masai Mara with Tanzania&apos;s Serengeti National Park, Ngorongoro Crater, Tarangire, and Lake Manyara. Bush-and-beach combos pair thrilling game drives with the white-sand shores of <Link href="/kenya-safaris/kenya-and-diani" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Diani Beach</Link>, Watamu, and <Link href="/kenya-safaris/zanzibar" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Zanzibar</Link>.</p>
-            <p>C.A.T.S safaris are led by experienced local driver-guides in 4x4 Land Cruisers or safari vans with pop-up roofs, with accommodation from Economy to Superior Luxury. Park fees, meals and transfers are included as listed on each package page. We also offer <Link href="/flights" className="font-semibold text-[var(--sunset-bronze)] hover:underline">domestic flight safaris</Link>, SGR train bookings, <Link href="/mountain-climbing" className="font-semibold text-[var(--sunset-bronze)] hover:underline">mountain climbing expeditions</Link> on Mount Kilimanjaro and Mount Kenya, and specialised <Link href="/holiday-experiences" className="font-semibold text-[var(--sunset-bronze)] hover:underline">bird-watching safaris</Link> across 60+ Important Bird Areas.</p>
+            <p>Collective African Tours &amp; Safaris (C.A.T.S) is one of East Africa&apos;s most experienced safari operators, offering tailor-made <Link prefetch={false} href="/kenya-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Kenya safari packages</Link>, <Link prefetch={false} href="/tanzania-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Tanzania wildlife tours</Link>, <Link prefetch={false} href="/kenya-uganda-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Uganda gorilla trekking safaris</Link>, and <Link prefetch={false} href="/kenya-rwanda-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Rwanda primate expeditions</Link>. Based in Nairobi with a network of trusted partners across four countries, we design every journey around your interests &mdash; from affordable <Link prefetch={false} href="/kenya-safaris/group-tours-nairobi" className="font-semibold text-[var(--sunset-bronze)] hover:underline">group tours</Link> to exclusive <Link prefetch={false} href="/kenya-flight-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">fly-in luxury safaris</Link>.</p>
+            <p>Our Kenya safari holidays cover the country&apos;s most iconic national parks and reserves: the <Link prefetch={false} href="/kenya-safaris/masai-mara" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Masai Mara</Link> (home to the annual Great Migration and unrivalled Big Five game drives), <Link prefetch={false} href="/kenya-safaris/amboseli" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Amboseli National Park</Link> (famed for its elephant herds and Kilimanjaro views), Tsavo East and West (Kenya&apos;s largest wilderness area), Lake Nakuru (flamingos and rhinos), Samburu (rare Northern Five species), and <Link prefetch={false} href="/kenya-safaris/nairobi-excursions" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Nairobi National Park</Link> &mdash; the only place on earth where you can photograph a black rhino against a city skyline.</p>
+            <p>Beyond Kenya, we operate cross-border <Link prefetch={false} href="/kenya-tanzania-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Kenya-Tanzania safari packages</Link> combining the Masai Mara with Tanzania&apos;s Serengeti National Park, Ngorongoro Crater, Tarangire, and Lake Manyara. Bush-and-beach combos pair thrilling game drives with the white-sand shores of <Link prefetch={false} href="/kenya-safaris/kenya-and-diani" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Diani Beach</Link>, Watamu, and <Link prefetch={false} href="/kenya-safaris/zanzibar" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Zanzibar</Link>.</p>
+            <p>C.A.T.S safaris are led by experienced local driver-guides in 4x4 Land Cruisers or safari vans with pop-up roofs, with accommodation from Economy to Superior Luxury. Park fees, meals and transfers are included as listed on each package page. We also offer <Link prefetch={false} href="/flights" className="font-semibold text-[var(--sunset-bronze)] hover:underline">domestic flight safaris</Link>, SGR train bookings, <Link prefetch={false} href="/mountain-climbing" className="font-semibold text-[var(--sunset-bronze)] hover:underline">mountain climbing expeditions</Link> on Mount Kilimanjaro and Mount Kenya, and specialised <Link prefetch={false} href="/holiday-experiences" className="font-semibold text-[var(--sunset-bronze)] hover:underline">bird-watching safaris</Link> across 60+ Important Bird Areas.</p>
           </div>
         </div>
       </section>
@@ -368,7 +368,7 @@ export default function HomePage() {
           </div>
           <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {curatedExperiences.map(exp => (
-              <Link key={exp.title} href={exp.href} className="group relative block h-80 overflow-hidden rounded-2xl">
+              <Link prefetch={false} key={exp.title} href={exp.href} className="group relative block h-80 overflow-hidden rounded-2xl">
                 <Image src={exp.image} alt={exp.title} fill className="object-cover transition-transform duration-700 group-hover:scale-110" sizes="(max-width: 768px) 100vw, 33vw" />
                 <div className="absolute inset-0 bg-black/40 transition group-hover:bg-black/50" />
                 <div className="absolute bottom-0 left-0 right-0 p-8 translate-y-4 transition-transform duration-500 group-hover:translate-y-0">
@@ -381,7 +381,7 @@ export default function HomePage() {
             ))}
           </div>
           <div className="mt-12 text-center">
-            <Link href="/holiday-experiences" className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-8 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/20">Explore all East Africa curations <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path d="M9 5l7 7-7 7" /></svg></Link>
+            <Link prefetch={false} href="/holiday-experiences" className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-8 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/20">Explore all East Africa curations <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path d="M9 5l7 7-7 7" /></svg></Link>
           </div>
         </div>
       </section>
@@ -392,7 +392,7 @@ export default function HomePage() {
           <h2 className="font-playfair text-3xl font-bold text-[var(--driftwood)] sm:text-4xl md:text-5xl">Ready for Your African Adventure?</h2>
           <p className="mx-auto mt-5 max-w-2xl text-[var(--misty-sage)]">Let us help you plan the safari of your dreams. Our expert travel advisors are ready to create a personalized itinerary just for you.</p>
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-            <Link href="/contact" className="rounded-lg bg-[var(--sunset-bronze)] px-10 py-4 text-lg font-semibold text-white transition hover:bg-[#8c7544] hover:shadow-lg">Get a Free Quote</Link>
+            <Link prefetch={false} href="/contact" className="rounded-lg bg-[var(--sunset-bronze)] px-10 py-4 text-lg font-semibold text-white transition hover:bg-[#8c7544] hover:shadow-lg">Get a Free Quote</Link>
             <a href="tel:+254723951388" className="rounded-lg border-2 border-[var(--logo-sage)] px-10 py-4 text-lg font-semibold text-[var(--logo-sage)] transition hover:bg-[var(--logo-sage)] hover:text-white">Call +254 723 951 388</a>
           </div>
         </div>

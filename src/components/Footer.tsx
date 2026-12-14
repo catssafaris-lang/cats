@@ -29,7 +29,7 @@ function Column({ title, links }: { title: string; links: { name: string; href: 
       <h3 className="mb-5 text-sm font-bold text-white">{title}</h3>
       <ul className="space-y-3">
         {links.map(item => (
-          <li key={item.name}><Link href={item.href} className="text-sm text-stone-400 transition hover:text-[var(--golden-savannah)]">{item.name}</Link></li>
+          <li key={item.name}><Link prefetch={false} href={item.href} className="text-sm text-stone-400 transition hover:text-[var(--golden-savannah)]">{item.name}</Link></li>
         ))}
       </ul>
     </div>
@@ -43,7 +43,7 @@ export default function Footer() {
       <div className="relative z-10 mx-auto max-w-7xl px-6 pb-12 pt-16 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4 lg:gap-12">
           <div>
-            <Link href="/" className="mb-4 flex items-center gap-3">
+            <Link prefetch={false} href="/" className="mb-4 flex items-center gap-3">
               <div className="relative h-10 w-10 overflow-hidden rounded-full"><Image src="/cats-logo.png" alt="C.A.T.S Logo" fill className="object-cover" sizes="40px" /></div>
               <div><span className="text-lg font-bold text-white">Collective African Tours &amp; Safaris</span><span className="block text-xs text-stone-400">Collective African Tours &amp; Safaris</span></div>
             </Link>
@@ -72,7 +72,7 @@ export default function Footer() {
       <div className="relative z-10 border-t border-white/10 px-6 py-5 lg:px-8">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 text-xs text-stone-500 md:flex-row">
           <span>&copy; 2026 Collective African Tours &amp; Safaris (C.A.T.S). All rights reserved.</span>
-          <div className="flex gap-6"><Link href="/travel-info/booking-terms" className="hover:text-stone-300 transition">Terms &amp; Conditions</Link><Link href="/privacy" className="hover:text-stone-300 transition">Privacy Policy</Link><Link href="/de" hrefLang="de" className="hover:text-stone-300 transition">Deutsch</Link><Link href="/fr" hrefLang="fr" className="hover:text-stone-300 transition">Français</Link></div>
+          <div className="flex gap-6"><Link prefetch={false} href="/travel-info/booking-terms" className="hover:text-stone-300 transition">Terms &amp; Conditions</Link><Link prefetch={false} href="/privacy" className="hover:text-stone-300 transition">Privacy Policy</Link><Link prefetch={false} href="/de" hrefLang="de" className="hover:text-stone-300 transition">Deutsch</Link><Link prefetch={false} href="/fr" hrefLang="fr" className="hover:text-stone-300 transition">Français</Link></div>
         </div>
       </div>
     </footer>

@@ -52,11 +52,11 @@ export default function Page() {
           <p>
             C.A.T.S Safaris has guided travellers through Amboseli under a team leader with 15+ years of experience, running private game drives from
             Nairobi and combining the park with{' '}
-            <Link href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
               Masai Mara
             </Link>{' '}
             or Tsavo on longer circuits. Guests short on time can also reach Amboseli quickly on a{' '}
-            <Link href="/kenya-flight-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-flight-safaris" className="text-[var(--forest-canopy)] underline">
               Kenya flight safari
             </Link>
             .
@@ -64,7 +64,7 @@ export default function Page() {
           <p>
             Beyond elephants, Amboseli supports lion, giraffe, buffalo, spotted hyena and over 400 recorded bird
             species. Many guests continue their trip toward the coast; see our{' '}
-            <Link href="/kenya-safaris/safaris-from-diani" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/safaris-from-diani" className="text-[var(--forest-canopy)] underline">
               safaris from Diani Beach
             </Link>{' '}
             for routes that link Amboseli with the Indian Ocean.
@@ -73,16 +73,16 @@ export default function Page() {
             <strong>Choosing your Amboseli safari:</strong> two nights give you sunrise and sunset game drives, when
             Kilimanjaro is most often clear of cloud. Amboseli fits naturally on the road from Nairobi to Tsavo and the
             coast, so it is easy to continue to Diani by road or the SGR train. Choose a{' '}
-            <Link href="/private-tours" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/private-tours" className="text-[var(--forest-canopy)] underline">
               private tour
             </Link>{' '}
             or a{' '}
-            <Link href="/group-tours" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/group-tours" className="text-[var(--forest-canopy)] underline">
               group joining tour
             </Link>{' '}
             (minimum 7 travellers, subject to availability). Card prices are per person and vary by season, as set
             out in our{' '}
-            <Link href="/travel-info/booking-terms" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/travel-info/booking-terms" className="text-[var(--forest-canopy)] underline">
               Booking Terms
             </Link>
             .

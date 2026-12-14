@@ -357,7 +357,7 @@ return (
                             <Globe size={20} />
                             Search International Flights
                         </a>
-                        <Link
+                        <Link prefetch={false}
                             href="/domestic-flights"
                             className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white/10 transition-colors inline-flex items-center justify-center gap-2"
                         >
@@ -409,7 +409,7 @@ return (
                     </div>
 
                     <div className="text-center mt-8">
-                        <Link
+                        <Link prefetch={false}
                             href="/domestic-flights"
                             className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-white transition-opacity hover:opacity-90"
                             style={{ backgroundColor: '#856d3c' }}
@@ -460,7 +460,7 @@ return (
                     </div>
 
                     <div className="text-center mt-8">
-                        <Link
+                        <Link prefetch={false}
                             href="/domestic-flights"
                             className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-white transition-opacity hover:opacity-90"
                             style={{ backgroundColor: '#856d3c' }}
@@ -681,7 +681,7 @@ return (
                         We&apos;ll create a seamless travel experience from takeoff to your first game drive.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                        <Link
+                        <Link prefetch={false}
                             href="/domestic-flights"
                             className="bg-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-gray-100 transition-colors inline-flex items-center justify-center gap-2"
                             style={{ color: '#5c4d42' }}
@@ -689,7 +689,7 @@ return (
                             Get a Free Flight Quote
                             <ArrowRight size={20} />
                         </Link>
-                        <Link
+                        <Link prefetch={false}
                             href="/safaris"
                             className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white/10 transition-colors inline-flex items-center justify-center gap-2"
                         >

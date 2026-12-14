@@ -126,7 +126,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
 
                 <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 w-full">
                     <div className="max-w-3xl">
-                        <Link href="/holiday-experiences" className="inline-flex items-center text-white/80 hover:text-white mb-8 transition-colors bg-white/10 px-4 py-2 rounded-full backdrop-blur-md border border-white/20 group">
+                        <Link prefetch={false} href="/holiday-experiences" className="inline-flex items-center text-white/80 hover:text-white mb-8 transition-colors bg-white/10 px-4 py-2 rounded-full backdrop-blur-md border border-white/20 group">
                             <ArrowLeft className="w-4 h-4 mr-2 group-hover:-translate-x-1 transition-transform" />
                             Back to All Experiences
                         </Link>
@@ -752,7 +752,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
                                     Elevate your African odyssey by pairing the {experience.title} with our most requested safari circuits.
                                 </p>
                             </div>
-                            <Link 
+                            <Link prefetch={false} 
                                 href="/safaris"
                                 className="inline-flex items-center gap-3 text-[#a68b52] font-bold hover:gap-5 transition-all group pb-2 border-b-2 border-[#a68b52]/20 hover:border-[#a68b52]"
                             >

@@ -13,7 +13,7 @@ export interface HubProps {
 export function TourCard({ t }: { t: TourCardData }) {
   return (
     <article className="group flex flex-col overflow-hidden rounded-2xl border border-[var(--savannah-dust)] bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
-      <Link href={`/safari/${t.slug}`} className="relative block h-52 overflow-hidden">
+      <Link prefetch={false} href={`/safari/${t.slug}`} className="relative block h-52 overflow-hidden">
         <Image src={t.image} alt={t.title} fill className="object-cover transition-transform duration-500 group-hover:scale-105" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
         <span className={`absolute left-3 top-3 rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white ${t.isGroup ? 'bg-[var(--logo-sage)]' : 'bg-[var(--sunset-bronze)]'}`}>
           {t.isGroup ? 'Group Joining Tour' : 'Private Tour'}
@@ -21,13 +21,13 @@ export function TourCard({ t }: { t: TourCardData }) {
         {t.isFlyIn && <span className="absolute right-3 top-3 rounded-full bg-[#2d3530]/85 px-3 py-1 text-[11px] font-semibold text-white">Fly-in</span>}
       </Link>
       <div className="flex flex-1 flex-col p-5">
-        <h3 className="font-serif text-lg font-bold leading-snug text-[var(--deep-jungle)] line-clamp-2"><Link href={`/safari/${t.slug}`} className="hover:text-[var(--sunset-bronze)]">{t.title}</Link></h3>
+        <h3 className="font-serif text-lg font-bold leading-snug text-[var(--deep-jungle)] line-clamp-2"><Link prefetch={false} href={`/safari/${t.slug}`} className="hover:text-[var(--sunset-bronze)]">{t.title}</Link></h3>
         <p className="mt-2 text-sm text-stone-600">{durationLabel(t)}{t.parks.length ? ` · ${t.parks.join(', ')}` : ''}</p>
         <div className="mt-auto pt-4">
           <p className="text-sm text-stone-500">From <span className="text-lg font-bold text-[var(--deep-jungle)]">US${t.priceFrom.toLocaleString()}</span> <span className="text-xs">per person</span></p>
           <p className="mt-1 text-[11px] leading-snug text-stone-500">{t.isGroup ? 'Min. 7 travellers · subject to availability · varies by season' : 'Private vehicle · price varies by season & group size'}</p>
           <div className="mt-3 grid grid-cols-2 gap-2">
-            <Link href={`/safari/${t.slug}`} className="rounded-lg border border-[var(--sunset-bronze)] px-3 py-2 text-center text-xs font-semibold text-[var(--deep-jungle)] transition hover:bg-[var(--warm-ivory)]">View Safari</Link>
+            <Link prefetch={false} href={`/safari/${t.slug}`} className="rounded-lg border border-[var(--sunset-bronze)] px-3 py-2 text-center text-xs font-semibold text-[var(--deep-jungle)] transition hover:bg-[var(--warm-ivory)]">View Safari</Link>
             <CardBookButton slug={t.slug} title={t.title} type={t.type} highlights={t.highlights} className="rounded-lg bg-[#856d3c] px-3 py-2 text-xs font-semibold text-white transition hover:bg-[#6d5a33]" />
           </div>
         </div>
@@ -53,7 +53,7 @@ export default function TourStyleHub(p: HubProps) {
         <Image src={p.heroImage} alt={p.heroAlt} fill priority className="object-cover" sizes="100vw" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#1a1f1c]/90 via-[#1a1f1c]/45 to-transparent" />
         <div className="relative mx-auto w-full max-w-6xl px-4 pb-14 pt-40 text-white">
-          <nav className="mb-4 text-xs text-white/70"><Link href="/" className="hover:text-white">Home</Link> / <span>{p.eyebrow}</span></nav>
+          <nav className="mb-4 text-xs text-white/70"><Link prefetch={false} href="/" className="hover:text-white">Home</Link> / <span>{p.eyebrow}</span></nav>
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#d8c08a]">{p.eyebrow}</p>
           <h1 className="mt-3 max-w-4xl font-serif text-3xl font-bold leading-tight sm:text-5xl">{p.h1}</h1>
           <p className="mt-4 max-w-3xl text-base text-white/90 sm:text-lg">{p.lead}</p>
@@ -104,7 +104,7 @@ export default function TourStyleHub(p: HubProps) {
       <section className="mx-auto max-w-6xl px-4 py-12">
         <h2 className="font-serif text-xl font-bold text-[var(--deep-jungle)]">Explore More</h2>
         <div className="mt-4 flex flex-wrap gap-3">
-          {p.related.map((r) => <Link key={r.href} href={r.href} className="rounded-lg border border-[var(--savannah-dust)] bg-white px-4 py-2 text-sm font-medium text-[var(--deep-jungle)] hover:border-[var(--sunset-bronze)]">{r.label}</Link>)}
+          {p.related.map((r) => <Link prefetch={false} key={r.href} href={r.href} className="rounded-lg border border-[var(--savannah-dust)] bg-white px-4 py-2 text-sm font-medium text-[var(--deep-jungle)] hover:border-[var(--sunset-bronze)]">{r.label}</Link>)}
         </div>
       </section>
 
@@ -114,7 +114,7 @@ export default function TourStyleHub(p: HubProps) {
           <p className="mt-3 text-white/80">We reply within 24 hours (public holidays may take a little longer). For Nairobi National Park and day trips, WhatsApp us for immediate help.</p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <a href={`https://wa.me/254723951388?text=${encodeURIComponent(`Hello C.A.T.S, I am interested in: ${p.h1} — ${base}${p.canonical}`)}`} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-[var(--sunset-bronze)] px-7 py-3 font-semibold hover:bg-[#8c7544]">WhatsApp +254 723 951 388</a>
-            <Link href="/contact" className="rounded-lg border border-white/50 px-7 py-3 font-semibold hover:bg-white/10">Send an Inquiry</Link>
+            <Link prefetch={false} href="/contact" className="rounded-lg border border-white/50 px-7 py-3 font-semibold hover:bg-white/10">Send an Inquiry</Link>
           </div>
         </div>
       </section>

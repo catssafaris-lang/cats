@@ -53,7 +53,7 @@ function DesktopDropdown({ section, onClose }: { section: NavSection; onClose: (
                   className="relative"
                   onMouseEnter={() => hasChildren ? setFlyoutItem(item) : setFlyoutItem(null)}
                 >
-                  <Link
+                  <Link prefetch={false}
                     href={item.href}
                     onClick={onClose}
                     className="flex items-center justify-between px-5 py-2.5 text-sm transition-colors"
@@ -84,7 +84,7 @@ function DesktopDropdown({ section, onClose }: { section: NavSection; onClose: (
         {isKenyaSafaris && flyoutItem?.children && (
           <div className="py-3 border-l" style={{ width: 220, borderColor: C.dropGold + '20' }}>
             {flyoutItem.children.map((child) => (
-              <Link
+              <Link prefetch={false}
                 key={child.name}
                 href={child.href}
                 onClick={onClose}
@@ -109,7 +109,7 @@ function DesktopDropdown({ section, onClose }: { section: NavSection; onClose: (
         {isExperiences && (
           <div className="p-4 grid grid-cols-2 gap-x-4 gap-y-1" style={{ width: 540 }}>
             {section.dropdown!.map((item) => (
-              <Link
+              <Link prefetch={false}
                 key={item.name}
                 href={item.href}
                 onClick={onClose}
@@ -137,7 +137,7 @@ function DesktopDropdown({ section, onClose }: { section: NavSection; onClose: (
               <div key={group.title}>
                 <span className="block px-3 pb-2 text-[11px] font-bold uppercase tracking-wider" style={{ color: C.dropGold }}>{group.title}</span>
                 {group.items.map((item) => (
-                  <Link
+                  <Link prefetch={false}
                     key={item.name}
                     href={item.href}
                     onClick={onClose}
@@ -150,7 +150,7 @@ function DesktopDropdown({ section, onClose }: { section: NavSection; onClose: (
                   </Link>
                 ))}
                 {gi === groups.length - 1 && (
-                  <Link href={section.href || '/kenya-parks'} onClick={onClose} className="block px-3 pt-4 text-sm font-semibold" style={{ color: C.dropGold }}>
+                  <Link prefetch={false} href={section.href || '/kenya-parks'} onClick={onClose} className="block px-3 pt-4 text-sm font-semibold" style={{ color: C.dropGold }}>
                     View All {section.name} →
                   </Link>
                 )}
@@ -163,7 +163,7 @@ function DesktopDropdown({ section, onClose }: { section: NavSection; onClose: (
         {!isKenyaSafaris && !isExperiences && !isParks && (
           <div className="py-3" style={{ width: 260 }}>
             {section.dropdown!.map((item) => (
-              <Link
+              <Link prefetch={false}
                 key={item.name}
                 href={item.href}
                 onClick={onClose}
@@ -212,7 +212,7 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
 
         {/* Mobile quick-action buttons */}
         <div className="px-4 pb-4 flex flex-col gap-2">
-          <Link
+          <Link prefetch={false}
             href="/transport-solutions"
             onClick={onClose}
             className="block text-center py-2.5 px-4 rounded text-sm font-bold uppercase tracking-wider text-white transition-colors"
@@ -220,7 +220,7 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
           >
             Transport Solutions
           </Link>
-          <Link
+          <Link prefetch={false}
             href="/flights"
             onClick={onClose}
             className="block text-center py-2.5 px-4 rounded text-sm font-bold uppercase tracking-wider text-white transition-colors"
@@ -228,7 +228,7 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
           >
             Flight Booking
           </Link>
-          <Link
+          <Link prefetch={false}
             href="/contact"
             onClick={onClose}
             className="block text-center py-2.5 px-4 rounded text-sm font-bold uppercase tracking-wider"
@@ -239,7 +239,7 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
         </div>
 
         <nav className="px-4 pb-8">
-          <Link
+          <Link prefetch={false}
             href="/"
             onClick={onClose}
             className="block py-3 text-base font-medium border-b"
@@ -251,7 +251,7 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
           {navigationData.map((section) => {
             if (!section.dropdown) {
               return (
-                <Link
+                <Link prefetch={false}
                   key={section.name}
                   href={section.href!}
                   onClick={onClose}
@@ -282,7 +282,7 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
                 {isOpen && (
                   <div className="pb-2 pl-3">
                     {section.href && (
-                      <Link
+                      <Link prefetch={false}
                         href={section.href}
                         onClick={onClose}
                         className="block py-2 text-sm font-semibold"
@@ -297,7 +297,7 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
 
                       if (!hasChildren) {
                         return (
-                          <Link
+                          <Link prefetch={false}
                             key={item.name}
                             href={item.href}
                             onClick={onClose}
@@ -327,7 +327,7 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
                           {isSubOpen && (
                             <div className="pl-3 pb-1">
                               {item.children!.map((child) => (
-                                <Link
+                                <Link prefetch={false}
                                   key={child.name}
                                   href={child.href}
                                   onClick={onClose}
@@ -407,7 +407,7 @@ export default function Header() {
 
           {/* Right: action buttons + location */}
           <div className="flex items-center gap-2">
-            <Link
+            <Link prefetch={false}
               href="/transport-solutions"
               className="px-3.5 py-1 rounded text-[11px] font-bold uppercase tracking-wider border transition-colors"
               style={{ background: C.teal, color: C.topBarText, border: 'none' }}
@@ -416,7 +416,7 @@ export default function Header() {
             >
               Transport Solutions
             </Link>
-            <Link
+            <Link prefetch={false}
               href="/flights"
               className="px-3.5 py-1 rounded text-[11px] font-bold uppercase tracking-wider border transition-colors"
               style={{ background: C.teal, color: C.topBarText, border: 'none' }}
@@ -425,7 +425,7 @@ export default function Header() {
             >
               Flight Booking
             </Link>
-            <Link
+            <Link prefetch={false}
               href="/contact"
               className="px-3.5 py-1 rounded text-[11px] font-bold uppercase tracking-wider text-white transition-colors"
               style={{ background: C.amber }}
@@ -450,7 +450,7 @@ export default function Header() {
       <header className="shadow-md border-b" style={{ background: C.navBg, borderColor: '#e5e2db' }}>
         <div className="max-w-[1400px] min-[1700px]:max-w-[1680px] mx-auto px-3 flex flex-wrap items-center min-h-[80px]">
           {/* Logo */}
-          <Link href="/" className="flex-shrink-0 mr-2 sm:mr-6 h-[80px] flex items-center">
+          <Link prefetch={false} href="/" className="flex-shrink-0 mr-2 sm:mr-6 h-[80px] flex items-center">
             <Image
               src="/cats-logo-header.jpg"
               alt="Collective African Tours & Safaris (C.A.T.S)"
@@ -479,7 +479,7 @@ export default function Header() {
 
           {/* Desktop nav — dark text on white background */}
           <nav ref={navRef} className="hidden xl:flex flex-nowrap items-center justify-center gap-0 xl:w-full xl:h-11 xl:border-t xl:border-[#e5e2db] min-[1900px]:w-auto min-[1900px]:h-auto min-[1900px]:border-0 min-[1900px]:ml-auto">
-            <Link
+            <Link prefetch={false}
               href="/"
               className="px-2.5 xl:px-1 min-[1440px]:px-1.5 min-[1900px]:px-3 py-2 text-[13px] xl:text-[12px] min-[1900px]:text-[13px] font-semibold rounded transition-colors whitespace-nowrap"
               style={{ color: C.navText }}
@@ -492,7 +492,7 @@ export default function Header() {
             {navigationData.map((section) => {
               if (!section.dropdown) {
                 return (
-                  <Link
+                  <Link prefetch={false}
                     key={section.name}
                     href={section.href!}
                     className="px-2.5 xl:px-1 min-[1440px]:px-1.5 min-[1900px]:px-3 py-2 text-[13px] xl:text-[12px] min-[1900px]:text-[13px] font-semibold rounded transition-colors whitespace-nowrap"
@@ -515,7 +515,7 @@ export default function Header() {
                 >
                   <div className="flex items-center gap-0 px-2.5 xl:px-1 min-[1440px]:px-1.5 min-[1900px]:px-3 py-2 cursor-pointer">
                     {section.href ? (
-                      <Link
+                      <Link prefetch={false}
                         href={section.href}
                         className="text-[13px] xl:text-[12px] min-[1900px]:text-[13px] font-semibold transition-colors whitespace-nowrap"
                         style={{ color: isActive ? C.navHover : C.navText }}

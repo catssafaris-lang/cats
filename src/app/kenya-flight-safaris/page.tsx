@@ -26,11 +26,11 @@ export default function Page() {
             For travellers who want to maximise every moment in the wild, a Kenya flight safari is the fastest way to
             experience the country&apos;s parks. Skip the long road transfers and fly directly from Nairobi&apos;s
             Wilson Airport onto bush airstrips inside{' '}
-            <Link href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
               Masai Mara
             </Link>
             ,{' '}
-            <Link href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
               Amboseli
             </Link>
             , Samburu and other leading reserves, often reaching your first game drive in under 90 minutes.
@@ -43,11 +43,11 @@ export default function Page() {
           </p>
           <p>
             Prefer a private 4x4 road safari instead? Explore our{' '}
-            <Link href="/kenya-safaris/short-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/short-safaris" className="text-[var(--forest-canopy)] underline">
               short safaris from Nairobi
             </Link>{' '}
             or{' '}
-            <Link href="/kenya-safaris/extended-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/extended-safaris" className="text-[var(--forest-canopy)] underline">
               extended safaris
             </Link>
             .

@@ -27,7 +27,7 @@ export default function PrivacyPage() {
     </div></section>
     <section className="mx-auto max-w-5xl px-6 py-16 space-y-10 text-lg leading-relaxed">
       {sections.map(s => <article key={s.h}><h2 className="font-playfair text-3xl">{s.h}</h2><p className="mt-3">{s.p}</p></article>)}
-      <p className="text-base">See also our <Link href="/travel-info/booking-terms" className="text-[var(--driftwood)] underline">Booking Terms &amp; Conditions</Link>.</p>
+      <p className="text-base">See also our <Link prefetch={false} href="/travel-info/booking-terms" className="text-[var(--driftwood)] underline">Booking Terms &amp; Conditions</Link>.</p>
     </section>
   </main>
 }

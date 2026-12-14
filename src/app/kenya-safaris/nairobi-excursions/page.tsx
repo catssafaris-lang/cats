@@ -33,7 +33,7 @@ export default function Page() {
         <>
           <p>
             Nairobi offers more than a stopover between flights. Beyond game drives in{' '}
-            <Link href="/kenya-safaris/nairobi-day-trips" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/nairobi-day-trips" className="text-[var(--forest-canopy)] underline">
               Nairobi National Park
             </Link>
             , the city is home to the David Sheldrick Wildlife Trust elephant orphanage, the Giraffe Centre, and
@@ -42,7 +42,7 @@ export default function Page() {
           </p>
           <p>
             These half and full-day tours suit travellers extending a business trip, arriving before a longer{' '}
-            <Link href="/kenya-safaris/short-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/short-safaris" className="text-[var(--forest-canopy)] underline">
               Kenya safari
             </Link>
             , or looking for a cultural counterpoint to wildlife viewing. With our team leader’s 15+ years of local knowledge, our guides
@@ -50,7 +50,7 @@ export default function Page() {
           </p>
           <p>
             Prefer a shared, budget-friendly option? See our{' '}
-            <Link href="/kenya-safaris/group-tours-nairobi" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/group-tours-nairobi" className="text-[var(--forest-canopy)] underline">
               group tours from Nairobi
             </Link>{' '}
             for scheduled departures.

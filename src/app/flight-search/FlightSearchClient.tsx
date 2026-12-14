@@ -174,7 +174,7 @@ export default function FlightSearchClient() {
             </h2>
             <span className="text-sm font-semibold text-[#a68b52]">(C.A.T.S)</span>
           </div>
-          <Link
+          <Link prefetch={false}
             href="/"
             className="rounded-lg border-2 border-[#a68b52] px-5 py-2 text-sm font-semibold text-[#a68b52] transition hover:bg-[#856d3c] hover:text-white"
           >
@@ -314,7 +314,7 @@ export default function FlightSearchClient() {
             Book your flight, then let our team coordinate arrival pickups, domestic connections and your safari schedule. A team leader with 15+ years of East Africa travel logistics.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
-            <Link href="/kenya-safaris" className="rounded-lg bg-[#856d3c] px-8 py-3 text-sm font-bold text-white transition hover:bg-[#8b7343]">
+            <Link prefetch={false} href="/kenya-safaris" className="rounded-lg bg-[#856d3c] px-8 py-3 text-sm font-bold text-white transition hover:bg-[#8b7343]">
               Explore Safari Packages
             </Link>
             <a href="https://wa.me/254723951388" target="_blank" rel="noopener noreferrer" className="rounded-lg border-2 border-[#a68b52] px-8 py-3 text-sm font-bold text-[#a68b52] transition hover:bg-[#856d3c] hover:text-white">
@@ -336,7 +336,7 @@ export default function FlightSearchClient() {
           <p className="mx-auto mb-8 max-w-lg text-[#5c4d42]/70">
             Fly-in safaris to Masai Mara, Amboseli, Samburu, Lamu, Diani and every major Kenya airstrip. Private charters and scheduled domestic flights.
           </p>
-          <Link href="/domestic-flights" className="inline-block rounded-lg bg-[#2d3530] px-8 py-3 text-sm font-bold text-white transition hover:bg-[#3d4a44]">
+          <Link prefetch={false} href="/domestic-flights" className="inline-block rounded-lg bg-[#2d3530] px-8 py-3 text-sm font-bold text-white transition hover:bg-[#3d4a44]">
             View Domestic Flights
           </Link>
         </div>

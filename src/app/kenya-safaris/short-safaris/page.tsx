@@ -35,11 +35,11 @@ export default function Page() {
             A 2–4 day safari from Nairobi is the fastest way to experience Kenya&apos;s wildlife without a long
             itinerary. C.A.T.S Safaris departs daily from Nairobi hotels and Jomo Kenyatta International Airport for
             game drives in{' '}
-            <Link href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
               Masai Mara
             </Link>{' '}
             and{' '}
-            <Link href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
               Amboseli
             </Link>
             , two of Kenya&apos;s most rewarding national parks for spotting the Big Five in a compact window.
@@ -47,18 +47,18 @@ export default function Page() {
           <p>
             Each short safari runs in a private 4x4 Land Cruiser with a professional driver-guide, so you set your own
             pace between game drives. Travellers with even less time can consider our{' '}
-            <Link href="/kenya-safaris/nairobi-day-trips" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/nairobi-day-trips" className="text-[var(--forest-canopy)] underline">
               Nairobi day trips
             </Link>{' '}
             or upgrade to a{' '}
-            <Link href="/kenya-flight-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-flight-safaris" className="text-[var(--forest-canopy)] underline">
               flight safari
             </Link>{' '}
             to reach the Mara in under an hour.
           </p>
           <p>
             With our team leader’s 15+ years of experience running Kenya safaris, our team pairs every package with comfortable{' '}
-            <Link href="/travel-info/kenya-lodges" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/travel-info/kenya-lodges" className="text-[var(--forest-canopy)] underline">
               lodges and tented camps
             </Link>{' '}
             suited to your budget, from economy to luxury.

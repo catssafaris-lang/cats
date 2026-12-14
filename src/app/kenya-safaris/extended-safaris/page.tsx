@@ -34,11 +34,11 @@ export default function Page() {
           <p>
             An extended 5–8 day Kenya safari gives you time to properly explore two or three national parks instead
             of rushing between one or two. Classic circuits from Nairobi combine{' '}
-            <Link href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
               Masai Mara
             </Link>{' '}
             with{' '}
-            <Link href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
               Amboseli
             </Link>{' '}
             and Lake Nakuru, giving you a genuine chance at all of the Big Five as well as flamingo-lined lakeshores
@@ -47,11 +47,11 @@ export default function Page() {
           <p>
             C.A.T.S Safaris has run these longer Kenya itineraries under a team leader with 15+ years of experience, pairing each with a private 4x4 Land
             Cruiser, an experienced driver-guide and a choice of{' '}
-            <Link href="/travel-info/kenya-lodges" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/travel-info/kenya-lodges" className="text-[var(--forest-canopy)] underline">
               lodges and tented camps
             </Link>
             . For guests who want to save travel time between parks, ask about upgrading sections of your route to a{' '}
-            <Link href="/kenya-flight-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-flight-safaris" className="text-[var(--forest-canopy)] underline">
               flight safari
             </Link>
             .
@@ -59,7 +59,7 @@ export default function Page() {
           <p>
             An extended safari also pairs naturally with a beach finish. Many travellers extend their Kenya safari
             with a stay at{' '}
-            <Link href="/kenya-safaris/kenya-and-diani" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/kenya-and-diani" className="text-[var(--forest-canopy)] underline">
               Diani Beach
             </Link>{' '}
             once the game drives are complete.

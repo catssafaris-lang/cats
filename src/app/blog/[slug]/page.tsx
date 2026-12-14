@@ -48,7 +48,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
         <Image src={post.image} alt={post.title} fill priority className="object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/20" />
         <div className="relative z-10 mx-auto w-full max-w-7xl px-4 pb-14 pt-40 sm:px-6 lg:px-8">
-          <Link href="/blog" className="mb-6 inline-block text-sm font-semibold text-white/80 hover:text-white">Back to the journal</Link>
+          <Link prefetch={false} href="/blog" className="mb-6 inline-block text-sm font-semibold text-white/80 hover:text-white">Back to the journal</Link>
           <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-[var(--golden-savannah)]">{post.category}</p>
           <h1 className="font-playfair mb-4 max-w-4xl text-4xl font-bold md:text-6xl">{post.title}</h1>
           <div className="flex gap-3 text-sm text-white/75"><time>{post.date}</time><span aria-hidden="true">|</span><span>{post.readTime}</span></div>
@@ -62,7 +62,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
             <h2 className="font-playfair mb-6 text-2xl font-bold text-[var(--forest-canopy)] md:text-3xl">Safaris Related to This Article</h2>
             <div className="grid gap-5 sm:grid-cols-3">
               {relatedSafaris.map((s) => (
-                <Link key={s.slug} href={`/safari/${s.slug}`} className="group block overflow-hidden rounded-xl border border-stone-200 transition-shadow hover:shadow-lg">
+                <Link prefetch={false} key={s.slug} href={`/safari/${s.slug}`} className="group block overflow-hidden rounded-xl border border-stone-200 transition-shadow hover:shadow-lg">
                   <div className="relative h-36 w-full"><Image src={s.image} alt={s.title} fill sizes="(max-width: 640px) 100vw, 33vw" className="object-cover" /></div>
                   <div className="p-4">
                     <h3 className="font-playfair mb-2 text-base font-bold leading-snug text-[var(--forest-canopy)] group-hover:text-[#7a6435]">{s.title.split('|')[0].trim()}</h3>
@@ -78,7 +78,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
           <div className="sticky top-28 rounded-2xl bg-[var(--savannah-dust)] p-6">
             <h2 className="font-playfair mb-5 text-2xl font-bold text-[var(--forest-canopy)]">More to explore</h2>
             <div className="space-y-5">
-              {fallbackRelated.map((item) => <Link key={item.slug} href={`/blog/${item.slug}`} className="group block border-b border-[var(--forest-canopy)]/15 pb-5 last:border-0 last:pb-0"><p className="mb-1 text-xs font-semibold uppercase tracking-wide text-[var(--golden-savannah)]">{item.category}</p><h3 className="font-playfair text-lg font-bold text-[var(--forest-canopy)] group-hover:text-[var(--golden-savannah)]">{item.title}</h3></Link>)}
+              {fallbackRelated.map((item) => <Link prefetch={false} key={item.slug} href={`/blog/${item.slug}`} className="group block border-b border-[var(--forest-canopy)]/15 pb-5 last:border-0 last:pb-0"><p className="mb-1 text-xs font-semibold uppercase tracking-wide text-[var(--golden-savannah)]">{item.category}</p><h3 className="font-playfair text-lg font-bold text-[var(--forest-canopy)] group-hover:text-[var(--golden-savannah)]">{item.title}</h3></Link>)}
             </div>
           </div>
         </aside>

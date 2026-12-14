@@ -26,12 +26,12 @@ export default function Page() {
           <p>
             A Nairobi to Diani Beach safari links two very different sides of Kenya in a single itinerary. Starting
             in Nairobi, C.A.T.S Safaris guides you through wildlife-rich parks such as{' '}
-            <Link href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
               Amboseli
             </Link>{' '}
             and Tsavo, tracking elephant herds, lions and giraffe, before the route continues south-east to the
             palm-fringed shores of{' '}
-            <Link href="/kenya-safaris/safaris-from-diani" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/safaris-from-diani" className="text-[var(--forest-canopy)] underline">
               Diani Beach
             </Link>
             .
@@ -44,7 +44,7 @@ export default function Page() {
           </p>
           <p>
             Prefer to start at the coast instead? See our{' '}
-            <Link href="/kenya-safaris/beach-to-nairobi" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/beach-to-nairobi" className="text-[var(--forest-canopy)] underline">
               Kenya beach to Nairobi
             </Link>{' '}
             routes, which run the same journey in reverse.

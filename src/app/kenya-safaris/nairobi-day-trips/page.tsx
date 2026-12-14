@@ -35,7 +35,7 @@ export default function Page() {
         <>
           <p>
             Nairobi is the only capital city in the world with a national park inside its boundaries, and{' '}
-            <Link href="/nairobi-excursions-day-trips/nairobi-national-park-safari" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/nairobi-excursions-day-trips/nairobi-national-park-safari" className="text-[var(--forest-canopy)] underline">
               Nairobi National Park
             </Link>{' '}
             is just a 20-minute drive from downtown. On a single-day safari with C.A.T.S Safaris, you can spot black
@@ -45,14 +45,14 @@ export default function Page() {
             These day trips run in a private 4x4 Land Cruiser with a professional guide and can begin or end at your
             Nairobi hotel or the airport, making them ideal for guests on a layover or a short business trip. If you
             would prefer a longer wildlife experience, our{' '}
-            <Link href="/kenya-safaris/short-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/short-safaris" className="text-[var(--forest-canopy)] underline">
               short safaris from Nairobi
             </Link>{' '}
             extend the adventure to the Masai Mara or Amboseli.
           </p>
           <p>
             For city culture, conservation centres and artisan visits alongside wildlife, see our{' '}
-            <Link href="/kenya-safaris/nairobi-excursions" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/nairobi-excursions" className="text-[var(--forest-canopy)] underline">
               Nairobi excursions
             </Link>{' '}
             page.

@@ -86,7 +86,7 @@ export default function HolidayExperiencesPage() {
 
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
             {experiences.map((experience) => (
-              <Link
+              <Link prefetch={false}
                 key={experience.slug}
                 href={`/holiday-experiences/${experience.slug}`}
                 className="group overflow-hidden rounded-2xl border border-stone-100 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
@@ -179,7 +179,7 @@ export default function HolidayExperiencesPage() {
             perfect East African experience.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
-            <Link
+            <Link prefetch={false}
               href="/contact"
               className="rounded-full bg-[var(--golden-savannah)] px-8 py-3.5 font-semibold text-white shadow-lg transition-all hover:shadow-xl"
             >

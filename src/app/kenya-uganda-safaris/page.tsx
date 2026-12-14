@@ -59,7 +59,7 @@ export default function KenyaUgandaSafarisPage() {
           <>
             <p>
               A Kenya-Uganda safari merges the open-plains drama of Kenya&apos;s{' '}
-              <Link href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
+              <Link prefetch={false} href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
                 Masai Mara
               </Link>
               , Amboseli and Lake Nakuru with Uganda&apos;s primate-rich rainforests. Trek to within metres of a
@@ -74,7 +74,7 @@ export default function KenyaUgandaSafarisPage() {
             </p>
             <p>
               Looking for a similar combination with a shorter flight to the gorillas? See our{' '}
-              <Link href="/kenya-rwanda-safaris" className="text-[var(--forest-canopy)] underline">
+              <Link prefetch={false} href="/kenya-rwanda-safaris" className="text-[var(--forest-canopy)] underline">
                 Kenya-Rwanda safaris
               </Link>{' '}
               instead.

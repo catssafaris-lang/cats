@@ -29,7 +29,7 @@ export default function Page() {
             Zanzibar is the classic finish to an East African safari, a spice island off the Tanzanian coast known
             for its coral-fringed beaches, historic Stone Town and centuries of Swahili and Omani heritage. C.A.T.S
             Safaris arranges Zanzibar stays as a stand-alone beach holiday or as the closing chapter of a{' '}
-            <Link href="/kenya-tanzania-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-tanzania-safaris" className="text-[var(--forest-canopy)] underline">
               Kenya-Tanzania safari
             </Link>
             .
@@ -41,7 +41,7 @@ export default function Page() {
           </p>
           <p>
             Prefer to stay within Kenya for your beach finish? See our{' '}
-            <Link href="/kenya-safaris/kenya-and-diani" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/kenya-and-diani" className="text-[var(--forest-canopy)] underline">
               Kenya safaris and Diani Beach
             </Link>{' '}
             packages instead.

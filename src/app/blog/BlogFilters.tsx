@@ -30,7 +30,7 @@ export default function BlogFilters({ posts }: { posts: BlogPost[] }) {
       <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
         {filtered.map((post) => (
           <article key={post.slug} className="group overflow-hidden rounded-2xl border border-stone-100 bg-white shadow-sm transition-shadow hover:shadow-xl">
-            <Link href={`/blog/${post.slug}`} className="block">
+            <Link prefetch={false} href={`/blog/${post.slug}`} className="block">
               <div className="relative h-56 overflow-hidden">
                 <Image src={post.image} alt={post.title} fill className="object-cover transition-transform duration-500 group-hover:scale-105" />
                 <span className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-[var(--forest-canopy)]">{post.category}</span>

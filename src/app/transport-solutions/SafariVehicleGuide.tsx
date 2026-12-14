@@ -113,7 +113,7 @@ export function SafariVehicleGuide() {
             </p>
             <div className="flex flex-wrap gap-4 mt-8">
               <a href="#compare" className="bg-gradient-to-r from-[#c8962e] to-[#d4a017] text-white font-bold px-7 py-3.5 rounded-xl shadow-xl shadow-[#c8962e]/30 hover:from-[#b8860b] transition-all">Compare Vehicles</a>
-              <Link href="/kenya-safaris" className="border-2 border-white/30 hover:border-[#e8b84a] text-white font-bold px-7 py-3.5 rounded-xl transition-all">View Kenya Safaris</Link>
+              <Link prefetch={false} href="/kenya-safaris" className="border-2 border-white/30 hover:border-[#e8b84a] text-white font-bold px-7 py-3.5 rounded-xl transition-all">View Kenya Safaris</Link>
             </div>
           </div>
           <div className="relative h-[340px] md:h-[460px] rounded-3xl overflow-hidden ring-1 ring-[#c8962e]/40 shadow-2xl">
@@ -199,9 +199,9 @@ export function SafariVehicleGuide() {
                   <ul className="space-y-2 text-sm text-gray-500 list-disc pl-5 mb-6">{v.cons.map(c => <li key={c}>{c}</li>)}</ul>
                   <div className="mt-auto">
                     {v.key === 'open' ? (
-                      <Link href="/kenya-flight-safaris" className="block text-center bg-[#0d1f16] hover:bg-[#1a3d2b] text-white font-bold py-3 rounded-xl transition-all">Explore Fly-In Safaris</Link>
+                      <Link prefetch={false} href="/kenya-flight-safaris" className="block text-center bg-[#0d1f16] hover:bg-[#1a3d2b] text-white font-bold py-3 rounded-xl transition-all">Explore Fly-In Safaris</Link>
                     ) : (
-                      <Link href="/kenya-safaris" className="block text-center bg-[#0d1f16] hover:bg-[#1a3d2b] text-white font-bold py-3 rounded-xl transition-all">Browse Kenya Safaris</Link>
+                      <Link prefetch={false} href="/kenya-safaris" className="block text-center bg-[#0d1f16] hover:bg-[#1a3d2b] text-white font-bold py-3 rounded-xl transition-all">Browse Kenya Safaris</Link>
                     )}
                   </div>
                 </div>

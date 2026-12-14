@@ -52,7 +52,7 @@ export default function Page() {
             million wildebeest and zebra cross the crocodile-filled Mara River. C.A.T.S Safaris has guided visitors to
             these crossings under a team leader with 15+ years of experience, running private game drives from both Nairobi and the reserve&apos;s own
             airstrips for guests booking a{' '}
-            <Link href="/kenya-flight-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-flight-safaris" className="text-[var(--forest-canopy)] underline">
               flight safari
             </Link>
 .
@@ -62,27 +62,27 @@ export default function Page() {
             drives; four days or more allow a slower pace and a better chance of catching the reserve at its best.
             Travel by road from Nairobi (a scenic drive via the Great Rift Valley) or fly from Wilson Airport to a Mara
             airstrip. Choose a{' '}
-            <Link href="/private-tours" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/private-tours" className="text-[var(--forest-canopy)] underline">
               private tour
             </Link>{' '}
             for your own vehicle and pace, or a{' '}
-            <Link href="/group-tours" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/group-tours" className="text-[var(--forest-canopy)] underline">
               group joining tour
             </Link>{' '}
             to share the vehicle and cost (minimum 7 travellers, subject to availability). Prices on each card are per
             person and change with the Low, High and Peak seasons set out in our{' '}
-            <Link href="/travel-info/booking-terms" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/travel-info/booking-terms" className="text-[var(--forest-canopy)] underline">
               Booking Terms
             </Link>
             .
           </p>
           <p>
             A Masai Mara safari pairs naturally with other Kenya highlights. Consider extending your trip with{' '}
-            <Link href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
               Amboseli
             </Link>{' '}
             for elephant herds beneath Kilimanjaro, or choose one of our{' '}
-            <Link href="/kenya-safaris/extended-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/extended-safaris" className="text-[var(--forest-canopy)] underline">
               extended safaris
             </Link>{' '}
             to combine the Mara with Lake Nakuru in a single circuit.

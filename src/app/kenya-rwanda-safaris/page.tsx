@@ -60,7 +60,7 @@ export default function KenyaRwandaSafarisPage() {
             <p>
               A Kenya-Rwanda safari combines two of Africa&apos;s most extraordinary wildlife experiences. Begin with
               Kenya&apos;s legendary national parks, the{' '}
-              <Link href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
+              <Link prefetch={false} href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
                 Masai Mara
               </Link>
               , Amboseli and Lake Nakuru, then fly to Kigali for an unforgettable mountain gorilla trek in Volcanoes
@@ -74,7 +74,7 @@ export default function KenyaRwandaSafarisPage() {
             </p>
             <p>
               Prefer to trek in Uganda instead? See our{' '}
-              <Link href="/kenya-uganda-safaris" className="text-[var(--forest-canopy)] underline">
+              <Link prefetch={false} href="/kenya-uganda-safaris" className="text-[var(--forest-canopy)] underline">
                 Kenya-Uganda safaris
               </Link>{' '}
               for the Bwindi Impenetrable Forest option.

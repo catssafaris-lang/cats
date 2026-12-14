@@ -75,14 +75,14 @@ function ParkCard({ p }: { p: KenyaPark }) {
             <p className="text-sm font-semibold text-[var(--driftwood)]">C.A.T.S safaris that visit {p.name} ({pkgs.length})</p>
             <ul className="mt-2 space-y-1 text-sm">
               {pkgs.slice(0, 3).map((s) => (
-                <li key={s.slug}><Link href={`/safari/${s.slug}`} className="text-[var(--sunset-bronze)] hover:underline">{s.title}</Link></li>
+                <li key={s.slug}><Link prefetch={false} href={`/safari/${s.slug}`} className="text-[var(--sunset-bronze)] hover:underline">{s.title}</Link></li>
               ))}
             </ul>
           </div>
         )}
         <div className="mt-5 flex flex-wrap gap-3">
-          {p.listing && <Link href={p.listing.href} className="rounded-lg bg-[#856d3c] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#6f5a31]">View {p.listing.label}</Link>}
-          <Link href="/contact" className="rounded-lg border border-[#4f5d56] px-5 py-2.5 text-sm font-semibold text-[#4f5d56] transition hover:bg-[#4f5d56] hover:text-white">Plan a Safari Here</Link>
+          {p.listing && <Link prefetch={false} href={p.listing.href} className="rounded-lg bg-[#856d3c] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#6f5a31]">View {p.listing.label}</Link>}
+          <Link prefetch={false} href="/contact" className="rounded-lg border border-[#4f5d56] px-5 py-2.5 text-sm font-semibold text-[#4f5d56] transition hover:bg-[#4f5d56] hover:text-white">Plan a Safari Here</Link>
         </div>
       </div>
     </article>
@@ -111,12 +111,12 @@ export default function TanzaniaParksPage() {
         <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/45 to-black/10" />
         <div className="relative z-10 flex h-full items-center">
           <div className="w-full px-5 sm:px-12 lg:px-20">
-            <nav aria-label="Breadcrumb" className="mb-4 text-sm text-white/70"><Link href="/" className="hover:text-white">Home</Link> / <span className="text-white">Tanzania Parks</span></nav>
+            <nav aria-label="Breadcrumb" className="mb-4 text-sm text-white/70"><Link prefetch={false} href="/" className="hover:text-white">Home</Link> / <span className="text-white">Tanzania Parks</span></nav>
             <h1 className="max-w-5xl font-playfair text-4xl font-bold leading-tight text-white sm:text-6xl">Tanzania&apos;s National Parks &amp; Conservation Areas</h1>
             <p className="mt-5 max-w-3xl text-lg leading-relaxed text-white/85 sm:text-xl">From the Serengeti plains and the Ngorongoro Crater to the wild south and the chimpanzee forests of Lake Tanganyika: what each area is known for, how to get there, and which C.A.T.S safaris go there.</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a href="#parks" className="rounded-lg bg-[#856d3c] px-7 py-3.5 font-semibold text-white transition hover:bg-[#6f5a31]">Explore the Parks</a>
-              <Link href="/contact" className="rounded-lg border-2 border-white/60 bg-white/15 px-7 py-3.5 font-semibold text-white backdrop-blur-sm transition hover:bg-white/25">Plan Your Safari</Link>
+              <Link prefetch={false} href="/contact" className="rounded-lg border-2 border-white/60 bg-white/15 px-7 py-3.5 font-semibold text-white backdrop-blur-sm transition hover:bg-white/25">Plan Your Safari</Link>
             </div>
           </div>
         </div>
@@ -126,7 +126,7 @@ export default function TanzaniaParksPage() {
         <div className="grid gap-8 lg:grid-cols-3">
           <div className="lg:col-span-2 space-y-4 text-gray-700 leading-relaxed">
             <h2 className="font-playfair text-3xl font-bold text-[var(--driftwood)]">Northern circuit, southern wilderness and western forests</h2>
-            <p>Most Tanzania safaris start in Arusha and follow the northern circuit through Tarangire, Lake Manyara, the Ngorongoro Conservation Area and the <Link href="/tanzania-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Serengeti</Link>. These parks can be reached by road and combine well with Kenya&apos;s Masai Mara and Amboseli on a <Link href="/kenya-tanzania-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Kenya-Tanzania safari</Link>.</p>
+            <p>Most Tanzania safaris start in Arusha and follow the northern circuit through Tarangire, Lake Manyara, the Ngorongoro Conservation Area and the <Link prefetch={false} href="/tanzania-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Serengeti</Link>. These parks can be reached by road and combine well with Kenya&apos;s Masai Mara and Amboseli on a <Link prefetch={false} href="/kenya-tanzania-safaris" className="font-semibold text-[var(--sunset-bronze)] hover:underline">Kenya-Tanzania safari</Link>.</p>
             <p>National parks are managed by Tanzania National Parks (TANAPA). The Ngorongoro Crater is part of the Ngorongoro Conservation Area, which has its own authority. The southern parks, Nyerere and Ruaha, and the western chimpanzee parks are usually reached by light aircraft.</p>
             <p>Wildlife moves freely and sightings depend on season, weather and luck. The notes below describe what is commonly encountered, not what is guaranteed.</p>
           </div>
@@ -173,9 +173,9 @@ export default function TanzaniaParksPage() {
           <h2 className="font-playfair text-3xl font-bold sm:text-4xl">Not sure which park suits you?</h2>
           <p className="mt-4 text-white/80">Tell us your dates, interests and budget, and we will suggest a route with sensible driving times. We reply within 24 hours.</p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <Link href="/contact" className="rounded-lg bg-[#856d3c] px-8 py-3.5 font-semibold text-white transition hover:bg-[#6f5a31]">Plan Your Safari</Link>
-            <Link href="/tanzania-safaris" className="rounded-lg border-2 border-white/60 px-8 py-3.5 font-semibold text-white transition hover:bg-white/15">View Tanzania Safaris</Link>
-            <Link href="/kenya-parks" className="rounded-lg border-2 border-white/60 px-8 py-3.5 font-semibold text-white transition hover:bg-white/15">Kenya Parks Guide</Link>
+            <Link prefetch={false} href="/contact" className="rounded-lg bg-[#856d3c] px-8 py-3.5 font-semibold text-white transition hover:bg-[#6f5a31]">Plan Your Safari</Link>
+            <Link prefetch={false} href="/tanzania-safaris" className="rounded-lg border-2 border-white/60 px-8 py-3.5 font-semibold text-white transition hover:bg-white/15">View Tanzania Safaris</Link>
+            <Link prefetch={false} href="/kenya-parks" className="rounded-lg border-2 border-white/60 px-8 py-3.5 font-semibold text-white transition hover:bg-white/15">Kenya Parks Guide</Link>
           </div>
         </div>
       </section>

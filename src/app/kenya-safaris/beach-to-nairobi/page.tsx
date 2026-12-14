@@ -33,7 +33,7 @@ export default function Page() {
           </p>
           <p>
             These tours mirror our{' '}
-            <Link href="/kenya-safaris/nairobi-to-diani" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/nairobi-to-diani" className="text-[var(--forest-canopy)] underline">
               Nairobi to Diani Beach
             </Link>{' '}
             routes but run in the opposite direction, so guests who started their holiday at the coast can still

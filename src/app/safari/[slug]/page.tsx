@@ -185,7 +185,7 @@ export default async function SafariDetailPage({ params }: { params: Promise<Par
 
                 <div className="max-w-7xl mx-auto px-4 relative z-10">
                     {/* Back Link */}
-                    <Link href={breadcrumbCategory.url} className="inline-flex items-center gap-2 text-white/70 hover:text-white mb-8 transition-colors">
+                    <Link prefetch={false} href={breadcrumbCategory.url} className="inline-flex items-center gap-2 text-white/70 hover:text-white mb-8 transition-colors">
                         <ArrowLeft size={18} />
                         Back to {breadcrumbCategory.name}
                     </Link>
@@ -524,12 +524,12 @@ export default async function SafariDetailPage({ params }: { params: Promise<Par
                                     <p className="text-white/85 mb-5">Have a spare day in Nairobi? Add a private excursion with hotel or JKIA pickup.</p>
                                     <div className="grid sm:grid-cols-2 gap-3">
                                         {excursionLandings.map((l) => (
-                                            <Link key={l.slug} href={`/nairobi-excursions-day-trips/${l.slug}`} className="block rounded-xl border border-white/20 px-4 py-3 hover:border-[#d4b97a] hover:text-[#d4b97a] transition-colors">
+                                            <Link prefetch={false} key={l.slug} href={`/nairobi-excursions-day-trips/${l.slug}`} className="block rounded-xl border border-white/20 px-4 py-3 hover:border-[#d4b97a] hover:text-[#d4b97a] transition-colors">
                                                 {l.h1.split(':')[0]}
                                             </Link>
                                         ))}
                                     </div>
-                                    <Link href="/nairobi-excursions-day-trips" className="inline-block mt-5 text-[#d4b97a] font-semibold underline">See all Nairobi excursions &amp; day trips</Link>
+                                    <Link prefetch={false} href="/nairobi-excursions-day-trips" className="inline-block mt-5 text-[#d4b97a] font-semibold underline">See all Nairobi excursions &amp; day trips</Link>
                                 </div>
                             )}
                         </div>

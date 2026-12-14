@@ -30,12 +30,12 @@ export default function Page() {
           </p>
           <p>
             A typical route begins with game drives in Kenya&apos;s{' '}
-            <Link href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
               Masai Mara
             </Link>
             , then crosses into Tanzania for the Serengeti, Ngorongoro Crater, Tarangire and Lake Manyara before
             concluding at Arusha or a{' '}
-            <Link href="/kenya-safaris/zanzibar" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/zanzibar" className="text-[var(--forest-canopy)] underline">
               Zanzibar
             </Link>{' '}
             beach finish.

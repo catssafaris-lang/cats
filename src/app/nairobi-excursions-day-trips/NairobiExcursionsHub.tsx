@@ -194,7 +194,7 @@ function ExcursionCard({ safari }: { safari: Safari }) {
 
   return (
     <div className="bg-white rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden group">
-      <Link href={`/safari/${safari.slug}`} className="block">
+      <Link prefetch={false} href={`/safari/${safari.slug}`} className="block">
         <div className="relative h-48 overflow-hidden">
           <Image
             src={image}
@@ -264,13 +264,13 @@ function FeaturedCard({ safari, badge }: { safari: Safari; badge: string }) {
           ))}
         </ul>
         <div className="flex gap-3">
-          <Link
+          <Link prefetch={false}
             href={`/safari/${safari.slug}`}
             className="flex-1 text-center border-2 border-[#a68b52] text-[#5c4d42] font-semibold py-2.5 rounded-lg hover:bg-[#a68b52]/10 transition"
           >
             View Details
           </Link>
-          <Link
+          <Link prefetch={false}
             href={`/safari/${safari.slug}`}
             className="flex-1 text-center bg-[#856d3c] text-white font-semibold py-2.5 rounded-lg hover:bg-[#8a7343] transition"
           >
@@ -375,7 +375,7 @@ export default function NairobiExcursionsHub() {
               Explore Excursions
             </button>
             {privateTour && (
-              <Link
+              <Link prefetch={false}
                 href={`/safari/${privateTour.slug}`}
                 className="rounded-xl bg-[#4f5d56] px-8 py-3.5 font-bold text-white shadow-lg transition hover:bg-[#3f4b45]"
               >
@@ -398,18 +398,18 @@ export default function NairobiExcursionsHub() {
       <div className="bg-[#2d3530] text-white">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-3 px-4 py-4 text-sm font-semibold">
           <span className="text-white/70">Choose your style:</span>
-          <Link href="/private-tours" className="rounded-full bg-[#856d3c] px-4 py-2 hover:bg-[#8a7343]">Private Tours</Link>
-          <Link href="/group-tours" className="rounded-full bg-[#4f5d56] px-4 py-2 hover:bg-[#3f4b45]">Group Joining Tours</Link>
-          <Link href="/festive-season-safaris" className="rounded-full border border-[#d8c08a] px-4 py-2 text-[#d8c08a] hover:bg-white/10">Christmas &amp; New Year 2026/27</Link>
+          <Link prefetch={false} href="/private-tours" className="rounded-full bg-[#856d3c] px-4 py-2 hover:bg-[#8a7343]">Private Tours</Link>
+          <Link prefetch={false} href="/group-tours" className="rounded-full bg-[#4f5d56] px-4 py-2 hover:bg-[#3f4b45]">Group Joining Tours</Link>
+          <Link prefetch={false} href="/festive-season-safaris" className="rounded-full border border-[#d8c08a] px-4 py-2 text-[#d8c08a] hover:bg-white/10">Christmas &amp; New Year 2026/27</Link>
         </div>
       </div>
 
       {/* ── Breadcrumbs ── */}
       <div className="mx-auto max-w-6xl px-4 py-5">
         <nav className="text-sm text-stone-500">
-          <Link href="/" className="hover:text-[#a68b52] transition-colors">Home</Link>
+          <Link prefetch={false} href="/" className="hover:text-[#a68b52] transition-colors">Home</Link>
           <span className="mx-2">/</span>
-          <Link href="/kenya-safaris" className="hover:text-[#a68b52] transition-colors">Kenya Safaris</Link>
+          <Link prefetch={false} href="/kenya-safaris" className="hover:text-[#a68b52] transition-colors">Kenya Safaris</Link>
           <span className="mx-2">/</span>
           <span className="text-stone-700">Nairobi Excursions &amp; Day Trips</span>
         </nav>
@@ -423,7 +423,7 @@ export default function NairobiExcursionsHub() {
             of Africa&apos;s most accessible safari destinations. Backed by a team with 15+ years of East African tourism and safari experience, Collective African Tours &amp; Safaris
             (C.A.T.S) connects travellers with the best of Nairobi&apos;s wildlife, culture and conservation
             experiences, alongside our wider portfolio of{' '}
-            <Link href="/kenya-safaris" className="text-[#a68b52] underline hover:text-[#8a7343]">
+            <Link prefetch={false} href="/kenya-safaris" className="text-[#a68b52] underline hover:text-[#8a7343]">
               Kenya safaris
             </Link>
             .
@@ -433,7 +433,7 @@ export default function NairobiExcursionsHub() {
             longer East African adventure, our Nairobi excursions deliver authentic wildlife encounters in private 4x4
             Land Cruisers with experienced professional driver-guides. Travellers who prefer a shared, more budget-friendly
             experience can also join our{' '}
-            <Link href="/kenya-safaris/group-tours-nairobi" className="text-[#a68b52] underline hover:text-[#8a7343]">
+            <Link prefetch={false} href="/kenya-safaris/group-tours-nairobi" className="text-[#a68b52] underline hover:text-[#8a7343]">
               group tours from Nairobi
             </Link>
             .
@@ -442,7 +442,7 @@ export default function NairobiExcursionsHub() {
             From half-day game drives in Nairobi National Park to full-day expeditions to Amboseli, Lake Nakuru, Ol
             Pejeta and the Rift Valley lakes, every excursion includes hotel or airport pickup, professional guiding,
             and the flexibility to match the adventure to your schedule. Explore our full range of{' '}
-            <Link href="/holiday-experiences" className="text-[#a68b52] underline hover:text-[#8a7343]">
+            <Link prefetch={false} href="/holiday-experiences" className="text-[#a68b52] underline hover:text-[#8a7343]">
               holiday experiences
             </Link>{' '}
             for more ways to discover Kenya.
@@ -484,7 +484,7 @@ export default function NairobiExcursionsHub() {
           <p>
             Our most requested private excursion is the{' '}
             {privateTour && (
-              <Link href={`/safari/${privateTour.slug}`} className="font-semibold text-[#a68b52] underline hover:text-[#8a7343]">
+              <Link prefetch={false} href={`/safari/${privateTour.slug}`} className="font-semibold text-[#a68b52] underline hover:text-[#8a7343]">
                 Nairobi National Park private half-day tour
               </Link>
             )}
@@ -498,14 +498,14 @@ export default function NairobiExcursionsHub() {
           {[...nairobiExcursions.filter((x) => x.id !== 'nairobi-np-group'), ...dayTripsFromNairobi].map((t) => (
             <div key={t.id} className="flex items-center justify-between gap-4 rounded-xl border border-[#e5dccb] bg-white p-4 shadow-sm">
               <div className="min-w-0">
-                <Link href={`/safari/${t.slug}`} className="block font-semibold text-[#5c4d42] hover:text-[#a68b52]">
+                <Link prefetch={false} href={`/safari/${t.slug}`} className="block font-semibold text-[#5c4d42] hover:text-[#a68b52]">
                   {t.title.split('|')[0].trim()}
                 </Link>
                 <p className="mt-1 text-xs text-stone-500">
                   {t.duration} {t.durationUnit} &middot; From {t.currency ?? 'USD'} {t.priceFrom}
                 </p>
               </div>
-              <Link
+              <Link prefetch={false}
                 href={`/safari/${t.slug}`}
                 className="shrink-0 rounded-lg bg-[#856d3c] px-4 py-2 text-sm font-bold text-white transition hover:bg-[#8a7343]"
               >
@@ -524,7 +524,7 @@ export default function NairobiExcursionsHub() {
         <h2 className="font-serif text-2xl md:text-3xl font-bold text-[#5c4d42] mb-6 text-center">Popular Nairobi Tours &amp; Day Trips</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {excursionLandings.map((l) => (
-            <Link key={l.slug} href={`/nairobi-excursions-day-trips/${l.slug}`} className="block bg-white rounded-xl p-5 border border-[#e8e0d0] hover:border-[#a68b52] transition-colors">
+            <Link prefetch={false} key={l.slug} href={`/nairobi-excursions-day-trips/${l.slug}`} className="block bg-white rounded-xl p-5 border border-[#e8e0d0] hover:border-[#a68b52] transition-colors">
               <p className="text-xs uppercase tracking-wider text-[#a68b52] mb-1">{l.eyebrow}</p>
               <p className="font-semibold text-[#5c4d42]">{l.h1.split(':')[0]}</p>
             </Link>
@@ -661,7 +661,7 @@ export default function NairobiExcursionsHub() {
             our team and let us design the perfect excursion for your visit.
           </p>
           <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
-            <Link
+            <Link prefetch={false}
               href="/contact"
               className="rounded-xl bg-[#856d3c] px-8 py-3.5 font-bold text-white shadow-lg transition hover:bg-[#8a7343] hover:shadow-xl"
             >

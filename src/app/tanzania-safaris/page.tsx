@@ -31,7 +31,7 @@ export default function Page() {
           <p>
             The Serengeti hosts a large part of the Great Migration for much of the year, with over a million
             wildebeest and zebra moving in a continuous cycle between Tanzania and Kenya&apos;s{' '}
-            <Link href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
               Masai Mara
             </Link>
             . Ngorongoro Crater, meanwhile, concentrates lion, elephant, rhino, buffalo and grazing herds inside one
@@ -39,11 +39,11 @@ export default function Page() {
           </p>
           <p>
             With our team leader’s 15+ years of East Africa experience, we can extend any Tanzania safari with a{' '}
-            <Link href="/kenya-safaris/zanzibar" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/zanzibar" className="text-[var(--forest-canopy)] underline">
               Zanzibar beach holiday
             </Link>{' '}
             or combine it with Kenya on a{' '}
-            <Link href="/kenya-tanzania-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-tanzania-safaris" className="text-[var(--forest-canopy)] underline">
               cross-border Kenya-Tanzania safari
             </Link>
             .

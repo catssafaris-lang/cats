@@ -540,7 +540,7 @@ export default function AboutPageClient() {
                             </blockquote>
 
                             <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-                                <Link href="/contact" className="inline-flex items-center justify-center rounded-full bg-[var(--color-golden-savannah)] px-8 py-3.5 font-semibold text-white shadow-lg transition hover:shadow-xl hover:bg-[#d0b46c]">
+                                <Link prefetch={false} href="/contact" className="inline-flex items-center justify-center rounded-full bg-[var(--color-golden-savannah)] px-8 py-3.5 font-semibold text-white shadow-lg transition hover:shadow-xl hover:bg-[#d0b46c]">
                                     Talk with David &amp; Our Team
                                 </Link>
                                 <a href="https://wa.me/254723951388" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-full border-2 border-white/30 px-8 py-3.5 font-semibold text-white backdrop-blur-sm transition hover:bg-white/15">

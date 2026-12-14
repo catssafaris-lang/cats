@@ -36,7 +36,7 @@ export default function Page() {
             Group tours from the coast are ideal for solo travellers and budget-conscious groups who still want a
             genuine wildlife encounter with elephants, lion, buffalo and giraffe. For full flexibility and a private
             vehicle, see our{' '}
-            <Link href="/kenya-safaris/safaris-from-diani" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/safaris-from-diani" className="text-[var(--forest-canopy)] underline">
               multi-day safaris from Diani Beach
             </Link>
             . With our team leader’s 15+ years of coastal operating experience, our team knows exactly how to time these shared

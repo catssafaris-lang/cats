@@ -26,11 +26,11 @@ export default function Page() {
             Kenya is the safari that set the standard for East Africa, and Collective African Tours &amp; Safaris
             (C.A.T.S Safaris) draws on its team leader’s 15+ years in turning that promise into carefully guided journeys. A Kenya safari
             with C.A.T.S can begin in Nairobi and roll out to the golden grasslands of the{' '}
-            <Link href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/masai-mara" className="text-[var(--forest-canopy)] underline">
               Masai Mara
             </Link>{' '}
             or the elephant herds of{' '}
-            <Link href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-safaris/amboseli" className="text-[var(--forest-canopy)] underline">
               Amboseli
             </Link>
             , where the herds move beneath the snows of Mount Kilimanjaro.
@@ -39,18 +39,18 @@ export default function Page() {
             Choose a short 2–4 day escape, an extended 5–8 day circuit through Lake Nakuru, Samburu and Tsavo, or
             combine wildlife with the coast on a route that ends at Diani Beach. Prefer to save time in the vehicle?
             Our{' '}
-            <Link href="/kenya-flight-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-flight-safaris" className="text-[var(--forest-canopy)] underline">
               Kenya flight safaris
             </Link>{' '}
             connect Nairobi to the bush by scenic light aircraft in under an hour.
           </p>
           <p>
             Every itinerary includes a private 4x4 safari Land Cruiser, a professional driver-guide, comfortable{' '}
-            <Link href="/travel-info/kenya-lodges" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/travel-info/kenya-lodges" className="text-[var(--forest-canopy)] underline">
               lodges and camps
             </Link>
             , and full logistics support. Travelling further afield? We also craft combined{' '}
-            <Link href="/kenya-tanzania-safaris" className="text-[var(--forest-canopy)] underline">
+            <Link prefetch={false} href="/kenya-tanzania-safaris" className="text-[var(--forest-canopy)] underline">
               Kenya-Tanzania safaris
             </Link>{' '}
             and gorilla-trekking extensions into Uganda and Rwanda.

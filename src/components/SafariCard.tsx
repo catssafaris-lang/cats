@@ -17,7 +17,7 @@ interface Safari {
 
 export default function SafariCard({ safari }: { safari: Safari }) {
   return (
-    <Link href={`/safari/${safari.slug}`} className="group block bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-stone-100">
+    <Link prefetch={false} href={`/safari/${safari.slug}`} className="group block bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-stone-100">
       <div className="relative h-56 overflow-hidden">
         <Image
           src={safari.image}

@@ -55,7 +55,7 @@ export default function Page() {
         <Image src="https://ik.imagekit.io/axd1riwnv/elephants-kilimanjaro-photo-safari-in-amboseli.jpg" alt="Elephants beneath Mount Kilimanjaro in Amboseli, a popular incentive safari destination" fill priority sizes="100vw" className="object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/20" />
         <div className="relative z-10 mx-auto w-full max-w-6xl px-4 pb-14 pt-44 sm:px-6">
-          <nav className="mb-4 text-sm text-white/70"><Link href="/" className="hover:text-white">Home</Link> / Corporate &amp; Group Travel</nav>
+          <nav className="mb-4 text-sm text-white/70"><Link prefetch={false} href="/" className="hover:text-white">Home</Link> / Corporate &amp; Group Travel</nav>
           <h1 className="font-playfair max-w-4xl text-4xl font-bold leading-tight md:text-6xl">Corporate &amp; Group Travel in Kenya</h1>
           <p className="mt-5 max-w-3xl text-lg text-white/85">Incentive safaris, team day trips, conference transport and executive transfers, planned by our team in Nairobi with clear written proposals.</p>
           <div className="mt-8 flex flex-wrap gap-3">
@@ -73,7 +73,7 @@ export default function Page() {
             <div key={s.t} className="flex flex-col rounded-2xl border border-stone-200 bg-white p-6">
               <h3 className="font-playfair mb-2 text-xl font-bold text-[var(--forest-canopy)]">{s.t}</h3>
               <p className="flex-1 leading-7">{s.d}</p>
-              <Link href={s.href} className="mt-4 text-sm font-semibold text-[#7a6435] underline underline-offset-4">{s.l}</Link>
+              <Link prefetch={false} href={s.href} className="mt-4 text-sm font-semibold text-[#7a6435] underline underline-offset-4">{s.l}</Link>
             </div>
           ))}
         </div>
@@ -90,7 +90,7 @@ export default function Page() {
           <div>
             <h2 className="font-playfair mb-6 text-3xl font-bold text-[var(--forest-canopy)]">What to Include in Your Enquiry</h2>
             <ul className="list-disc space-y-2 pl-5 leading-7">{checklist.map((c) => <li key={c}>{c}</li>)}</ul>
-            <p className="mt-6 text-sm text-stone-600">Payments follow our <Link href="/travel-info/booking-terms" className="font-semibold text-[#7a6435] underline">Booking Terms</Link>. For group and corporate bookings the balance is due 90 days before departure.</p>
+            <p className="mt-6 text-sm text-stone-600">Payments follow our <Link prefetch={false} href="/travel-info/booking-terms" className="font-semibold text-[#7a6435] underline">Booking Terms</Link>. For group and corporate bookings the balance is due 90 days before departure.</p>
           </div>
         </div>
       </section>
@@ -106,7 +106,7 @@ export default function Page() {
           <p className="mb-8 text-white/80">Send your brief and we will reply within 24 hours with next steps.</p>
           <div className="flex flex-wrap justify-center gap-3">
             <a href="mailto:bookings@catssafaris.com?subject=Corporate%20%2F%20Group%20Travel%20Enquiry" className="rounded-full bg-[#856d3c] px-6 py-3 font-semibold hover:bg-[#6d5a33]">Email bookings@catssafaris.com</a>
-            <Link href="/transport-solutions#enquiry" className="rounded-full border border-white/70 px-6 py-3 font-semibold hover:bg-white/10">Transport Enquiry Form</Link>
+            <Link prefetch={false} href="/transport-solutions#enquiry" className="rounded-full border border-white/70 px-6 py-3 font-semibold hover:bg-white/10">Transport Enquiry Form</Link>
           </div>
         </div>
       </section>
