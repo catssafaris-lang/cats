@@ -23534,6 +23534,178 @@ export const safariPricing: Record<string, SafariPricingEntry> = {
       ]
     }
   },
+  "5-day-aberdares-ol-pejeta-samburu-safari": {
+    "pricing": {
+      "seasons": {
+        "low": {
+          "dates": "6th Jan \u2013 30th Apr",
+          "rates": {
+            "1": {
+              "economy": 1940,
+              "comfort": 2130,
+              "luxury": 2350,
+              "superior_luxury": 2940
+            },
+            "2": {
+              "economy": 1220,
+              "comfort": 1330,
+              "luxury": 1470,
+              "superior_luxury": 1840
+            },
+            "3": {
+              "economy": 1140,
+              "comfort": 1250,
+              "luxury": 1380,
+              "superior_luxury": 1720
+            },
+            "4": {
+              "economy": 1100,
+              "comfort": 1220,
+              "luxury": 1330,
+              "superior_luxury": 1670
+            },
+            "5": {
+              "economy": 1080,
+              "comfort": 1190,
+              "luxury": 1300,
+              "superior_luxury": 1630
+            },
+            "6-7": {
+              "economy": 1040,
+              "comfort": 1140,
+              "luxury": 1260,
+              "superior_luxury": 1580
+            },
+            "srs": {
+              "economy": 200,
+              "comfort": 260,
+              "luxury": 320,
+              "superior_luxury": 410
+            }
+          }
+        },
+        "high": {
+          "dates": "1st May \u2013 30th Jun & 1st Nov \u2013 19th Dec",
+          "rates": {
+            "1": {
+              "economy": 2200,
+              "comfort": 2430,
+              "luxury": 2670,
+              "superior_luxury": 3340
+            },
+            "2": {
+              "economy": 1380,
+              "comfort": 1510,
+              "luxury": 1670,
+              "superior_luxury": 2090
+            },
+            "3": {
+              "economy": 1290,
+              "comfort": 1430,
+              "luxury": 1560,
+              "superior_luxury": 1960
+            },
+            "4": {
+              "economy": 1250,
+              "comfort": 1380,
+              "luxury": 1520,
+              "superior_luxury": 1900
+            },
+            "5": {
+              "economy": 1230,
+              "comfort": 1340,
+              "luxury": 1480,
+              "superior_luxury": 1860
+            },
+            "6-7": {
+              "economy": 1190,
+              "comfort": 1300,
+              "luxury": 1440,
+              "superior_luxury": 1800
+            },
+            "srs": {
+              "economy": 230,
+              "comfort": 290,
+              "luxury": 360,
+              "superior_luxury": 460
+            }
+          }
+        },
+        "peak": {
+          "dates": "1st Jul \u2013 31st Oct, 20th Dec \u2013 5th Jan & Easter",
+          "rates": {
+            "1": {
+              "economy": 2560,
+              "comfort": 2810,
+              "luxury": 3100,
+              "superior_luxury": 3860
+            },
+            "2": {
+              "economy": 1600,
+              "comfort": 1750,
+              "luxury": 1930,
+              "superior_luxury": 2420
+            },
+            "3": {
+              "economy": 1500,
+              "comfort": 1650,
+              "luxury": 1820,
+              "superior_luxury": 2270
+            },
+            "4": {
+              "economy": 1460,
+              "comfort": 1600,
+              "luxury": 1760,
+              "superior_luxury": 2200
+            },
+            "5": {
+              "economy": 1430,
+              "comfort": 1560,
+              "luxury": 1720,
+              "superior_luxury": 2150
+            },
+            "6-7": {
+              "economy": 1380,
+              "comfort": 1510,
+              "luxury": 1660,
+              "superior_luxury": 2080
+            },
+            "srs": {
+              "economy": 260,
+              "comfort": 350,
+              "luxury": 420,
+              "superior_luxury": 540
+            }
+          }
+        }
+      },
+      "child_rates": "Children below 3: Free | Children 3-10: 75% of adult rate | Children 11+: Adult rate",
+      "currency": "USD",
+      "note": "Prices per person sharing in double/twin room. Accommodation listed or similar, subject to availability. Festive and Easter supplements may apply, confirmed upon booking before payment."
+    },
+    "accommodations": {
+      "economy": [
+        "The Ark (Aberdares tree lodge)",
+        "Ol Pejeta Safari Cottages",
+        "Samburu Simba Lodge"
+      ],
+      "comfort": [
+        "The Ark (Aberdares tree lodge)",
+        "Sweetwaters Serena Camp (Ol Pejeta)",
+        "Samburu Sopa Lodge"
+      ],
+      "luxury": [
+        "The Ark (Aberdares tree lodge)",
+        "Porini Rhino Camp (Ol Pejeta)",
+        "Ashnil Samburu Camp"
+      ],
+      "superior_luxury": [
+        "The Ark (Aberdares tree lodge)",
+        "Kicheche Laikipia Camp (Ol Pejeta)",
+        "Saruni Samburu"
+      ]
+    }
+  },
   "5-day-samburu-aberdares-safari": {
     "pricing": {
       "seasons": {
